@@ -12,6 +12,7 @@ import '../styles/ndc/part-09.css';
 import '../styles/ndc/extras.css';
 import '../styles/ndc/chrome.css';
 import '../styles/ndc/settings.css';
+import { sourceLinks } from '../lib/page-source';
 
 type Props = {
   title: string;
@@ -22,13 +23,7 @@ type Props = {
 };
 
 const { title, description, kind = 'home', section = '', source = '' } = Astro.props;
-const REPO = 'https://github.com/Logos52/logos52.github.io';
-const pageName = title.replace(/ — Logos52$/, '');
-const sourcePath = source.split('/').map(encodeURIComponent).join('/');
-const sourceHref = `${REPO}/${source.endsWith('.md') ? 'blob' : 'tree'}/main/${sourcePath}`;
-const historyHref = `${REPO}/commits/main/${sourcePath}`;
-const issueBody = `Page: ${source || pageName}\n\nWhat is wrong:\n`;
-const issueHref = `${REPO}/issues/new?title=${encodeURIComponent(`${pageName}: `)}&body=${encodeURIComponent(issueBody)}`;
+const onGitHub = sourceLinks(title, source);
 const links = [
   { id: 'explainers', href: '/explainers/', label: 'Explainers' },
   { id: 'projects', href: '/projects/', label: 'Projects' },
@@ -121,9 +116,9 @@ const here =
                 <div class="mx-g" role="group" aria-labelledby="mx-h-tools">
                   <p class="mx-h" id="mx-h-tools">Tools</p>
                   <a class="mx-a" href="#" data-act="random">Random page</a><button class="mx-a" type="button" data-act="save" aria-pressed="false">Save this page</button><details class="mx-d" data-box="saved" hidden><summary>Saved pages <span class="mx-n" data-count="saved"></span></summary><ul class="mx-list" data-list="saved"></ul></details><details class="mx-d" data-box="recent" hidden><summary>Recently read</summary><ul class="mx-list" data-list="recent"></ul></details>
-                  {source && <a class="mx-a" href={sourceHref} target="_blank" rel="noopener">This page on GitHub<svg class="mx-ext" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5h5.5V8M9.5 2.5 2.5 9.5"/></svg><span class="mx-sr"> (opens in a new tab)</span></a>}
-                  {source && <a class="mx-a" href={historyHref} target="_blank" rel="noopener">History of this page<svg class="mx-ext" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5h5.5V8M9.5 2.5 2.5 9.5"/></svg><span class="mx-sr"> (opens in a new tab)</span></a>}
-                  <a class="mx-a" href={issueHref} target="_blank" rel="noopener">Report an error<svg class="mx-ext" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5h5.5V8M9.5 2.5 2.5 9.5"/></svg><span class="mx-sr"> (opens in a new tab)</span></a>
+                  {source && <a class="mx-a" href={onGitHub.page} target="_blank" rel="noopener">This page on GitHub<svg class="mx-ext" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5h5.5V8M9.5 2.5 2.5 9.5"/></svg><span class="mx-sr"> (opens in a new tab)</span></a>}
+                  {source && <a class="mx-a" href={onGitHub.history} target="_blank" rel="noopener">History of this page<svg class="mx-ext" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5h5.5V8M9.5 2.5 2.5 9.5"/></svg><span class="mx-sr"> (opens in a new tab)</span></a>}
+                  <a class="mx-a" href={onGitHub.issue} target="_blank" rel="noopener">Report an error<svg class="mx-ext" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5h5.5V8M9.5 2.5 2.5 9.5"/></svg><span class="mx-sr"> (opens in a new tab)</span></a>
                   <a class="mx-a" href="/rss.xml" target="_blank" rel="noopener">RSS<svg class="mx-ext" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5h5.5V8M9.5 2.5 2.5 9.5"/></svg><span class="mx-sr"> (opens in a new tab)</span></a>
                   <details class="mx-d"><summary>Keyboard shortcuts</summary><dl class="mx-keys"><dt><kbd>/</kbd></dt><dd>Search</dd><dt><kbd>Esc</kbd></dt><dd>Close the menu, or clear the search</dd></dl></details>
                 </div>
