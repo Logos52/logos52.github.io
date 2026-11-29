@@ -34,11 +34,11 @@ Preconditions:
 
 ## Product gaps
 
-`npm run dev` (what `launch.sh` starts) returns Astro's 404 for `/projects/tsumugu/`. The home card `Tsumugu` uses that href. `npm run preview` returns 200 for the same path and the mast title is `Tsumugu` (`public/projects/tsumugu/index.html` is in `dist/`). On dev the file is served at `/projects/tsumugu/index.html`. The catch-all `[...slug].astro` owns the directory URL because `projects/tsumugu` is in the owned set, and dev does not fall through to the public `index.html`. Do not patch the route from this skill.
+`npm run dev` (what `launch.sh` starts) returns Astro's 404 for `/projects/tsumugu/`. The home card `Tsumugu` uses that href. `npm run preview` returns 200 for the same path and the mast title is `Tsumugu` (`public/projects/tsumugu/index.html` is in `dist/`). On dev the file is served at `/projects/tsumugu/index.html`. `projects/tsumugu` is in the owned set in `[...slug].astro`, and that set is excluded from `getStaticPaths`, so the catch-all does not emit this URL and the vault note is not the page. Dev still 404s the directory because it does not fall through to `public/index.html`. Do not patch the route from this skill.
 
 ## Gotchas
 
 - Do not wait for `h1.hero__title`, `h2` `Start here`, `a.door`, domain chips, or `[data-constellation-root]`. Those are gone. Copy is the HTML fragments in `src/data/home-*.html`, not `kb-astro/site-data/home.json`.
 - `/projects/tsumugu/` is the static file `public/projects/tsumugu/index.html` (`id="page-project"`). `projects/tsumugu` is in the owned set in `[...slug].astro`, so the vault note is not the page. See Product gaps for the dev 404.
 - The home graph does not fetch `/graph.json`. A node is an `a.node` link. Node titles depend on link rank at build time. Do not require a fixed node name on `/`.
-- `button#theme-toggle` is not on this page. Theme buttons are `button[data-theme-set]` inside `details.menu`.
+- `button#theme-toggle` is not on this page. Appearance is `button[data-theme-set]` inside `details.menu`, including `auto`. Text size, side comments, contrast, and the tool links are the Menu feature.

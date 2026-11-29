@@ -9,7 +9,7 @@ Source: `public/projects/tsumugu-story/index.html` (the switcher is the inline s
 - `story-title` is `header.mast span.title` text `Tsumugu Story`. `span.here` is `Projects`.
 - `story-row` is `div.st-row` (`role="group"`, `aria-label="The six students"`). Buttons are `button.st-b` with `data-i` `0` through `5`: 沈文, 阮草, 星野遙香, 金多恩, 阿迪, 白龍. Each starts with `aria-pressed="false"`.
 - `story-panel` is `.st-p[data-i]`. CSS hides it until class `on`. The click handler sets `open` from the clicked button's `aria-pressed`. A closed button opens its panel (`aria-pressed="true"`, matching `.st-p` gets `on`). The same button again clears `on`. A different button switches the open panel.
-- `story-tools` are `a[data-tool="board"]` and `a[data-tool="binder"]` further down the page. They are not the switcher.
+- `story-tools` are links further down the page, not the switcher. There is no `data-tool` attribute and no `#board` or `#binder`. `a.sb-fig` (name `Story board for Books 1 and 2. Open the board.`) and the `Board` row go to `/projects/tsumugu-story/board/`. The binder row goes to `/projects/tsumugu-story/binder/`. A `Tsumugu Story Board` row goes to `/projects/tsumugu-story-board/`, which is the Story Board feature.
 
 ## How to get to it (user POV)
 
@@ -39,4 +39,4 @@ Preconditions:
 - The profile is not a navigation. The address stays on the URL you opened.
 - Each `button.st-b` shows the Chinese name and then the pinyin, with no space between them in the text (`沈文Shěn Wén`). Click `button.st-b[data-i="0"]`. Do not require the button's full text to equal `沈文` alone. The open panel `h2` contains `沈文`.
 - Do not click `button.vp` (the catchphrase player) as the proof. The switcher is `button.st-b`.
-- Board and binder (`#board`, `#binder`, and `public/projects/tsumugu-story/board/`) are a different control. Leave them unless the task is those tools.
+- The board and the binder are a different control. Leave `a.sb-fig` and the board and binder rows unless the task is the Story Board feature.
