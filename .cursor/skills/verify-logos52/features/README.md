@@ -13,6 +13,8 @@ Visitor surfaces on the published Astro wiki after the NDC rebuild (`71839401`).
 | About | Nav `About`, or `/about/` | [about.md](about.md) |
 | Tsumugu Story switcher | a Projects card `Tsumugu Story` → `/projects/tsumugu-story/` | [tsumugu-story.md](tsumugu-story.md) |
 | Tsumugu Core reader | a Projects card `Tsumugu Core` → `/projects/tsumugu-core/` | [tsumugu-core.md](tsumugu-core.md) |
+| Menu | `summary[aria-label="Menu"]` on any page | [menu.md](menu.md) |
+| Tsumugu Story Board | the Tsumugu project card, or the story page's board row | [tsumugu-story-board.md](tsumugu-story-board.md) |
 
 ## What this map leaves out
 
@@ -26,7 +28,7 @@ These routes are not their own features:
 - `/llm-knowledge-base/` is 301 to `/` (`src/pages/llm-knowledge-base.astro`).
 - `/personal/` (`src/pages/personal.astro`) is a list of personal notes. It is not in the header nav.
 - `/projects/digital-gardeners/` (`src/pages/projects/digital-gardeners/`).
-- The story board and binder (`public/projects/tsumugu-story/board/`, `…/binder/`) are separate tools on the Tsumugu Story page. The mapped control is the student switcher.
+- The binder (`public/projects/tsumugu-story/binder/`) is a separate tool. The mapped board control is the Story Board feature. The student switcher stays on the Tsumugu Story feature.
 
 The flat graph (`src/components/FlatGraph.astro`) is a section on Home and on Explainers. It is not a `/graph/` page.
 
@@ -39,4 +41,4 @@ The flat graph (`src/components/FlatGraph.astro`) is a section on Home and on Ex
 - Capture the action and the resulting state.
 - Report an unreachable path with the URL you opened and the precondition that failed.
 - Cleanup removes the server. It leaves the evidence directory in place.
-- `launch.sh` starts `npm run dev`. On that server, `/about/`, `/projects/tsumugu/`, `/projects/tsumugu-story/`, and `/projects/tsumugu-core/` are 404s. The HTML is at `index.html` on the same path. `npm run preview` returns 200 for the directory URLs. The feature files call that a product gap.
+- `launch.sh` starts `npm run dev`. On that server, `/about/`, `/projects/tsumugu/`, `/projects/tsumugu-story/`, `/projects/tsumugu-core/`, `/projects/tsumugu-story-board/`, and `/projects/tsumugu-story/board/` are 404s. The HTML is at `index.html` on the same path. `npm run preview` returns 200 for the directory URLs. The feature files call that a product gap.

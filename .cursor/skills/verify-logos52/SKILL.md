@@ -70,7 +70,7 @@ The CI sequence is the same script with `--ci`. It runs the cheap checks, then c
 
 Harness: Chrome via the `computerUse` subagent, or CDP against http://127.0.0.1:4321. Prefer accessible names, `data-*` attributes, and route paths. Do not use click coordinates.
 
-Drive only an instance this skill launched, and only after doctor passed. Open http://127.0.0.1:4321/. Chrome is `header.ia-bar` (`src/layouts/Base.astro`) on Astro pages. Static pages (`public/about/index.html`, `public/projects/tsumugu-story/index.html`) copy the same bar. At laptop width (wider than `45.98rem`) the four nav links are visible. Do not open the menu first. At `max-width: 45.98rem`, `nav.meta-links` is `display: none` and the same links are inside `details.menu`.
+Drive only an instance this skill launched, and only after doctor passed. Open http://127.0.0.1:4321/. Chrome is `header.ia-bar` (`src/layouts/Base.astro`) on Astro pages. Static pages (`public/about/index.html`, `public/projects/tsumugu-story/index.html`, and the other `public/projects/*/index.html` pages) copy the same bar. At laptop width (wider than `45.98rem`) the four nav links are visible. Do not open the menu to reach those four. At `max-width: 45.98rem`, `nav.meta-links` is `display: none` and the same links are inside `details.menu` (`.mx-nav`).
 
 The current section is class `current` on `nav.meta-links a`. There is no `aria-current` and no `a.kb-nav__link`. The footer does not repeat the nav. There is no `header.kb-chrome` on a rendered page. `src/components/Chrome.astro` is not imported.
 
@@ -78,8 +78,9 @@ The current section is class `current` on `nav.meta-links a`. There is no `aria-
 |---|---|---|
 | Brand | `a.brand`, name `Logos52` | `/` |
 | Nav (laptop) | `nav.meta-links a` text `Explainers`, `Projects`, `Journal`, `About` | `/explainers/`, `/projects/`, `/journal/`, `/about/` |
-| Menu | `summary[aria-label="Menu"]` | the same links, plus `Home`, plus theme |
-| Theme | inside the menu, `button[data-theme-set="light"]` (`aria-label="Light"`) and `button[data-theme-set="dark"]` (`aria-label="Dark"`) | sets `html[data-theme]` |
+| Menu | `summary[aria-label="Menu"]` | Settings and Tools. The four nav links are in `.mx-nav`, shown only under `45.98rem` |
+| Appearance | inside the menu, `button[data-theme-set="light"]`, `button[data-theme-set="dark"]`, `button[data-theme-set="auto"]` | sets `html[data-theme]` and `localStorage` `logos52-theme` |
+| Text, notes, contrast | `button[data-text-set]`, `button[data-notes-set]`, `button[data-contrast-set]` | `html[data-text]`, `html[data-notes]`, `html[data-contrast]`. Keys `logos52-text`, `logos52-notes`, `logos52-contrast` |
 | Search | `input#site-search` `aria-label="Search this page"` | filters rows on the page (`data-search-hide`) |
 
 `/` sets `section="home"`. `span.here` is `Home`, and no meta link is `current`. `/explainers/` sets `current` on Explainers. A wiki note sets `section` to `explainers`, so Explainers is current there too. A journal note sets Journal. A project note sets Projects.
@@ -112,7 +113,9 @@ Tsumugu Story (`/projects/tsumugu-story/`, `public/projects/tsumugu-story/index.
 
 Tsumugu Core (`/projects/tsumugu-core/`, `public/projects/tsumugu-core/index.html`): `span.title` is `Tsumugu Core`. The level switch is `button[data-level]`.
 
-`/about/`, `/projects/tsumugu/`, `/projects/tsumugu-story/`, and `/projects/tsumugu-core/` are 200 on `npm run preview`. On `npm run dev` those directory URLs are Astro's 404, and the file is at the same path plus `index.html`. The feature files record that split. Do not patch the route from this skill.
+`/about/`, `/projects/tsumugu/`, `/projects/tsumugu-story/`, `/projects/tsumugu-core/`, `/projects/tsumugu-story-board/`, and `/projects/tsumugu-story/board/` are 200 on `npm run preview`. On `npm run dev` those directory URLs are Astro's 404, and the file is at the same path plus `index.html`. The feature files record that split. Do not patch the route from this skill.
+
+The menu's Settings and Tools, including Random page (`/site/pages.json`), are `features/menu.md`. Side comments Off hides article side notes. That interaction is in `features/wiki-page.md`.
 
 Search: type into `input#site-search` (or focus with `/`). Rows that do not contain the query get `data-search-hide`. There is no results dropdown. Enter opens `/?q=` only on a page with no search rows.
 
@@ -175,3 +178,5 @@ See `features/README.md`.
 7. About (`/about/`)
 8. Tsumugu Story switcher (`/projects/tsumugu-story/`)
 9. Tsumugu Core reader (`/projects/tsumugu-core/`)
+10. Menu (Settings and Tools)
+11. Tsumugu Story Board (`/projects/tsumugu-story-board/`)

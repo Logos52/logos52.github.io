@@ -39,6 +39,6 @@ Preconditions:
 
 ## Gotchas
 
-- This file does not load `src/scripts/ndc-ui.ts`. Theme, menu, and search are inline scripts in `public/about/index.html`. The selectors match `Base.astro`.
+- This file loads `/site/settings.js` and `/site/menu.js`. It does not load `src/scripts/ndc-ui.ts`. Search stays an inline script in this file. Appearance, text size, side comments, contrast, and the tool links are the Menu feature. The Dark button above is the one this page's drive owns.
 - `about.md` is a different document (a short bio). Do not assert its title `About` on this URL.
 - There is no `button#theme-toggle` and no `a.kb-nav__link`.
