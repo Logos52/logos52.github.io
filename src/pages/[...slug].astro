@@ -3,6 +3,7 @@ import { getCollection, render } from 'astro:content';
 import type { GetStaticPaths, CollectionEntry } from 'astro';
 import Note from '../layouts/Note.astro';
 import { deriveTitle, readerTypeLabel } from '../lib/note';
+import { sourceOf } from '../lib/page-source';
 import { simplifySlug } from '../lib/slug';
 import { buildBacklinks, type NoteInput as BacklinkNoteInput } from '../lib/backlinks';
 import type { BacklinkIndex } from '../lib/types';
@@ -50,10 +51,12 @@ const updated =
       ? entry.data.updated
       : undefined;
 
+const source = sourceOf(entry.filePath);
+
 const backlinks = await getBacklinks();
 const noteBacklinks = backlinks[entry.id] ?? [];
 ---
 
-<Note title={title} type={type} description={description} updated={updated} slug={entry.id} backlinks={noteBacklinks}>
+<Note title={title} type={type} description={description} updated={updated} slug={entry.id} source={source} backlinks={noteBacklinks}>
   <Content />
 </Note>

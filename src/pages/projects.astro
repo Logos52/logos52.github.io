@@ -28,7 +28,7 @@ const extraCurrent = cards.filter((c) => c.status === 'current' && !onBoard.has(
 const archived = cards.filter((c) => c.status !== 'current');
 ---
 
-<Base title="Projects — Logos52" description="Learning-system, agentic-engineering, and personal-tooling projects." section="projects">
+<Base title="Projects — Logos52" description="Learning-system, agentic-engineering, and personal-tooling projects." section="projects" source="projects/index.md">
   <div class="page" id="page-projects" data-views set:html={views} />
   {
     (extraCurrent.length > 0 || archived.length > 0) && (

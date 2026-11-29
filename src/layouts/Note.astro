@@ -9,10 +9,11 @@ type Props = {
   description?: string;
   updated?: string;
   slug: string;
+  source?: string;
   backlinks: Backlink[];
 };
 
-const { title, type, description, updated, slug, backlinks } = Astro.props;
+const { title, type, description, updated, slug, source, backlinks } = Astro.props;
 const parts = slug.replace(/^\/+|\/+$/g, '').split('/').filter(Boolean);
 const folder = parts.length > 1 ? parts[parts.length - 2].replace(/--and--/g, ' & ').replace(/-/g, ' ') : '';
 const kind = [type, folder].filter(Boolean).join(' · ');
@@ -29,7 +30,7 @@ const shown = backlinks.slice(0, 8);
 const more = backlinks.slice(8);
 ---
 
-<Base title={`${title} — Logos52`} description={description} kind="article" section={section}>
+<Base title={`${title} — Logos52`} description={description} kind="article" section={section} source={source}>
   <div class="page" id="page-article">
     <div class="top-block">
       <div class="intro-col">
