@@ -50,10 +50,12 @@ const updated =
       ? entry.data.updated
       : undefined;
 
+const source = entry.filePath?.replace(/^src\/content\/notes\//, '');
+
 const backlinks = await getBacklinks();
 const noteBacklinks = backlinks[entry.id] ?? [];
 ---
 
-<Note title={title} type={type} description={description} updated={updated} slug={entry.id} backlinks={noteBacklinks}>
+<Note title={title} type={type} description={description} updated={updated} slug={entry.id} source={source} backlinks={noteBacklinks}>
   <Content />
 </Note>
