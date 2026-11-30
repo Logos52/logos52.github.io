@@ -1,3 +1,10 @@
+---
+import { readOrganicGraph } from './graph';
+
+const graph = readOrganicGraph();
+const count = `${graph.nodes.length} notes, ${graph.links.length} links`;
+---
+
 <!doctype html>
 <html lang="en" data-pagefind-ignore="all">
   <head>
@@ -39,7 +46,7 @@
   </head>
   <body data-pagefind-ignore="all">
     <header>
-      <p id="organic-graph-count">Loading graph</p>
+      <p id="organic-graph-count">{count}</p>
       <p>Drag to pan. Scroll to zoom. Hover a note.</p>
     </header>
     <canvas id="organic-graph" aria-label="Organic graph of public notes"></canvas>
