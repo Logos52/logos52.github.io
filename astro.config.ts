@@ -5,6 +5,7 @@ import { remarkWikilinks } from './src/lib/wikilinks';
 import { remarkArticleExtras } from './src/lib/article-extras';
 import { rehypeFoldRelated } from './src/lib/fold-related';
 import { loadAllRedirects } from './src/redirects/load-redirects.mjs';
+import { includeInSitemap, organicGraphIntegration } from './src/organic-graph/integration';
 
 // Logos52 knowledge base — re-platformed from Quartz to Astro.
 // - GitHub Pages user site → site root is https://logos52.github.io/, no base path.
@@ -21,7 +22,7 @@ export default defineConfig({
     '/graph': '/explainers/',
     '/archive': '/projects/',
   },
-  integrations: [sitemap(), pagefind()],
+  integrations: [sitemap({ filter: includeInSitemap }), pagefind(), organicGraphIntegration()],
   vite: {
     plugins: [
       {
