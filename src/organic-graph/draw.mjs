@@ -18,28 +18,53 @@ function fontOf(text) {
   return `${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
 }
 
+function sampleOf(svg) {
+  return {
+    link: svg?.querySelector('g[stroke]'),
+    wash: svg?.querySelector('rect'),
+    dot: svg?.querySelector('pattern circle'),
+  };
+}
+
+function tipOf(svg) {
+  return {
+    rect: svg?.querySelector('[data-tip] rect'),
+    text: svg?.querySelector('[data-tip] text'),
+  };
+}
+
+function dimOf(el) {
+  if (!el) return 0.15;
+  const value = Number(getComputedStyle(el).opacity);
+  if (!value) return 0.15;
+  return value;
+}
+
+function lookOf(parts) {
+  return {
+    bg: parts.bg,
+    wash: attr(parts.sample.wash, 'fill', 'rgba(26,26,26,0.035)'),
+    dot: attr(parts.sample.dot, 'fill', '#cfcfcf'),
+    dotR: num(parts.sample.dot, 'r', 0.9),
+    link: attr(parts.sample.link, 'stroke', '#1a1a1a'),
+    linkOpacity: num(parts.sample.link, 'stroke-opacity', 0.22),
+    linkWidth: num(parts.sample.link, 'stroke-width', 0.7),
+    tip: attr(parts.tip.rect, 'fill', '#1a1a1a'),
+    tipText: attr(parts.tip.text, 'fill', '#f9f9f9'),
+    font: fontOf(parts.tip.text),
+    dim: parts.dim,
+  };
+}
+
 export function readLook() {
   const svg = document.querySelector('#flat-sample svg');
-  const link = svg?.querySelector('g[stroke]');
-  const wash = svg?.querySelector('rect');
-  const dot = svg?.querySelector('pattern circle');
-  const tip = svg?.querySelector('[data-tip] rect');
-  const text = svg?.querySelector('[data-tip] text');
-  const dim = document.querySelector('#flat-dim');
   const bg = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();
-  return {
+  return lookOf({
+    sample: sampleOf(svg),
+    tip: tipOf(svg),
     bg: bg || '#f6f6f5',
-    wash: attr(wash, 'fill', 'rgba(26,26,26,0.035)'),
-    dot: attr(dot, 'fill', '#cfcfcf'),
-    dotR: num(dot, 'r', 0.9),
-    link: attr(link, 'stroke', '#1a1a1a'),
-    linkOpacity: num(link, 'stroke-opacity', 0.22),
-    linkWidth: num(link, 'stroke-width', 0.7),
-    tip: attr(tip, 'fill', '#1a1a1a'),
-    tipText: attr(text, 'fill', '#f9f9f9'),
-    font: fontOf(text),
-    dim: dim ? Number(getComputedStyle(dim).opacity) || 0.15 : 0.15,
-  };
+    dim: dimOf(document.querySelector('#flat-dim')),
+  });
 }
 
 function hexAlpha(hex, alpha) {
@@ -105,10 +130,10 @@ function paintDot(ctx, node, alpha) {
   ctx.globalAlpha = 1;
 }
 
-function tipPath(ctx, x, y, width) {
+function tipPath(ctx, box) {
   ctx.beginPath();
-  if (ctx.roundRect) ctx.roundRect(x, y, width, 16, 2);
-  else ctx.rect(x, y, width, 16);
+  if (ctx.roundRect) ctx.roundRect(box.x, box.y, box.width, 16, 2);
+  else ctx.rect(box.x, box.y, box.width, 16);
 }
 
 function paintTip(ctx, scene, node) {
@@ -116,7 +141,7 @@ function paintTip(ctx, scene, node) {
   const width = ctx.measureText(node.title).width + 12;
   const x = (node.x ?? 0) + (node.r || 2.4) + 6;
   const y = (node.y ?? 0) - 20;
-  tipPath(ctx, x, y, width);
+  tipPath(ctx, { x, y, width });
   ctx.fillStyle = scene.look.tip;
   ctx.fill();
   ctx.fillStyle = scene.look.tipText;
