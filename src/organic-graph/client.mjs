@@ -1,7 +1,7 @@
 import { forceCenter, forceCollide, forceLink, forceManyBody, forceSimulation } from 'd3-force';
 import { select } from 'd3-selection';
 import { zoom, zoomIdentity } from 'd3-zoom';
-import { paint } from './draw.mjs';
+import { paint, readLook } from './draw.mjs';
 
 function textOf(status, value) {
   if (status) status.textContent = value;
@@ -16,24 +16,15 @@ function box(canvas) {
   return { width, height };
 }
 
-function degreeOf(links) {
-  const degree = new Map();
-  for (const link of links) {
-    degree.set(link.source, (degree.get(link.source) ?? 0) + 1);
-    degree.set(link.target, (degree.get(link.target) ?? 0) + 1);
-  }
-  return degree;
-}
-
 function nodesOf(data, size) {
-  const degree = degreeOf(data.links);
   const step = (Math.PI * 2) / Math.max(data.nodes.length, 1);
   const ring = Math.min(size.width, size.height) * 0.33;
   return data.nodes.map((node, index) => ({
     id: node.id,
     title: node.title,
     url: node.url,
-    r: Math.min(8, 2.4 + Math.sqrt(degree.get(node.id) ?? 0)),
+    r: node.r || 2.4,
+    color: node.color || '#9a9a9a',
     x: size.width / 2 + Math.cos(index * step) * ring,
     y: size.height / 2 + Math.sin(index * step) * ring,
   }));
@@ -137,7 +128,7 @@ function watchSize(scene, sim, redraw) {
 }
 
 function sceneOf(canvas, nodes, links) {
-  return { canvas, nodes, links, transform: zoomIdentity, hover: '', near: new Set() };
+  return { canvas, nodes, links, transform: zoomIdentity, hover: '', near: new Set(), look: readLook() };
 }
 
 function start(canvas, data) {
