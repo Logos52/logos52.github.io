@@ -1,6 +1,7 @@
 import { existsSync, readdirSync, readFileSync, type Dirent } from 'node:fs';
 import { join, relative } from 'node:path';
 import { byEdge, byId, linksFor } from './links';
+import { styledNodes } from './paint';
 import { isPublicSource, nodeOf, sourceOf } from './source';
 
 const NOTES_DIR = 'src/content/notes';
@@ -9,7 +10,7 @@ export function organicGraph(sources: ReturnType<typeof sourceOf>[]) {
   const kept = sources.filter(isPublicSource);
   const nodes = kept.map(nodeOf).sort(byId);
   const links = linksFor(kept, nodes.map((node) => node.id)).sort(byEdge);
-  return { nodes, links };
+  return { nodes: styledNodes(nodes, links), links };
 }
 
 function isNoteFile(entry: Dirent) {
