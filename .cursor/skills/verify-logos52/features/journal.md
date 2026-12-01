@@ -1,6 +1,6 @@
 # Journal
 
-The journal is a month board with four views and an AI-news toggle. A row opens a journal note.
+The journal is a month board with four views and an AI-news toggle. A row opens a journal note. A Year row stays on `/journal/` and selects that month.
 
 Source: `src/pages/journal.astro` (`section="journal"`), `src/lib/journal-board.ts`, `src/data/journal-surface.json`, `src/scripts/ndc-board.ts` (`bindViews`, `bindJournal`).
 
@@ -10,6 +10,7 @@ Source: `src/pages/journal.astro` (`section="journal"`), `src/lib/journal-board.
 - `journal-views` is `div.jr-views` (`role="group"`, `aria-label="View"`). Buttons: `Months` (`data-view="months"`, default `aria-pressed="true"`), `Two tracks` (`tracks`), `Year` (`year`), `Threads` (`threads`). `bindViews` sets `data-view` on `div.jr` and class `on` on the matching `div.jv`.
 - `journal-months` lists `a.jr-row` entries (`href` like `/journal/YYYY-MM-DD-…/`) and, when the week has news, external `a.jr-row` with `target="_blank"`.
 - `journal-news` is `button.jr-newsbtn` text `AI news`, default `aria-pressed="true"`. A click sets `aria-pressed` to the opposite and toggles class `nonews` on `div.jr`.
+- `journal-year` rows are `a.jy-row[data-month]`. The click runs `showMonth` (`preventDefault` in `src/scripts/ndc-board.ts`). The URL stays `/journal/`. `div.jr` gets `data-month`.
 - `journal-rail` month links (`a.jr-mn[data-month]`) call `showMonth` and do not leave the page.
 
 ## How to get to it (user POV)
@@ -29,6 +30,7 @@ Preconditions:
 - **View state.** `div.jr` has `data-view="tracks"`. `div.jv[data-view="tracks"]` has class `on`. `div.jv[data-view="months"]` does not. The `Two tracks` button has `aria-pressed="true"`.
 - **Toggle news.** Click `Months` to restore that panel. Click `button.jr-newsbtn`.
 - **News state.** The button has `aria-pressed="false"` and `div.jr` has class `nonews`.
+- **Year row.** Click `Year`, then one `a.jy-row`. The URL stays `/journal/`. `div.jr` has a non-empty `data-month`.
 
 - **Proof.** Screenshot the Journal mast on Months, and the same page after Two tracks (the tracks panel visible).
 
@@ -36,4 +38,4 @@ Preconditions:
 
 - There is no `/journal/calendar/` link on this page.
 - `a.jr-row` is not a search row. Typing in `#site-search` on this page does not hide those rows. Enter leaves for `/?q=`.
-- News links use `target="_blank"`. An entry link stays on this origin. Do not require a particular entry title. The note supplies the title. A matching row in `journal-surface.json` can replace it.
+- News links use `target="_blank"`. An entry link stays on this origin. Do not require a particular entry title. The note supplies the title. A matching row in `journal-surface.json` can replace it. News titles come from the surface file.

@@ -72,14 +72,14 @@ Harness: Chrome via the `computerUse` subagent, or CDP against http://127.0.0.1:
 
 Drive only an instance this skill launched, and only after doctor passed. Open http://127.0.0.1:4321/. Chrome is `header.ia-bar` (`src/layouts/Base.astro`) on Astro pages. Static pages (`public/about/index.html`, `public/projects/tsumugu-story/index.html`, and the other `public/projects/*/index.html` pages) copy the same bar. At laptop width (wider than `45.98rem`) the four nav links are visible. Do not open the menu to reach those four. At `max-width: 45.98rem`, `nav.meta-links` is `display: none` and the same links are inside `details.menu` (`.mx-nav`).
 
-The current section is class `current` on `nav.meta-links a`. There is no `aria-current` and no `a.kb-nav__link`. The footer does not repeat the nav. There is no `header.kb-chrome` on a rendered page. `src/components/Chrome.astro` is not imported.
+On an Astro page, the current section is class `current` on `nav.meta-links a`. The static About page does not do that: class `current` is on `.mx-nav a[href="/about/"]`. There is no `aria-current` and no `a.kb-nav__link`. The footer does not repeat the nav. There is no `header.kb-chrome` on a rendered page. `src/components/Chrome.astro` is not imported.
 
 | Control | How to find it | Where it goes |
 |---|---|---|
 | Brand | `a.brand`, name `Logos52` | `/` |
 | Nav (laptop) | `nav.meta-links a` text `Explainers`, `Projects`, `Journal`, `About` | `/explainers/`, `/projects/`, `/journal/`, `/about/` |
 | Menu | `summary[aria-label="Menu"]` | Settings and Tools. The four nav links are in `.mx-nav`, shown only under `45.98rem` |
-| Appearance | inside the menu, `button[data-theme-set="light"]`, `button[data-theme-set="dark"]`, `button[data-theme-set="auto"]` | sets `html[data-theme]` and `localStorage` `logos52-theme` |
+| Appearance | inside the menu, `button[data-theme-set="light"]`, `button[data-theme-set="dark"]`, `button[data-theme-set="auto"]` | `light` and `dark` set `html[data-theme]` to that value. `auto` stores `auto` in `logos52-theme` and sets `data-theme` to `light` or `dark` from `prefers-color-scheme`. The attribute is never `auto` |
 | Text, notes, contrast | `button[data-text-set]`, `button[data-notes-set]`, `button[data-contrast-set]` | `html[data-text]`, `html[data-notes]`, `html[data-contrast]`. Keys `logos52-text`, `logos52-notes`, `logos52-contrast` |
 | Search | `input#site-search` `aria-label="Search this page"` | filters rows on the page (`data-search-hide`) |
 

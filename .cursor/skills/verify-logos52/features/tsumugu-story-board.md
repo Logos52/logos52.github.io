@@ -8,7 +8,7 @@ Source: `public/projects/tsumugu-story-board/index.html` (the landing). The tool
 
 - `board-title` is `header.mast span.title` text `Tsumugu Story Board`. The page is `div#page-project`.
 - `board-maps` are the three `a.sbp-map` links under the `Board` heading. Their hrefs are `/projects/tsumugu-story/board/#view=lanes&book=1`, `/projects/tsumugu-story/board/#view=grid&book=1`, and `/projects/tsumugu-story/board/#view=wall&book=1`. The visible names are `Lanes`, `Grid`, and `Wall`. The Binder heading uses the same class for three other links. Count the Board three, not every `a.sbp-map` on the page.
-- `board-views` live on the tool page, not the landing. After that page's script runs, `#views` holds `button[data-view="lanes"]`, `button[data-view="grid"]`, and `button[data-view="wall"]`. Lanes starts `aria-pressed="true"`. A click moves `aria-pressed="true"` onto the chosen button.
+- `board-views` live on the tool page, not the landing. After that page's script runs, `#views` holds `button[data-view="lanes"]`, `button[data-view="grid"]`, and `button[data-view="wall"]`. Lanes starts `aria-pressed="true"` when the URL has no hash, or `#view=lanes`. The Grid and Wall map links open with that view pressed and Lanes `aria-pressed="false"`. A click moves `aria-pressed="true"` onto the chosen button.
 
 ## How to get to it (user POV)
 
@@ -22,7 +22,7 @@ Preconditions:
 
 - **Open the landing.** On `npm run preview`, go to `/projects/tsumugu-story-board/`. On the dev server `launch.sh` starts, that path is a 404; open `/projects/tsumugu-story-board/index.html`.
 - **Read it.** `header.mast span.title` is `Tsumugu Story Board`. The three map hrefs point at `/projects/tsumugu-story/board/`.
-- **Open the tool.** On dev, go to `/projects/tsumugu-story/board/index.html`. The directory URL is a 404 on that server. The document title is `Tsumugu Story board`.
+- **Open the tool.** On dev, go to `/projects/tsumugu-story/board/index.html` with no hash. The directory URL is a 404 on that server. The document title is `Tsumugu Story board`. A `#view=grid` or `#view=wall` URL starts on that view, so Lanes is not pressed.
 - **Switch view.** Wait for `button[data-view="lanes"]` with `aria-pressed="true"`. Click `button[data-view="grid"]`.
 - **View state.** That button has `aria-pressed="true"`. `button[data-view="lanes"]` has `aria-pressed="false"`.
 
