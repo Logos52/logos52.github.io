@@ -36,4 +36,4 @@ Preconditions:
 
 - There is no `/journal/calendar/` link on this page.
 - `a.jr-row` is not a search row. Typing in `#site-search` on this page does not hide those rows. Enter leaves for `/?q=`.
-- News links use `target="_blank"`. An entry link stays on this origin. Do not require a particular entry title. Titles come from `journal-surface.json` and can change when the surface file is rebuilt.
+- News links use `target="_blank"`. An entry link stays on this origin. Do not require a particular entry title. The note supplies the title. A matching row in `journal-surface.json` can replace it.

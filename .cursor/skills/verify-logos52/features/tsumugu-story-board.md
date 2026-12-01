@@ -7,7 +7,7 @@ Source: `public/projects/tsumugu-story-board/index.html` (the landing). The tool
 ## Sub-features
 
 - `board-title` is `header.mast span.title` text `Tsumugu Story Board`. The page is `div#page-project`.
-- `board-maps` are three `a.sbp-map` links. Their hrefs are `/projects/tsumugu-story/board/#view=lanes&book=1`, `#view=grid&book=1`, and `#view=wall&book=1`. The visible names under the maps are `Lanes`, `Grid`, and `Wall`.
+- `board-maps` are the three `a.sbp-map` links under the `Board` heading. Their hrefs are `/projects/tsumugu-story/board/#view=lanes&book=1`, `/projects/tsumugu-story/board/#view=grid&book=1`, and `/projects/tsumugu-story/board/#view=wall&book=1`. The visible names are `Lanes`, `Grid`, and `Wall`. The Binder heading uses the same class for three other links. Count the Board three, not every `a.sbp-map` on the page.
 - `board-views` live on the tool page, not the landing. After that page's script runs, `#views` holds `button[data-view="lanes"]`, `button[data-view="grid"]`, and `button[data-view="wall"]`. Lanes starts `aria-pressed="true"`. A click moves `aria-pressed="true"` onto the chosen button.
 
 ## How to get to it (user POV)

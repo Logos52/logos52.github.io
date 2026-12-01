@@ -1,13 +1,13 @@
 # Explainers
 
-Explainers is the index of every wiki note, a flat graph, six topic cards, and a view switcher. It replaces the old Map, Notes, and Vault graph pages. Those URLs redirect here.
+Explainers is the index of every wiki note, a linked graph, six topic cards, and a view switcher. It replaces the old Map, Notes, and Vault graph pages. Those URLs redirect here.
 
-Source: `src/pages/explainers.astro` (`section="explainers"`), `src/components/FlatGraph.astro`, `src/scripts/ndc-board.ts` (`bindViews`), `astro.config.ts` (redirects).
+Source: `src/pages/explainers.astro` (`section="explainers"`), `src/components/LinkedGraph.astro`, `src/scripts/ndc-graph.ts` (`bindTips`), `src/scripts/ndc-board.ts` (`bindViews`), `astro.config.ts` (redirects).
 
 ## Sub-features
 
 - `explainers-title` is `header.mast span.title` text `Explainers`. `p.sum` is `Every note on the site, grouped by section.` `span.here` is `Explainers`. The nav link `Explainers` has class `current`.
-- `explainers-graph` is `svg.diagram` (`role="img"`). The `aria-label` starts with `All` and includes `wiki pages grouped by domain`. Nodes are `a.node` with `aria-label` set to the note title. Hover uses `g[data-tip]` (`bindTips` in `src/scripts/ndc-search.ts`).
+- `explainers-graph` is two inline SVGs from `LinkedGraph`. At laptop width `div.hmap-wide` shows `svg#hmap` (960×389). At `max-width: 45.98rem` that pane hides and `div.hmap-narrow` shows `svg#hmapn` (326×540). Both are `svg.diagram` (`role="img"`). The `aria-label` is `All N wiki pages in G groups, with the links between them`. Group names are `text.gl`. Links are `g.lk path`. A hidden cut is `path.cut`. Nodes are `a.node` with `href="#"` and `aria-label` set to the note title. A click stays on `/explainers/`. Hover uses `g[data-tip]` (`bindTips` in `src/scripts/ndc-graph.ts`) and adds class `is-on` on the svg. Do not require a fixed page count or a fixed group count.
 - `explainers-hubs` is `.ex-hubs`. Six links. The `Learning systems` card href is `/wiki/Dimensions/Dimensions-of-Learning/`. The `中文` card (`h3[lang="zh-Hant"]`) href is `/wiki/Language/Chinese/How-Chinese-Characters-Work/`.
 - `explainers-views` is `div.vsw` (`role="group"`, `aria-label="View"`). Buttons: `Sections` (`data-view="sections"`, default `aria-pressed="true"`), `A to Z` (`az`), `Recently updated` (`recent`). `bindViews` puts class `on` on the matching `div.vw`.
 - Section rows are `a.rw`. Hubs sort first inside a section, then title.
@@ -38,4 +38,4 @@ Preconditions:
 - `/domains/learning/` and `/folder/wiki/Story-Craft/` are 301 to `/explainers/`. There is no `.moc__title` folder listing.
 - There is no `input[data-map-search]`, no `button[data-map-domain]`, and no `section[data-content-map]`.
 - The graph is inline SVG, not a canvas and not `/graph.json`.
-- Do not assert a fixed page count. The graph `aria-label` includes the built wiki length (`All N wiki pages grouped by domain`). This page has no `p.kicker`. The page-count kicker is on Home, in the Explainers column.
+- Do not assert a fixed page count or a fixed group count. The graph `aria-label` is `All N wiki pages in G groups, with the links between them`. This page has no `p.kicker`. The page-count kicker is on Home, in the Explainers column.

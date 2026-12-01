@@ -89,7 +89,7 @@ Home (`src/pages/index.astro`):
 
 - `div#page-home`. `a.wordmark` text `Logos52`. The lede is `#intro`.
 - `section#work` `h1` `Projects`, `section#journal` `h1` `Journal`, `section#explainers` `h1` `Explainers`, and `h1` `Top of mind`.
-- The Explainers column includes `svg.diagram` (`FlatGraph`). Nodes are `a.node`.
+- The Explainers column includes `figure.home-map` `svg#hmap.diagram` (`LinkedGraph`). Nodes are `a.node` with `href="#"`.
 
 Article (`src/pages/[...slug].astro` → `src/layouts/Note.astro`):
 
