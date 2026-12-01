@@ -1,6 +1,6 @@
 # Projects
 
-The projects page is a whiteboard of six cards, plus List and Activity views of the same six. A tail under the board lists vault projects that are not on the whiteboard.
+The projects page is a whiteboard of six cards, plus List and Activity views of the same six. A tail under the board lists other vault project notes. `projects/tsumugu` is not in that tail.
 
 Source: `src/pages/projects.astro` (`section="projects"`), `src/data/projects-views.html`, `src/scripts/ndc-board.ts` (`bindViews`, `bindPacked`, `bindWrite`).
 
@@ -10,7 +10,7 @@ Source: `src/pages/projects.astro` (`section="projects"`), `src/data/projects-vi
 - `projects-views` is `div.vsw` (`role="group"`, `aria-label="View"`). Buttons: `Whiteboard` (`data-view="whiteboard"`, default `aria-pressed="true"`), `List` (`list`), `Activity` (`activity`). The matching `div.vw` gets class `on`.
 - `projects-board` is `div.cards.wb[data-wb]`. Cards are `a.wb-card`, six of them, in this order: `Tsumugu Story` (`/projects/tsumugu-story/`), `Tsumugu Core` (`/projects/tsumugu-core/`, the Tsumugu Core feature), `Tsumugu Encoding Dictionary` (`https://tsumugu-ed.com`, leaves the origin), `llm-knowledge-base` (`/about/`), `Builders' Logs 2026` (`/wiki/Systems/AI--and--Agentic-Systems/Builders'-Logs-2026/`), `WNAC / Wedge Needs A Copilot` (`/projects/wnac/`, the vault note `projects/wnac.md` rendered as an article).
 - `projects-list` is `div.pl-list` of the same six links. `projects-activity` is `a.ac-row` rows.
-- `projects-tail` is `div.page.archived` when any vault project is not on the board: `h2` `Current` and `h2` `Archived`, rows `a.rw`.
+- `projects-tail` is `div.page.archived` when either bucket has rows. `src/pages/projects.astro` drops `projects/tsumugu` before the tail. That page is the static hub. The tail's "on the board" set is the four slugs `projects/tsumugu-ed`, `projects/llm-knowledge-base`, `projects/builders-logs-2026`, and `projects/wnac`, not the six whiteboard cards. `h2` `Current` is status `current` or `active` outside that set. `h2` `Archived` is every other status, including a note that is also one of those four. Each heading is omitted when its bucket is empty. Rows are `a.rw`. Do not look for a tail row titled `Tsumugu`.
 
 ## How to get to it (user POV)
 

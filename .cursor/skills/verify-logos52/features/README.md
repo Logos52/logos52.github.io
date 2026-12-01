@@ -30,7 +30,9 @@ These routes are not their own features:
 - `/projects/digital-gardeners/` (`src/pages/projects/digital-gardeners/`).
 - The binder (`public/projects/tsumugu-story/binder/`) is a separate tool. The mapped board control is the Story Board feature. The student switcher stays on the Tsumugu Story feature.
 
-The flat graph (`src/components/FlatGraph.astro`) is a section on Home and on Explainers. It is not a `/graph/` page.
+The linked graph (`src/components/LinkedGraph.astro`) is the graph on Home and on Explainers. It is not a `/graph/` page. `/graph/` redirects to `/explainers/`.
+
+`/organic-graph/` is not a feature. `src/organic-graph/integration.ts` injects that page only when `ORGANIC_GRAPH` is `1` or `true`. Deploy does not set the variable, and `launch.sh` does not either. On the dev server this skill starts, `/organic-graph/` is 404. `src/components/FlatGraph.astro` is used on that gated page, not on Home or Explainers.
 
 ## Driving conventions
 

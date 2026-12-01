@@ -14,7 +14,7 @@ Source: `src/pages/[...slug].astro`, `src/layouts/Note.astro`, `src/layouts/Base
 - `note-comments` is the menu's Side comments control (`button[data-notes-set]`, the Menu feature). `public/site/settings.js` sets `html[data-notes]` and `localStorage` `logos52-notes`. Default is `on`. `Off` (`src/styles/ndc/settings.css`) hides `aside.note` and `a.sidenote-ref`. At laptop width it also drops the right column: `.top-block` becomes a single column, the figcaption goes `position: static`, and the Kind and Updated `h6` labels hide. The figure button stays, and the lightbox still opens.
 - `note-lightbox` is `dialog.lightbox`. The diagrams are `button.fig-open` around an `svg`, not an `img`. Clicking that button calls `showModal` and copies the svg into `.lb-svg` (the id gains `-lb`). A `figure img`, when a note has one, opens the same dialog through a separate listener.
 - `note-samples` are the only notes `remarkArticleExtras` (`src/lib/article-extras.ts`) attaches these to. Bear Hunter has 3 `aside.note`, 3 `a.sidenote-ref`, and `svg#bhs` (`/wiki/Dimensions/Deep-Processing/Bear-Hunter-System/`). Kolb has 1 note and `svg#kolb` (`/wiki/Dimensions/Self-Management/Kolbs-Experiential-Cycle/`). The Beat Board has 5 notes and no diagram (`/wiki/Story-Craft/The-Beat-Board/`). Four Stages has 1 note and `svg#fsc` (`/wiki/Concepts/Four-Stages-of-Competence/`). The agent-task note has 3 notes and three source `<figure>` svgs (`mm-loop-t` and two more) that are not `button.fig-open` (`/wiki/Working-with-Agents/Give-an-agent-a-task-without-micromanaging-it/`). `remarkArticleExtras` does not wrap those figures. Builders' Logs 2026 has none of these.
-- `note-legacy-url` still 301s a spaced path to the quartz URL (`legacy-spaced.json`). A GET of `/wiki/Books/The Parasitic Mind/` lands on `/wiki/Books/The-Parasitic-Mind/`. A HEAD of that URL is 308. That is Astro's trailing-slash handler, not a different redirect.
+- `note-legacy-url` is one string redirect in `legacy-spaced.json`. A GET of `/wiki/Books/The Parasitic Mind/` is 301 to `/wiki/Books/The-Parasitic-Mind/`. A HEAD of that URL is 308 to the same location. `trailingSlash` is `ignore`, so this is the string redirect: on the dev server Astro uses 301 for GET and 308 for other methods.
 
 ## How to get to it (user POV)
 
@@ -38,7 +38,7 @@ Preconditions:
 - **Close it.** Click `button.lightbox-close` (`aria-label="Close"`). The dialog is no longer open.
 - **Turn side comments off.** Open `summary[aria-label="Menu"]`. Click `button[data-notes-set="off"]`. `html[data-notes]` is `off`. `localStorage` `logos52-notes` is `off`. Each `aside.note` and `a.sidenote-ref` is `display: none`. The figcaption is `position: static`. `#article-facts h6` is `display: none`.
 - **The diagram still opens.** Click `button.fig-open` again. `dialog.lightbox` opens and `.lb-svg svg` id is `bhs-lb`. Close it.
-- **Turn side comments on.** Click `button[data-notes-set="on"]`. `html[data-notes]` is `on`. The three notes are back.
+- **Turn side comments on.** The figure click is outside the menu, so `details.menu` closes. Open `summary[aria-label="Menu"]` again. Click `button[data-notes-set="on"]`. `html[data-notes]` is `on`. The three notes are back.
 
 ## Gotchas
 

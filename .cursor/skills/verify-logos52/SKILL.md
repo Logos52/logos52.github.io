@@ -72,14 +72,14 @@ Harness: Chrome via the `computerUse` subagent, or CDP against http://127.0.0.1:
 
 Drive only an instance this skill launched, and only after doctor passed. Open http://127.0.0.1:4321/. Chrome is `header.ia-bar` (`src/layouts/Base.astro`) on Astro pages. Static pages (`public/about/index.html`, `public/projects/tsumugu-story/index.html`, and the other `public/projects/*/index.html` pages) copy the same bar. At laptop width (wider than `45.98rem`) the four nav links are visible. Do not open the menu to reach those four. At `max-width: 45.98rem`, `nav.meta-links` is `display: none` and the same links are inside `details.menu` (`.mx-nav`).
 
-The current section is class `current` on `nav.meta-links a`. There is no `aria-current` and no `a.kb-nav__link`. The footer does not repeat the nav. There is no `header.kb-chrome` on a rendered page. `src/components/Chrome.astro` is not imported.
+On an Astro page, the current section is class `current` on `nav.meta-links a`. The static About page does not do that: class `current` is on `.mx-nav a[href="/about/"]`. There is no `aria-current` and no `a.kb-nav__link`. The footer does not repeat the nav. There is no `header.kb-chrome` on a rendered page. `src/components/Chrome.astro` is not imported.
 
 | Control | How to find it | Where it goes |
 |---|---|---|
 | Brand | `a.brand`, name `Logos52` | `/` |
 | Nav (laptop) | `nav.meta-links a` text `Explainers`, `Projects`, `Journal`, `About` | `/explainers/`, `/projects/`, `/journal/`, `/about/` |
 | Menu | `summary[aria-label="Menu"]` | Settings and Tools. The four nav links are in `.mx-nav`, shown only under `45.98rem` |
-| Appearance | inside the menu, `button[data-theme-set="light"]`, `button[data-theme-set="dark"]`, `button[data-theme-set="auto"]` | sets `html[data-theme]` and `localStorage` `logos52-theme` |
+| Appearance | inside the menu, `button[data-theme-set="light"]`, `button[data-theme-set="dark"]`, `button[data-theme-set="auto"]` | `light` and `dark` set `html[data-theme]` to that value. `auto` stores `auto` in `logos52-theme` and sets `data-theme` to `light` or `dark` from `prefers-color-scheme`. The attribute is never `auto` |
 | Text, notes, contrast | `button[data-text-set]`, `button[data-notes-set]`, `button[data-contrast-set]` | `html[data-text]`, `html[data-notes]`, `html[data-contrast]`. Keys `logos52-text`, `logos52-notes`, `logos52-contrast` |
 | Search | `input#site-search` `aria-label="Search this page"` | filters rows on the page (`data-search-hide`) |
 
@@ -89,7 +89,7 @@ Home (`src/pages/index.astro`):
 
 - `div#page-home`. `a.wordmark` text `Logos52`. The lede is `#intro`.
 - `section#work` `h1` `Projects`, `section#journal` `h1` `Journal`, `section#explainers` `h1` `Explainers`, and `h1` `Top of mind`.
-- The Explainers column includes `svg.diagram` (`FlatGraph`). Nodes are `a.node`.
+- The Explainers column includes `figure.home-map > svg#hmap.diagram` (`LinkedGraph`, no `text.gl`). Dots are `a.node` with `href="#"`. Hover shows `#hmap-tip`. A click stays on `/`.
 
 Article (`src/pages/[...slug].astro` → `src/layouts/Note.astro`):
 
@@ -101,7 +101,7 @@ Article (`src/pages/[...slug].astro` → `src/layouts/Note.astro`):
 - `h2` `Linked from` and `div.lf` when anything links here
 - Figures and side notes are not on every note. The pages, the `a.sidenote-ref` markers, and the `button.fig-open` diagram control are in `features/wiki-page.md`. Builders' Logs 2026 has neither.
 
-Explainers (`/explainers/`, `src/pages/explainers.astro`): `span.title` is `Explainers`. View buttons are `Sections`, `A to Z`, `Recently updated`. Topic cards are `.ex-hubs a`.
+Explainers (`/explainers/`, `src/pages/explainers.astro`): `span.title` is `Explainers`. The graph is `LinkedGraph`: `svg#hmap` inside `.hmap-wide` at laptop width, `svg#hmapn` inside `.hmap-narrow` under `45.98rem`, with `text.gl` group labels. View buttons are `Sections`, `A to Z`, `Recently updated`. Topic cards are `.ex-hubs a`.
 
 Journal (`/journal/`, `src/pages/journal.astro`): `span.title` is `Journal`. View buttons are `Months`, `Two tracks`, `Year`, `Threads`, plus `AI news`.
 
