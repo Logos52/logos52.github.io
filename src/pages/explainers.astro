@@ -2,33 +2,12 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import LinkedGraph from '../components/LinkedGraph.astro';
-import { deriveTitle, deriveSummary } from '../lib/note';
+import { deriveTitle } from '../lib/note';
+import { rowSummary, shortDate } from '../lib/row-summary';
 import { buildGraph } from '../lib/graph';
 import { layoutLinked } from '../linked-graph/linked-graph';
 import { narrowPanel, widePanel } from '../linked-graph/panel';
 import { slugToUrl } from '../lib/slug';
-
-const SECTION_ORDER = [
-  'Systems',
-  'Concepts',
-  'Working with Agents',
-  'Worldviews & the Political Order',
-  'Dimensions',
-  'Story Craft',
-  'Language',
-  'Self Management',
-  'Money',
-  'Writing Craft',
-  'Books',
-  'Design',
-  'Minimalism',
-  'Resources',
-  'Domains',
-  'Learning Craft',
-  'Start Here',
-  'Tsumugu',
-  'Workflows',
-];
 
 const notes = await getCollection('notes');
 const wiki = notes.filter((n) => n.id.startsWith('wiki/'));
@@ -48,8 +27,9 @@ const graphLabel = `All ${wide.pages} wiki pages in ${wide.groups} groups, with 
 type Row = { title: string; summary: string; href: string; updated: string; section: string; hub: boolean };
 
 function sectionName(id: string): string {
-  const seg = id.split('/')[1] ?? 'General';
-  return seg.replace(/--and--/g, ' & ').replace(/-/g, ' ');
+  const parts = id.split('/');
+  if (parts.length < 3) return 'General';
+  return (parts[1] ?? '').replace(/--and--/g, ' & ').replace(/-/g, ' ');
 }
 
 function updatedOf(value: unknown): string {
@@ -60,18 +40,17 @@ function updatedOf(value: unknown): string {
 
 const rows: Row[] = wiki.map((n) => ({
   title: deriveTitle(n.data, n.id, n.body),
-  summary: deriveSummary(n.data, n.body ?? ''),
+  summary: rowSummary(n.data.blurb, n.data.description, n.body ?? ''),
   href: slugToUrl(n.id),
   updated: updatedOf(n.data.updated),
   section: sectionName(n.id),
   hub: n.data.type === 'hub',
 }));
 
-const sections = [...new Set(rows.map((r) => r.section))].sort((a, b) => {
-  const ai = SECTION_ORDER.indexOf(a);
-  const bi = SECTION_ORDER.indexOf(b);
-  return (ai === -1 ? 99 : ai) - (bi === -1 ? 99 : bi) || a.localeCompare(b);
-});
+const sizes = new Map<string, number>();
+for (const r of rows) sizes.set(r.section, (sizes.get(r.section) ?? 0) + 1);
+const sections = [...sizes.keys()].sort((a, b) => (sizes.get(b) ?? 0) - (sizes.get(a) ?? 0) || a.localeCompare(b));
+const thisYear = String(new Date().getUTCFullYear());
 
 function sectionId(name: string): string {
   return name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -145,7 +124,7 @@ const topics: Topic[] = [
           <a class="rw r3" href={r.href}>
             <b>{r.title}</b>
             {r.summary && <span>{r.summary}</span>}
-            <span class="d">{r.updated}</span>
+            <span class="d">{shortDate(r.updated, thisYear)}</span>
           </a>
         ))
       }
