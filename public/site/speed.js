@@ -1,4 +1,4 @@
-/* Speed: get the next page ready before the click.
+/* Speed: get the next page ready before the click, and keep fixed files on the device for the next visit.
    Loaded with defer on every page, after settings.js.
    A page is made ready when the pointer rests on its link: drawn in the background where the browser can do that,
    fetched where it cannot. HEAVY lists the pages that carry audio or a very large file: those are only fetched,
@@ -68,5 +68,11 @@
       ['theme', 'text', 'notes', 'contrast'].forEach(function (k) { L.prefs[k] = L.get(k, L.prefs[k]); });
       L.apply();
     }, { once: true });
+  }
+
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('/sw.js').catch(function () {});
+    });
   }
 })();
