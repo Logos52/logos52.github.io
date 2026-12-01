@@ -2,10 +2,11 @@
 import { readFileSync } from 'node:fs';
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import FlatGraph from '../components/FlatGraph.astro';
+import LinkedGraph from '../components/LinkedGraph.astro';
 import { deriveTitle } from '../lib/note';
 import { buildGraph } from '../lib/graph';
-import { layoutFlat } from '../lib/flat-graph';
+import { layoutLinked } from '../linked-graph/linked-graph';
+import { homePanel } from '../linked-graph/panel';
 import { buildJournalBoard } from '../lib/journal-board';
 
 const intro = readFileSync('src/data/home-intro.html', 'utf8');
@@ -16,7 +17,7 @@ const works = readFileSync('src/data/home-works.html', 'utf8');
 const notes = await getCollection('notes');
 const wiki = notes.filter((n) => n.id.startsWith('wiki/'));
 const board = buildJournalBoard(notes);
-const graph = layoutFlat(
+const graph = layoutLinked(
   buildGraph(
     wiki.map((n) => ({
       slug: n.id,
@@ -26,7 +27,7 @@ const graph = layoutFlat(
       domain: typeof n.data.domain === 'string' ? n.data.domain : undefined,
     })),
   ),
-  { width: 414, height: 124, limit: 44, labels: false },
+  homePanel(),
 );
 
 const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -125,7 +126,7 @@ const activeCount = weeks.filter((w) => w.on).length;
           <h1>Explainers</h1>
           <p class="kicker"><a href="/explainers/"><span data-count="explainers">{wiki.length}</span> pages</a></p>
         </header>
-        <FlatGraph graph={graph} label={`The ${graph.nodes.length} most linked of ${wiki.length} wiki pages, as a graph coloured by section`} />
+        <figure class="home-map"><LinkedGraph graph={graph} id="hmap" label={`The ${graph.dots.length} most linked of ${graph.pages} wiki pages, as a graph coloured by group`} /></figure>
         <p class="more"><a href="/explainers/">All pages</a></p>
       </section>
     </div>

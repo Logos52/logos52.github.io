@@ -1,10 +1,11 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import FlatGraph from '../components/FlatGraph.astro';
+import LinkedGraph from '../components/LinkedGraph.astro';
 import { deriveTitle, deriveSummary } from '../lib/note';
 import { buildGraph } from '../lib/graph';
-import { layoutFlat } from '../lib/flat-graph';
+import { layoutLinked } from '../linked-graph/linked-graph';
+import { narrowPanel, widePanel } from '../linked-graph/panel';
 import { slugToUrl } from '../lib/slug';
 
 const SECTION_ORDER = [
@@ -31,18 +32,18 @@ const SECTION_ORDER = [
 
 const notes = await getCollection('notes');
 const wiki = notes.filter((n) => n.id.startsWith('wiki/'));
-const graph = layoutFlat(
-  buildGraph(
-    wiki.map((n) => ({
-      slug: n.id,
-      title: deriveTitle(n.data, n.id, n.body),
-      type: typeof n.data.type === 'string' ? n.data.type : '',
-      body: n.body ?? '',
-      domain: typeof n.data.domain === 'string' ? n.data.domain : undefined,
-    })),
-  ),
-  { width: 960, height: 264, limit: 0, labels: true },
+const links = buildGraph(
+  wiki.map((n) => ({
+    slug: n.id,
+    title: deriveTitle(n.data, n.id, n.body),
+    type: typeof n.data.type === 'string' ? n.data.type : '',
+    body: n.body ?? '',
+    domain: typeof n.data.domain === 'string' ? n.data.domain : undefined,
+  })),
 );
+const wide = layoutLinked(links, widePanel());
+const narrow = layoutLinked(links, narrowPanel());
+const graphLabel = `All ${wide.pages} wiki pages in ${wide.groups} groups, with the links between them`;
 
 type Row = { title: string; summary: string; href: string; updated: string; section: string; hub: boolean };
 
@@ -91,7 +92,10 @@ const topics: Topic[] = [
   <div class="page" id="page-explainers" data-views>
     <header class="mast"><span class="title">Explainers</span></header>
     <p class="sum">Every note on the site, grouped by section.</p>
-    <FlatGraph graph={graph} label={`All ${wiki.length} wiki pages grouped by domain, with the links between them`} />
+    <figure class="ex-figure">
+      <div class="hmap-wide"><LinkedGraph graph={wide} id="hmap" label={graphLabel} /></div>
+      <div class="hmap-narrow"><LinkedGraph graph={narrow} id="hmapn" label={graphLabel} /></div>
+    </figure>
     <div class="ex-hubs">
       {
         topics.map((topic) => (

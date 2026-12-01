@@ -32,3 +32,18 @@ dialog.lightbox .lb-svg[hidden],dialog.lightbox img[hidden]{display:none}
 }
 #bhs .t{font-family:'Monaspace Neon',monospace;font-size:14px;fill:#1a1a1a} #bhs .e{font-family:'Monaspace Neon',monospace;font-size:12px;fill:#6b6b6b}
 #bhs .a{font-family:'Monaspace Neon',monospace;font-size:12px;font-style:italic;fill:#0094d0}
+.ex-figure .hmap-wide svg,.ex-figure .hmap-narrow svg{display:block;width:100%;height:auto}
+svg.diagram[id^="hmap"] text{font-family:var(--neon)}
+svg.diagram[id^="hmap"],svg.diagram[id^="hmap"] *{letter-spacing:0;word-spacing:0}
+svg.diagram[id^="hmap"] a.node,svg.diagram[id^="hmap"] .lk path,svg.diagram[id^="hmap"] .gl{transition:opacity .12s,stroke-opacity .12s}
+svg.diagram[id^="hmap"] a.node{outline:none}
+svg.diagram[id^="hmap"] a:hover circle,svg.diagram[id^="hmap"] a:focus-visible circle{stroke:#0094d0}
+svg.diagram[id^="hmap"].is-on a.node:not(.on){opacity:.18}
+svg.diagram[id^="hmap"].is-on .lk path{stroke-opacity:.05}
+svg.diagram[id^="hmap"].is-on .lk path.cut{stroke-opacity:0}
+svg.diagram[id^="hmap"].is-on .lk path.on{stroke:#0094d0;stroke-opacity:.8}
+svg.diagram[id^="hmap"].is-on .gl{opacity:.5}
+svg.diagram[id^="hmap"] a.node[data-search-dim]{opacity:.15}
+html[data-theme="dark"] svg.diagram[id^="hmap"]{filter:invert(1) hue-rotate(180deg)}
+.hmap-narrow{display:none}
+@media (max-width:45.98rem){.hmap-wide{display:none}.hmap-narrow{display:block}}

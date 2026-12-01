@@ -1,0 +1,63 @@
+---
+import type { layoutLinked } from '../linked-graph/linked-graph';
+
+type Props = { graph: ReturnType<typeof layoutLinked>; id: string; label: string };
+const { graph, id, label } = Astro.props;
+---
+
+<svg
+  class="diagram"
+  id={id}
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox={`0 0 ${graph.width} ${graph.height}`}
+  width={graph.width}
+  height={graph.height}
+  role="img"
+  aria-label={label}
+>
+  <defs>
+    <pattern id={`dots${id}`} width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="0.9" fill="#cfcfcf" />
+    </pattern>
+  </defs>
+  <rect width={graph.width} height={graph.height} rx="3" fill="rgba(26,26,26,0.035)" />
+  <rect width={graph.width} height={graph.height} rx="3" fill={`url(#dots${id})`} />
+  <g class="lk" data-lo={graph.lo} stroke="#1a1a1a" stroke-opacity={graph.lo} stroke-width="0.6" fill="none">
+    {
+      graph.lines.map((line) =>
+        line.cut ? (
+          <path class="cut" stroke-opacity="0" d={line.d} data-a={line.a} data-b={line.b} />
+        ) : (
+          <path d={line.d} data-a={line.a} data-b={line.b} />
+        ),
+      )
+    }
+  </g>
+  {
+    graph.labels.map((name) => (
+      <text class="t gl" style="font-size:12px;fill:#6b6b6b" text-anchor="middle">{name.lines.map((line, k) => <tspan x={name.x} y={Math.round((name.y + k * name.step) * 10) / 10}>{line}</tspan>)}</text>
+    ))
+  }
+  {
+    graph.dots.map((dot) => (
+      <a
+        href="#"
+        class="node"
+        data-i={dot.i}
+        data-title={dot.title}
+        data-x={dot.x}
+        data-y={dot.y}
+        data-d={dot.d}
+        data-r={dot.r}
+        aria-label={dot.title}
+      >
+        <circle cx={dot.x} cy={dot.y} r="9" fill="transparent" stroke="none" />
+        <circle cx={dot.x} cy={dot.y} r={dot.r} fill={dot.color} />
+      </a>
+    ))
+  }
+  <g id={`${id}-tip`} data-tip visibility="hidden" pointer-events="none">
+    <rect height="20" rx="2" fill="#1a1a1a" />
+    <text class="t" style="fill:#f9f9f9;font-size:12.5px" y="14"></text>
+  </g>
+</svg>
