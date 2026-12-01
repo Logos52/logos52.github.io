@@ -9,7 +9,7 @@ Drawn from what is built: `index.html` (Home), `about.html` (article template), 
 | Article | about.html | Title, one grey summary line, optional full-width opener picture, text column with figures, right rail for page facts, captions and side notes. Template for every explainer, journal entry and project page |
 | Index | explainers.html, journal.html, projects.html | Title, one grey summary line, one figure, then the listing |
 
-Index figures: Explainers has the constellation, Journal has a month calendar in its rail, Projects has picture cards.
+Index figures: Explainers has the link graph, Journal has a month calendar in its rail, Projects has picture cards.
 
 ## Top bar
 Sticky, 49px, frosted. Left: mark, "Logos52 / Page". Right: Explainers, Projects, Journal, About, search (press / to focus), menu. The menu repeats the links and ends with sun and moon icons only.
@@ -27,7 +27,7 @@ Sticky, 49px, frosted. Left: mark, "Logos52 / Page". Right: Explainers, Projects
 | Rules | ink at 10 to 14% | white at 12 to 18% |
 | Highlighter | #e3f7fe | accent at 24% |
 
-Graph nodes use one lightness and chroma, hue only varies: oklch(0.66 0.13 H) with H = 235, 150, 345, 85, 290, 30, plus grey #9a9a9a.
+Graph nodes use one lightness and chroma, hue only varies: oklch(0.66 0.13 H) with H = 235, 150, 345, 85, 290, 30, then 192, 117, 57, 262, 317, 7 as more groups appear, plus grey #9a9a9a for a page with no links. Hues are handed out in the order of the groups' names, so a group keeps its colour as it grows or shrinks.
 
 ## Type
 IBM Plex Sans (variable, embedded) for text; Monaspace Neon for diagram labels only.
@@ -58,7 +58,7 @@ All Plex text: letter-spacing 0.034em, word-spacing 0.064em. Titles: -0.015em. D
 - Every picture comes from the content it represents.
 - Diagrams sit on a dot-paper panel (16px grid of pale dots on a faint tint), labels in Monaspace Neon, ink lines 1.5px, the usual path in blue 2px, return paths dashed.
 - One drawing language per figure. Hand-placed figures (Figure 1 on About) use arrows with a slight bow, about 3% of their length. Grid figures (the statechart) use straight arrows. Do not mix.
-- The constellation: real pages and real links only, flat (no link steeper than 45 degrees), dot size by link count, colour by section, titles on hover, no legend.
+- The Explainers graph: every wiki page a dot and every link a line, laid out as one linked graph so that groups come from the links (see Explainers graph, 29 Nov 2026). Dot size by link count, colour by group, titles on hover, no legend.
 - Journal activity: Home keeps the single row of week dots; the Journal page shows one month calendar at the top of its rail.
 - Project cards follow the NDC Whiteboard pattern: one picture in its own shape, a short bold title, one line beneath. A project without a picture gets its name set large on a plain tile.
 - Screenshots of money tools use demo data.
@@ -74,7 +74,7 @@ All Plex text: letter-spacing 0.034em, word-spacing 0.064em. Titles: -0.015em. D
 ## Index pages (revised)
 - Each section: a head with a hairline, one list of rows beneath, and a rail note beside it (count, plus the section hub's own description where one exists).
 - Figures are quiet: small, mostly grey, accent used sparingly. The Journal month calendar sits at the top of the rail and is green.
-- The Explainers graph follows the old Map: pages clustered into the five domain lobes in one flat band, the domain name above each lobe, dots sized by the square root of link count, faint links capped at three per page, titles on hover.
+- The Explainers graph is one linked graph of all the pages, in the Quartz and Obsidian manner (owner, 28 Nov). Groups show because of the links, each with its name beside it; dots are sized by the square root of link count; lines are faint and thin; titles show on hover. It replaced the five domain lobes on 29 Nov.
 - Chinese text is Traditional only, set in a Traditional font.
 
 ## Home page
