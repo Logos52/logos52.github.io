@@ -6,7 +6,7 @@ Source: `public/about/index.html`. The nav href is `/about/` in `src/layouts/Bas
 
 ## Sub-features
 
-- `about-title` is `header.mast span.title` text `How this wiki works`. The document title is `How this wiki works — Logos52`. `span.here` is `About`. `nav.meta-links a[href="/about/"]` has class `current`.
+- `about-title` is `header.mast span.title` text `How this wiki works`. The document title is `How this wiki works — Logos52`. `span.here` is `About`. On this static page, `nav.meta-links a[href="/about/"]` does not have class `current`. The same href inside `.mx-nav` does.
 - `about-theme` is `button[data-theme-set="dark"]` (`aria-label="Dark"`) and `button[data-theme-set="light"]` (`aria-label="Light"`), inside `details.menu`. The click sets `html[data-theme]` and `localStorage` key `logos52-theme`. The buttons are in the menu, so the menu has to be open.
 - `about-search` is the same `input#site-search` markup, with its own inline filter script in this file.
 - `about-notes` are three `aside.note` elements (`note-1`, `note-2`, `note-3`) and three `a.sidenote-ref` markers, written in this file. They do not come from `src/lib/article-extras.ts`. An inline `placeRail` in this file sets `position: absolute` and `top` so each note sits in the same column as `#article-facts`, level with its marker, at width above `46rem`.
