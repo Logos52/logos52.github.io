@@ -22,7 +22,7 @@ export default defineConfig({
     '/graph': '/explainers/',
     '/archive': '/projects/',
   },
-  integrations: [sitemap({ filter: includeInSitemap }), pagefind(), organicGraphIntegration()],
+  integrations: [sitemap({ filter: includeInSitemap, customPages: designedProjectPages() }), pagefind(), organicGraphIntegration()],
   vite: {
     plugins: [
       {
@@ -45,3 +45,8 @@ export default defineConfig({
     },
   },
 });
+
+function designedProjectPages(): string[] {
+  const names = ['builders-logs-2026', 'tsumugu-ed', 'wnac'];
+  return names.map((name) => 'https://logos52.github.io/projects/' + name + '/');
+}
