@@ -89,7 +89,7 @@ Home (`src/pages/index.astro`):
 
 - `div#page-home`. `a.wordmark` text `Logos52`. The lede is `#intro`.
 - `section#work` `h1` `Projects`, `section#journal` `h1` `Journal`, `section#explainers` `h1` `Explainers`, and `h1` `Top of mind`.
-- The Explainers column includes `figure.home-map > svg#hmap.diagram` (`LinkedGraph`, no `text.gl`). Dots are `a.node` with `href="#"`. Hover shows `#hmap-tip`. A click stays on `/`.
+- The Explainers column includes `figure.home-map` `svg#hmap.diagram` (`LinkedGraph`). Nodes are `a.node` with `href="#"`.
 
 Article (`src/pages/[...slug].astro` → `src/layouts/Note.astro`):
 
@@ -101,7 +101,7 @@ Article (`src/pages/[...slug].astro` → `src/layouts/Note.astro`):
 - `h2` `Linked from` and `div.lf` when anything links here
 - Figures and side notes are not on every note. The pages, the `a.sidenote-ref` markers, and the `button.fig-open` diagram control are in `features/wiki-page.md`. Builders' Logs 2026 has neither.
 
-Explainers (`/explainers/`, `src/pages/explainers.astro`): `span.title` is `Explainers`. The graph is `LinkedGraph`: `svg#hmap` inside `.hmap-wide` at laptop width, `svg#hmapn` inside `.hmap-narrow` under `45.98rem`, with `text.gl` group labels. View buttons are `Sections`, `A to Z`, `Recently updated`. Topic cards are `.ex-hubs a`.
+Explainers (`/explainers/`, `src/pages/explainers.astro`): `span.title` is `Explainers`. View buttons are `Sections`, `A to Z`, `Recently updated`. Topic cards are `.ex-hubs a`.
 
 Journal (`/journal/`, `src/pages/journal.astro`): `span.title` is `Journal`. View buttons are `Months`, `Two tracks`, `Year`, `Threads`, plus `AI news`.
 

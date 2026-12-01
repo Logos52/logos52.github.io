@@ -7,7 +7,7 @@ Source: `public/projects/tsumugu-story-board/index.html` (the landing). The tool
 ## Sub-features
 
 - `board-title` is `header.mast span.title` text `Tsumugu Story Board`. The page is `div#page-project`.
-- `board-maps` are the three `a.sbp-map` links under the `Board` heading. Their hrefs are `/projects/tsumugu-story/board/#view=lanes&book=1`, `#view=grid&book=1`, and `#view=wall&book=1`. The visible names under those maps are `Lanes`, `Grid`, and `Wall`. The `Binder` heading has three more `a.sbp-map` links, `Cards`, `Outline`, and `Read`. Those are the binder, not this feature. Do not count every `a.sbp-map` on the page.
+- `board-maps` are the three `a.sbp-map` links under the `Board` heading. Their hrefs are `/projects/tsumugu-story/board/#view=lanes&book=1`, `/projects/tsumugu-story/board/#view=grid&book=1`, and `/projects/tsumugu-story/board/#view=wall&book=1`. The visible names are `Lanes`, `Grid`, and `Wall`. The Binder heading uses the same class for three other links. Count the Board three, not every `a.sbp-map` on the page.
 - `board-views` live on the tool page, not the landing. After that page's script runs, `#views` holds `button[data-view="lanes"]`, `button[data-view="grid"]`, and `button[data-view="wall"]`. Lanes starts `aria-pressed="true"` when the URL has no hash, or `#view=lanes`. The Grid and Wall map links open with that view pressed and Lanes `aria-pressed="false"`. A click moves `aria-pressed="true"` onto the chosen button.
 
 ## How to get to it (user POV)

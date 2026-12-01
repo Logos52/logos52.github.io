@@ -1,6 +1,6 @@
 # Journal
 
-The journal is a month board with four views and an AI-news toggle. An entry row opens a journal note. A news row opens off this site in a new tab. A Year row stays on `/journal/` and selects that month.
+The journal is a month board with four views and an AI-news toggle. A row opens a journal note. A Year row stays on `/journal/` and selects that month.
 
 Source: `src/pages/journal.astro` (`section="journal"`), `src/lib/journal-board.ts`, `src/data/journal-surface.json`, `src/scripts/ndc-board.ts` (`bindViews`, `bindJournal`).
 
@@ -38,4 +38,4 @@ Preconditions:
 
 - There is no `/journal/calendar/` link on this page.
 - `a.jr-row` is not a search row. Typing in `#site-search` on this page does not hide those rows. Enter leaves for `/?q=`.
-- News links use `target="_blank"`. An entry link stays on this origin. A Year row does not open a note. Do not require a particular entry title. A day that matches a `journal-surface.json` row shows that row's title. Other days show the note title. News titles come from the surface file.
+- News links use `target="_blank"`. An entry link stays on this origin. Do not require a particular entry title. The note supplies the title. A matching row in `journal-surface.json` can replace it. News titles come from the surface file.

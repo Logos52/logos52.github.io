@@ -2,7 +2,7 @@
 
 The menu is the panel behind `summary[aria-label="Menu"]`. It holds Settings and Tools. The four header links stay in `nav.meta-links` at laptop width. This panel is not how you reach Explainers, Projects, Journal, or About on a wide window.
 
-Source: `src/layouts/Base.astro` (the `details.menu` markup), `public/site/settings.js`, `public/site/menu.js`, `src/styles/ndc/settings.css`, `src/styles/ndc/chrome.css`, `src/pages/site/pages.json.ts`. Static pages copy a panel and load the same two scripts. About and the Tsumugu hub include the GitHub and History links. The story, core, and story-board pages leave those two out.
+Source: `src/layouts/Base.astro` (the `details.menu` markup), `public/site/settings.js`, `public/site/menu.js`, `src/styles/ndc/settings.css`, `src/styles/ndc/chrome.css`, `src/pages/site/pages.json.ts`. Static pages copy a panel and load the same two scripts.
 
 ## Sub-features
 
@@ -37,4 +37,4 @@ Preconditions:
 
 - `.mx-nav` (Home and the four section links) is `display: none` above `45.98rem`. It appears only when `nav.meta-links` is hidden.
 - A fresh profile has `logos52-notes` unset, and the script treats that as `on`. A later drive of Bear Hunter must turn Side comments back on if this drive left them off.
-- Opening the menu starts the fetch of `/site/pages.json`. If that list is already in, the click follows the chosen href. If it is not in yet, the click waits for the fetch and then navigates. Drive it with the menu already open.
+- Random page does nothing useful until `/site/pages.json` returns. The menu fetches it when `details.menu` opens.
