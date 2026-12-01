@@ -43,12 +43,18 @@
 }
 .archived a {
   display: grid;
-  grid-template-columns: minmax(0, 16em) minmax(0, 1fr);
-  column-gap: 28px;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: 2px;
   padding: 11px 0;
   border-top: 1px solid var(--line);
   text-decoration: none;
   color: var(--mute);
+}
+@media (min-width: 46rem) {
+  .archived a {
+    grid-template-columns: minmax(0, 16em) minmax(0, 1fr);
+    column-gap: 28px;
+  }
 }
 .archived a b { color: var(--ink); font-weight: 700; }
 .archived a:hover b { color: var(--link); }
