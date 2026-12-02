@@ -3,11 +3,9 @@ import { readFileSync } from 'node:fs';
 import { getCollection } from 'astro:content';
 import Shell from '../layouts/Shell.astro';
 import '../styles/ndc/page-home.css';
-import LinkedGraph from '../components/LinkedGraph.astro';
+import HomeMap from '../components/HomeMap.astro';
+import { requireHomeMap } from '../lib/home-hmap';
 import { deriveTitle } from '../lib/note';
-import { buildGraph } from '../lib/graph';
-import { layoutLinked } from '../linked-graph/linked-graph';
-import { homePanel } from '../linked-graph/panel';
 import { buildJournalBoard } from '../lib/journal-board';
 
 const intro = readFileSync('src/data/home-intro.html', 'utf8');
@@ -19,18 +17,14 @@ const featured = readFileSync('src/data/home-pages.html', 'utf8');
 const notes = await getCollection('notes');
 const wiki = notes.filter((n) => n.id.startsWith('wiki/'));
 const board = buildJournalBoard(notes);
-const graph = layoutLinked(
-  buildGraph(
-    wiki.map((n) => ({
-      slug: n.id,
-      title: deriveTitle(n.data, n.id, n.body),
-      type: typeof n.data.type === 'string' ? n.data.type : '',
-      body: n.body ?? '',
-      domain: typeof n.data.domain === 'string' ? n.data.domain : undefined,
-    })),
-  ),
-  homePanel(),
+const map = requireHomeMap(
+  wiki.map((n) => ({
+    slug: n.id,
+    title: deriveTitle(n.data, n.id, n.body),
+    body: n.body ?? '',
+  })),
 );
+const mapLabel = `The ${map.nodes.length} most linked of ${wiki.length} wiki pages, as a graph coloured by section`;
 
 const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const newest = board.newest[0];
@@ -129,7 +123,7 @@ const activeCount = weeks.filter((w) => w.on).length;
           <h1>Explainers</h1>
           <p class="kicker"><a href="/explainers/"><span data-count="explainers">{wiki.length}</span> pages</a></p>
         </header>
-        <figure class="home-map"><LinkedGraph graph={graph} id="hmap" label={`The ${graph.dots.length} most linked of ${graph.pages} wiki pages, as a graph coloured by group`} /></figure>
+        <HomeMap width={map.width} height={map.height} nodes={map.nodes} edges={map.edges} label={mapLabel} />
         <div class="pages" set:html={featured} />
         <p class="more"><a href="/explainers/">All pages</a></p>
       </section>
