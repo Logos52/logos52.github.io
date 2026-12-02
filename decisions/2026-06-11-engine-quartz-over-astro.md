@@ -13,7 +13,6 @@ tags:
   - quartz
 links:
   - "[[journal/2026-06-11-living-atlas-and-decision-writing]]"
-  - "[[decisions/2026-06-11-living-atlas-design]]"
   - "[[decisions/2026-07-09-engine-astro-supersedes-quartz]]"
 ---
 
