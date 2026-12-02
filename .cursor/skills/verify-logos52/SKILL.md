@@ -103,7 +103,7 @@ Article (`src/pages/[...slug].astro` → `src/layouts/Note.astro`):
 
 Explainers (`/explainers/`, `src/pages/explainers.astro`): `span.title` is `Explainers`. View buttons are `Sections`, `A to Z`, `Recently updated`. Topic cards are `.ex-hubs a`.
 
-Journal (`/journal/`, `src/pages/journal.astro`): `span.title` is `Journal`. View buttons are `Months`, `Two tracks`, `Year`, `Threads`, plus `AI news`.
+Journal (`/journal/`, `src/pages/journal.astro`): `span.title` is `Journal`. View buttons are `Months`, `Two tracks`, `Year`, `Threads`, plus `AI news`. `AI news` is visible only on Months. Threads groups by the note's `thread` tag. Only the Tsumugu section drops a leading `Tsumugu:` (or a dash after the word). The row markup is `src/components/JournalRow.astro`: a note is `a.jr-row`, a surface slot with no note is `div.jr-row`.
 
 Projects (`/projects/`, `src/pages/projects.astro`): `span.title` is `Projects`. View buttons are `Whiteboard`, `List`, `Activity`. The six cards link to on-site pages. List rows carry a thumb. Styles are `src/styles/ndc/page-projects-1.css` and `page-projects-2.css`.
 
