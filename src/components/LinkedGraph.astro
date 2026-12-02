@@ -1,5 +1,6 @@
 ---
 import type { layoutLinked } from '../linked-graph/linked-graph';
+import { slugToUrl } from '../lib/slug';
 
 type Props = { graph: ReturnType<typeof layoutLinked>; id: string; label: string };
 const { graph, id, label } = Astro.props;
@@ -41,7 +42,7 @@ const { graph, id, label } = Astro.props;
   {
     graph.dots.map((dot) => (
       <a
-        href="#"
+        href={slugToUrl(dot.slug)}
         class="node"
         data-i={dot.i}
         data-title={dot.title}

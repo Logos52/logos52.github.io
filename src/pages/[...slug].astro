@@ -9,7 +9,8 @@ import { buildBacklinks, type NoteInput as BacklinkNoteInput } from '../lib/back
 import type { BacklinkIndex } from '../lib/types';
 
 export const getStaticPaths = (async () => {
-  const owned = new Set(['about', 'journal/index', 'projects/index', 'projects/tsumugu', 'personal/index', 'notes/index']);
+  const designed = ['projects/tsumugu', 'projects/tsumugu-ed', 'projects/builders-logs-2026', 'projects/wnac'];
+  const owned = new Set(['about', 'journal/index', 'projects/index', 'personal/index', 'notes/index', ...designed]);
   const notes = await getCollection('notes');
   return notes
     .filter((entry) => simplifySlug(entry.id) !== '/' && !owned.has(entry.id))

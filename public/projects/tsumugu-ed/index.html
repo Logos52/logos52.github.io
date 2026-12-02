@@ -1,0 +1,1123 @@
+<!doctype html>
+<html lang="en" data-page="home">
+<head>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tsumugu Encoding Dictionary — Logos52</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%224%206%2040%2040%22%3E%3Cpath%20d%3D%22M24%2025%20L11%2025%20M24%2025%20L31%2038%22%20stroke%3D%22%231a1a1a%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2225%22%20r%3D%226.5%22%20fill%3D%22%231a1a1a%22/%3E%3Ccircle%20cx%3D%2211%22%20cy%3D%2225%22%20r%3D%224%22%20fill%3D%22%231a1a1a%22/%3E%3Ccircle%20cx%3D%2231%22%20cy%3D%2238%22%20r%3D%224%22%20fill%3D%22%231a1a1a%22/%3E%3Ccircle%20cx%3D%2238%22%20cy%3D%2213%22%20r%3D%223.5%22%20fill%3D%22%231a1a1a%22/%3E%3C/svg%3E">
+<script src="/site/settings.js"></script>
+<style>
+
+
+
+
+
+
+
+:root {
+  --bg: #f9f9f9;
+  --ink: #1a1a1a;
+  --surface: #ffffff;
+  --accent: #00c3ff;
+  --link: #0090cc;
+  --line: rgba(26,26,26,0.10);
+  --hair: rgba(26,26,26,0.14);
+  --mute: rgba(26,26,26,0.70);
+  --faded: rgba(26,26,26,0.46);
+  --wash: rgba(0,195,255,0.10);
+  --mark: #e3f7fe;
+  --font: "IBM Plex Sans", system-ui, sans-serif;
+  --neon: "Monaspace Neon", ui-monospace, monospace;
+  --bar-h: 49px;
+  --pad-x: 32px;
+  --page-width: 992px;
+  --inner-width: 928px;
+  --rail-width: 196px;
+  --rail-gap: 144px;
+  --col-gap: 64px;
+  --section-gap: 44px;
+  --measure: 588px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; padding: 0; }
+html {
+  background: var(--bg);
+  color: var(--ink);
+  overflow-wrap: break-word;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+  scroll-padding-top: 68px;
+}
+body {
+  font: 400 14px/20.5px var(--font);
+  color: var(--ink);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+img, svg { max-width: 100%; height: auto; vertical-align: middle; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+#work, #journal, #explainers, #mind, #intro, #note-1, #note-2, #note-3, #ref-1, #ref-2, #ref-3 {
+  scroll-margin-top: 68px;
+}
+
+/* Sticky frosted iA bar, 49px, content edges aligned to the 928px inner page */
+.ia-bar {
+  position: sticky;
+  top: 0;
+  z-index: 80;
+  height: var(--bar-h);
+  background: rgba(249,249,249,0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.ia-bar-inner {
+  max-width: var(--page-width);
+  width: 100%;
+  height: var(--bar-h);
+  margin: 0 auto;
+  padding: 0 var(--pad-x);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.crumb {
+  display: flex;
+  align-items: baseline;
+  min-width: 0;
+  font: 400 14.5px/20px var(--font);
+  color: var(--ink);
+  white-space: nowrap;
+}
+.crumb .brand { font-weight: 700; letter-spacing: -0.02em; color: inherit; }
+.crumb .slash { opacity: 0.35; margin: 0 0.35em; font-weight: 400; }
+.crumb .here { font-weight: 400; color: var(--ink); }
+.crumb a:hover { color: var(--link); }
+
+.bar-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex: none;
+}
+.meta-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font: 400 14.5px/20px var(--font);
+}
+.meta-links a { color: var(--ink); }
+.meta-links a:hover { color: var(--link); }
+
+.menu { position: relative; flex: none; }
+.menu summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin: 0 -4px 0 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: var(--ink);
+}
+.menu summary::-webkit-details-marker,
+.menu summary::marker { display: none; content: none; }
+.menu summary svg {
+  width: 22px; height: 22px;
+  fill: none; stroke: currentColor;
+  stroke-width: 2; stroke-linecap: round;
+}
+.menu[open] summary { color: var(--accent); }
+.menu nav {
+  position: absolute;
+  right: -4px;
+  top: calc(100% + 8px);
+  z-index: 90;
+  width: 291px;
+  padding: 10px 0;
+  background: var(--surface);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.16), 0 0 0 1px rgba(0,0,0,0.08);
+}
+.menu nav a {
+  display: block;
+  position: relative;
+  padding: 7px 18px 7px 20px;
+  font: 700 16px/22px var(--font);
+  color: var(--ink);
+  background: transparent;
+}
+.menu nav a:hover { background: #f2f2f2; }
+.menu nav a.current {
+  background: var(--wash);
+  box-shadow: inset 3px 0 0 var(--accent);
+  color: #0090cc;
+}
+
+.page {
+  max-width: var(--page-width);
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px var(--pad-x) 64px;
+}
+.top-block, .columns, .omit {
+  width: 100%;
+  max-width: var(--inner-width);
+}
+
+.top-block { position: relative; display: flex; flex-direction: column; }
+@media (min-width: 46rem) {
+  .top-block {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--rail-width);
+    column-gap: var(--rail-gap);
+    align-items: start;
+    width: 100%;
+    max-width: var(--inner-width);
+  }
+  .top-block > .intro-col { grid-column: 1; min-width: 0; max-width: none; }
+  .top-block > aside.org { grid-column: 2; width: var(--rail-width); max-width: var(--rail-width); }
+}
+
+.mast {
+  display: flex;
+  flex-flow: wrap;
+  align-items: baseline;
+  margin: 0 0 10px;
+  line-height: 1.05;
+}
+.mast .wordmark,
+.mast .title {
+  font: 700 31px/1.05 var(--font);
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+.mast a { color: inherit; }
+.mast a:hover { color: var(--link); }
+
+/* Home intro: 14.5px / 1.56 across the 588px lead */
+#intro {
+  max-width: var(--measure);
+  font: 400 14.5px/1.56 var(--font);
+  color: var(--ink);
+}
+#intro p { margin: 0 0 0.8em; }
+#intro p:last-child { margin-bottom: 0; }
+
+/* Home jump menu: quiet left rule, muted labels, no cyan dots */
+#page-home aside.org {
+  border-left: 1px solid rgba(26,26,26,0.10);
+  padding-left: 16px;
+  font: 400 13px/18px var(--font);
+  color: var(--ink);
+}
+aside.org h6 {
+  margin: 12px 0 3px;
+  font: 700 10.5px/14px var(--font);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(26,26,26,0.46);
+}
+aside.org h6:first-of-type { margin-top: 0; }
+aside.org ul { list-style: none; margin: 0; }
+aside.org li { margin: 0; }
+aside.org a {
+  font: 400 13px/18px var(--font);
+  color: var(--ink);
+}
+aside.org a:hover { color: var(--link); }
+aside.org p { margin: 0 0 2px; }
+
+
+
+
+
+.columns {
+  display: flex;
+  flex-flow: row wrap;
+  margin-top: 56px;
+  width: 100%;
+  max-width: var(--inner-width);
+}
+@media (min-width: 46rem) {
+  .columns {
+    display: grid;
+    grid-template-columns: 13fr 13fr 28fr;
+    column-gap: var(--col-gap);
+    row-gap: 0;
+    flex-flow: unset;
+    gap: unset;
+    column-gap: var(--col-gap);
+  }
+  .columns > .col-narrow,
+  .columns > .col-wide {
+    flex: none;
+    width: auto;
+    max-width: none;
+    min-width: 0;
+  }
+}
+
+/* Shared header bar so first rows share a baseline */
+.col-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  height: 30px;
+  margin: 0;
+  padding: 0 0 8px;
+  box-sizing: border-box;
+  border-bottom: 1px solid rgba(26,26,26,0.14);
+}
+.columns h1,
+.col-head h1 {
+  margin: 0;
+  font: 700 18px/22px var(--font);
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.col-head .kicker {
+  margin: 0;
+  font: 400 12px/22px var(--font);
+  color: var(--faded);
+  white-space: nowrap;
+  flex: none;
+}
+.col-head .kicker a { color: var(--link); }
+.col-head .kicker a:hover { text-decoration: underline; text-underline-offset: 2px; }
+#mind.col-head, .col-head#mind { margin-top: var(--section-gap); }
+
+.works > a, .pages > a, .journal > a {
+  display: block;
+  margin: 0;
+  padding: 9px 0;
+  color: inherit;
+}
+.works > a + a, .pages > a + a, .journal > a + a {
+  border-top: 1px solid rgba(26,26,26,0.08);
+}
+.works h3, .pages h3, .journal h3 {
+  margin: 0 0 2px;
+  font: 700 14.5px/20px var(--font);
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.works h3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.works h3 .title-text { min-width: 0; }
+.works a:hover h3, .pages a:hover h3, .journal a:hover h3 { color: var(--link); }
+.works p, .pages p, .journal p {
+  margin: 0;
+  font: 400 13px/18px var(--font);
+  color: var(--mute);
+}
+
+.journal time {
+  display: block;
+  font: 400 11px/14px var(--font);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--faded);
+  margin: 0 0 1px;
+}
+.mind p {
+  margin: 0;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(26,26,26,0.08);
+  font: 400 13px/18px var(--font);
+  color: var(--mute);
+}
+.more {
+  margin-top: 8px;
+  font: 400 13px/18px var(--font);
+}
+.more a { color: var(--link); }
+.more a:hover { text-decoration: underline; text-underline-offset: 2px; }
+.omit {
+  margin-top: var(--section-gap);
+  font: 400 13px/18px var(--font);
+  color: var(--faded);
+}
+
+/* --- mock additions --- */
+.mark-bar { width: 15px; height: 15px; margin-right: 6px; vertical-align: -2px; }
+.mast .wordmark { display: inline-flex; align-items: center; gap: 9px; }
+.mark-mast { width: 26px; height: 26px; flex: none; }
+.works > a { display: flex; gap: 10px; align-items: flex-start; }
+.works .thumb { flex: none; width: 40px; height: 40px; border-radius: 6px; margin-top: 1px; }
+.works .work-text { min-width: 0; }
+.weeks { flex: none; align-self: center; }
+.home-map { margin: 10px 0 2px; }
+.home-map svg { display: block; width: 100%; height: auto; border-radius: 3px; }
+#hmap text { font-family: var(--neon); }
+#hmap .t { font-size: 10.5px; fill: #1a1a1a; }
+#hmap .a { font-size: 10.5px; font-style: italic; fill: #0094d0; }
+#hmap .h { font-size: 9px; font-weight: 700; letter-spacing: .08em; fill: #999; }
+#hmap a:hover .t { fill: #0090cc; }
+#hmap a:hover circle { stroke: #0094d0; }
+i.mark { font-style: normal; padding: 0.1em 0.12em; background: var(--mark); color: var(--ink); }
+
+/* IBM Plex Sans variable (100–700), embedded so weight 450 works offline */
+
+
+/* --- iA type scale, optically matched to IBM Plex Sans.
+   Every iA size is multiplied by k = 45/43 so Plex's lowercase stands as tall as iA Sans's;
+   leading is divided by k so the distance between lines stays the same as iA's.
+   Weight 450 and the extra letter and word spacing make up for Plex's thinner strokes and narrower set. --- */
+:root {
+  --t-micro: clamp(12.558px, 12.082px + 0.149vw, 13.605px);
+  --t-small: clamp(15.698px, 15.222px + 0.149vw, 16.744px);
+  --t-body: clamp(17.791px, 16.363px + 0.446vw, 20.930px);
+  --t-section: clamp(23.023px, 21.121px + 0.594vw, 27.209px);
+  --t-title: clamp(29.302px, 26.449px + 0.892vw, 35.581px);
+  --w-text: 450;
+}
+html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+:where(body *) { letter-spacing: 0.034em; word-spacing: 0.064em; }
+#hmap, #hmap * { letter-spacing: 0; word-spacing: 0; }
+:root { --page-width: 1024px; --inner-width: 960px; --col-gap: 40px; }
+@media (min-width: 46rem) { .columns { grid-template-columns: 17fr 15fr 24fr; } }
+body { font: var(--w-text) var(--t-small)/1.4333 var(--font); font-feature-settings: "dlig"; font-variant-ligatures: normal; }
+#intro { font: var(--w-text) clamp(16.744px, 16.1px + 0.2vw, 18.2px)/1.4333 var(--font); }
+.crumb, .meta-links { font-size: var(--t-small); font-weight: var(--w-text); }
+.mast .wordmark, .mast .title { font: 700 var(--t-title)/1.051 var(--font); letter-spacing: -0.015em; word-spacing: 0; }
+#page-home aside.org, aside.org a, aside.org p { font: var(--w-text) var(--t-small)/1.386 var(--font); }
+aside.org h6 { font: 700 var(--t-micro)/1.194 var(--font); }
+.col-head { height: auto; min-height: 30px; }
+.weeks { flex: 0 1 117px; min-width: 96px; width: auto; max-width: 100%; height: auto; align-self: center; }
+#journal .col-head { align-items: center; }
+.columns h1, .col-head h1 { font: 700 var(--t-section)/1.099 var(--font); letter-spacing: 0.01em; }
+.col-head .kicker { font: var(--w-text) var(--t-small)/1.386 var(--font); }
+.works h3, .pages h3, .journal h3 { font: 700 var(--t-small)/1.194 var(--font); letter-spacing: 0.034em; }
+.works p, .pages p, .journal p, .mind p { font: var(--w-text) var(--t-small)/1.338 var(--font); }
+.journal time { font: var(--w-text) var(--t-micro)/1.386 var(--font); }
+.more { font: var(--w-text) var(--t-small)/1.386 var(--font); }
+/* Top of mind: full-width band under the three columns */
+.mind-wide { width: 100%; max-width: var(--inner-width); }
+.mind-wide .mind { display: block; padding-left: 1.2em; }
+.mind-wide .mind p { display: list-item; list-style: disc; border-bottom: 0; padding: 8px 0 0 2px; }
+.mind-wide .mind p::marker { color: var(--faded); }
+/* Menu settings */
+.menu-set { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 8px; padding: 12px 18px 4px 20px; border-top: 1px solid var(--line); font: var(--w-text) var(--t-small)/1.2 var(--font); color: var(--mute); }
+.menu-set .seg { display: flex; gap: 2px; padding: 2px; border-radius: 8px; background: var(--line); }
+.menu-set button { appearance: none; border: 0; border-radius: 6px; padding: 5px 9px; background: transparent; color: var(--ink); font: var(--w-text) var(--t-micro)/1.2 var(--font); letter-spacing: 0.034em; cursor: pointer; }
+.menu-set button[aria-pressed="true"] { background: var(--surface); font-weight: 700; box-shadow: 0 0 0 1px var(--line); }
+
+/* Dark mode */
+html[data-theme="dark"] {
+  --bg: #1f2021; --ink: #ececea; --surface: #2c2d2e; --link: #4cc9f5;
+  --line: rgba(255,255,255,0.12); --hair: rgba(255,255,255,0.18);
+  --mute: rgba(237,237,237,0.74); --faded: rgba(237,237,237,0.56);
+  --wash: rgba(0,195,255,0.16); --mark: rgba(0,195,255,0.24);
+  color-scheme: dark;
+}
+html[data-theme="dark"] .ia-bar { background: rgba(31,32,33,0.88); }
+html[data-theme="dark"] .menu nav { box-shadow: 0 8px 24px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.12); }
+html[data-theme="dark"] .menu nav a:hover { background: rgba(255,255,255,0.08); }
+html[data-theme="dark"] .menu nav a.current { color: var(--link); }
+html[data-theme="dark"] #page-home aside.org { border-left-color: var(--line); }
+html[data-theme="dark"] aside.org h6 { color: var(--faded); }
+html[data-theme="dark"] .col-head { border-bottom-color: var(--hair); }
+html[data-theme="dark"] .works > a + a, html[data-theme="dark"] .pages > a + a, html[data-theme="dark"] .journal > a + a { border-top-color: var(--line); }
+html[data-theme="dark"] .mark-bar, html[data-theme="dark"] .mark-mast { filter: invert(1); }
+html[data-theme="dark"] #hmap { filter: invert(1) hue-rotate(180deg); }
+html[data-theme="dark"] .weeks circle[fill="#d4d4d4"] { fill: #48494b; }
+/* Muted light ground */
+:root { --bg: #f6f6f5; }
+.ia-bar { background: rgba(246,246,245,0.88); }
+
+/* Search in the top bar */
+.bar-search { position: relative; display: flex; align-items: center; flex: 0 1 170px; min-width: 96px; }
+.bar-search svg { position: absolute; left: 9px; width: 14px; height: 14px; fill: none; stroke: var(--faded); stroke-width: 1.6; stroke-linecap: round; pointer-events: none; }
+.bar-search input { width: 100%; height: 30px; padding: 0 26px 0 29px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); font: var(--w-text) var(--t-small)/1 var(--font); letter-spacing: 0.034em; outline: none; -webkit-appearance: none; appearance: none; }
+.bar-search input::placeholder { color: var(--faded); }
+.bar-search input:focus { border-color: var(--link); }
+.bar-search kbd { position: absolute; right: 8px; font: 400 11px/1 var(--neon); color: var(--faded); pointer-events: none; }
+.bar-search input:focus + kbd, .bar-search input:not(:placeholder-shown) + kbd { display: none; }
+[data-search-hide] { display: none !important; }
+#hmap a.node[data-search-dim] { opacity: 0.15; }
+/* Appearance: icons only */
+.menu-set { justify-content: flex-start; }
+.menu-set button { display: flex; align-items: center; justify-content: center; width: 34px; height: 28px; padding: 0; }
+.menu-set button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.menu-set button:not([aria-pressed="true"]) { color: var(--faded); }
+/* Vertical rhythm: more air under the top bar, a little less between intro and columns */
+:root { --space-top: 40px; --space-intro: 52px; }
+.page { padding-top: var(--space-top); }
+.columns { margin-top: var(--space-intro); }
+.works > a, .pages > a, .journal > a { padding: 11px 0; }
+/* --- Index pages (Explainers, Journal, Projects) --- */
+.abstract { margin: 0; max-width: var(--measure); font: var(--w-text) calc(var(--t-small) - 1.5px)/1.5 var(--font); color: rgba(26,26,26,0.62); }
+html[data-theme="dark"] .abstract { color: rgba(236,236,234,0.62); }
+.mast { margin-bottom: 12px; }
+.index-figure { margin: 28px 0 0; }
+.index-figure svg { display: block; width: 100%; height: auto; border-radius: 3px; }
+.index-cols { columns: 3 250px; column-gap: var(--col-gap); margin-top: var(--space-intro); }
+.index-cols section { margin: 0 0 36px; }
+.index-cols .col-head { break-after: avoid; }
+.index-cols .pages > a, .index-cols .journal > a { break-inside: avoid; }
+.heat { display: block; max-width: 100%; height: auto; color: var(--ink); }
+.band-head { margin-top: var(--space-intro); }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 36px 32px; align-items: start; margin-top: 20px; }
+.cards > a { display: block; transition: opacity .15s; }
+.cards > a:hover { opacity: 0.8; }
+.cards img, .cards .tile { display: block; width: 100%; height: auto; border-radius: 3px; }
+.cards .tile { aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; padding: 16px; background: var(--surface); color: var(--ink); font: 700 var(--t-title)/1.05 var(--font); letter-spacing: -0.015em; text-align: center; }
+.cards h3 { margin: 10px 0 2px; font: 700 var(--t-small)/1.194 var(--font); }
+.cards p { margin: 0; font: var(--w-text) var(--t-small)/1.338 var(--font); color: var(--mute); }
+/* Index listings: each section has a full-width head, its rows flow in columns beneath */
+.index-cols { columns: auto; }
+.index-cols .pages, .index-cols .journal { columns: 3 250px; column-gap: var(--col-gap); }
+.index-cols .pages > a, .index-cols .journal > a { border-top: 0; border-bottom: 1px solid var(--line); }
+.index-cols .pages p { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.index-figure svg.heat { width: auto; max-width: 100%; height: 56px; }
+/* --- Index pages, list language: one list in the body (2/3), commentary in the rail (1/3) --- */
+.ix-top, .ix-sec { display: grid; grid-template-columns: minmax(0, 1fr) 260px; column-gap: 44px; align-items: start; }
+.ix-sec { margin-top: 44px; }
+.ix-figure { margin: 28px 0 0; }
+.ix-figure svg { display: block; width: 100%; height: auto; border-radius: 3px; }
+.ix-note { margin-top: 4px; padding-left: 12px; border-left: 1.5px solid var(--hair); font: var(--w-text) var(--t-small)/1.386 var(--font); color: var(--mute); }
+.ix-note b { display: block; margin-bottom: 4px; font: 700 var(--t-micro)/1.2 var(--font); letter-spacing: 0.08em; text-transform: uppercase; color: var(--faded); }
+.ix-sec .pages p { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ix-sec .journal > a { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); column-gap: 16px; align-items: baseline; padding: 7px 0; }
+.ix-sec .journal time { margin: 0; }
+.ix-sec .journal h3 { margin: 0; font-weight: var(--w-text); }
+.heat-s { display: block; width: 117px; height: auto; margin-top: 6px; color: var(--ink); }
+@media (max-width: 45.98rem) { .ix-top, .ix-sec { grid-template-columns: minmax(0, 1fr); } .ix-note { margin-top: 10px; } }
+/* Chinese text uses Traditional letterforms */
+:root { --font: "IBM Plex Sans", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif; }
+/* --- Journal: full body width. Month, synopsis wrapping a small green calendar, then the entries. --- */
+.jm { margin-top: 44px; }
+.mast + .jm { margin-top: 24px; }
+.jm-cal { float: right; width: 62px; height: auto; margin: 18px 0 0 24px; color: var(--ink); }
+.jm-syn { text-wrap: wrap; }
+.jm-syn { margin: 14px 0 0; font: var(--w-text) clamp(16.744px, 15.6px + 0.3vw, 18.8px)/1.4333 var(--font); }
+.jm .journal { clear: both; margin-top: 18px; border-top: 1px solid var(--line); }
+.jm .journal > a { display: grid; grid-template-columns: 4.5em minmax(0, 1fr); column-gap: 16px; align-items: baseline; padding: 7px 0; border-top: 0; border-bottom: 1px solid var(--line); }
+.jm .journal time { margin: 0; text-transform: none; letter-spacing: 0.034em; }
+.jm .journal h3 { margin: 0; font-weight: var(--w-text); }
+/* Journal weeks: each month in four parts (days 1–7, 8–14, 15–21, 22 to the end), each with its own line */
+.jm-weeks { clear: both; padding-top: 6px; }
+.jw { display: grid; grid-template-columns: 2.2em minmax(0, 1fr); column-gap: 8px; align-items: baseline; margin-top: 22px; }
+.jw-n { font: 700 var(--t-small)/1.4 var(--font); color: var(--faded); }
+.jw-syn { margin: 0; font: var(--w-text) var(--t-small)/1.4 var(--font); color: var(--ink); }
+.jw .journal { margin-top: 8px; border-top: 0; }
+.jw .journal > a { padding: 4px 0; border-bottom: 0; grid-template-columns: 4em minmax(0, 1fr); }
+.jw .journal h3 { color: var(--mute); }
+.jw .journal > a:hover h3 { color: var(--link); }
+/* Journal: four week columns under each month's paragraph (days 1–7, 8–14, 15–21, 22 to the end) */
+.jm-weeks { clear: both; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 28px; row-gap: 28px; align-items: start; margin-top: 26px; padding-top: 0; }
+@media (max-width: 45.98rem) { .jm-weeks { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.jm-weeks .jw { display: block; margin-top: 0; padding-top: 10px; border-top: 1px solid var(--hair); }
+.jm-weeks .jw-n { display: block; margin-bottom: 6px; font: 700 var(--t-small)/1.2 var(--font); color: var(--faded); }
+.jw-empty .jw-n { opacity: 0.5; }
+.jm-weeks .jw-syn { font: var(--w-text) var(--t-small)/1.4 var(--font); color: var(--ink); }
+.jw-list { margin-top: 12px; }
+.jw-row { display: block; padding: 6px 0; border-top: 1px solid var(--line); font: var(--w-text) calc(var(--t-small) - 1.5px)/1.35 var(--font); color: var(--mute); }
+.jw-row time { display: block; font: var(--w-text) var(--t-micro)/1.3 var(--font); color: var(--faded); }
+a.jw-row:hover span { color: var(--link); }
+</style>
+<style>
+.jr{display:grid;grid-template-columns:220px minmax(0,1fr);column-gap:44px;align-items:start;margin-top:28px}
+.jr-rail{position:sticky;top:73px;font:var(--w-text) var(--t-small)/1.39 var(--font)}
+.jr-cal{display:none}.jr-cal.on{display:block}
+.jr-cal svg.jm-cal{float:none;display:block;width:117px;height:auto;color:var(--ink);margin:0 0 20px}
+.jr-year{font:700 var(--t-micro)/1.2 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--faded);padding:0 0 8px;border-bottom:1px solid var(--hair);margin-bottom:6px}
+.jr-m{padding:3px 0}
+.jr-mn{color:var(--mute);text-decoration:none}
+.jr-mn:hover{color:var(--link)}
+.jr-m.on .jr-mn{color:var(--ink);font-weight:700}
+.jr-wks{display:none;margin:4px 0 6px;padding-left:12px;border-left:1.5px solid var(--hair)}
+.jr-m.on .jr-wks{display:block}
+.jr-wk{display:block;padding:2px 0;font:var(--w-text) var(--t-micro)/1.5 var(--font);color:var(--faded);text-decoration:none}
+.jr-wk:hover{color:var(--link)}
+.jr-month{display:none}.jr-month.on{display:block}
+.jr-h{margin:0;font:700 clamp(23px,21px + .5vw,27.2px)/1.1 var(--font);letter-spacing:-.015em;padding-bottom:10px;border-bottom:1px solid var(--hair)}
+.jr-month .jm-syn{margin-top:14px}
+.jr-week{margin-top:30px;scroll-margin-top:73px}
+.jr-wh{margin:0 0 8px;font:700 var(--t-small)/1.3 var(--font);color:var(--faded)}
+.jr-syn{margin:0 0 8px;font:var(--w-text) var(--t-small)/1.43 var(--font);color:var(--ink)}
+.jr-row{display:grid;grid-template-columns:1.8em minmax(0,1fr);column-gap:10px;padding:3px 0;font:var(--w-text) calc(var(--t-small) - 1px)/1.4 var(--font);color:var(--mute)}
+.jr-d{font:var(--w-text) var(--t-micro)/1.65 var(--font);color:var(--faded);text-align:right}
+a.jr-row{text-decoration:none}a.jr-row:hover span:last-child{color:var(--link)}.jr-news{margin-top:10px;padding-top:8px;border-top:1px dashed var(--line)}
+.jr-news .jr-row{color:var(--faded)}
+.jr-nl{font:700 var(--t-micro)/1.2 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--faded);margin-bottom:4px}
+.jr-none{margin:0;color:var(--faded)}
+.jr-wk{display:grid;grid-template-columns:2.4em auto;justify-content:start}.jr-wk .jr-wn{color:var(--mute)}.jr-wk:hover .jr-wn,.jr-wk:hover .jr-wd{color:var(--link)}.jr-wh .jr-wn{color:var(--mute)}
+@media (max-width:45.98rem){.jr{grid-template-columns:minmax(0,1fr)}.jr-rail{position:static;margin-bottom:24px}}
+</style>
+<style>
+.jr-views{display:flex;flex-wrap:wrap;column-gap:18px;row-gap:4px;align-items:baseline;margin:0 0 22px}
+.jr-views button{appearance:none;background:none;border:0;padding:2px 0;margin:0;cursor:pointer;font:var(--w-text) var(--t-small)/1.39 var(--font);letter-spacing:.034em;color:var(--mute);border-bottom:1.5px solid transparent}
+.jr-views button:hover{color:var(--link)}
+.jr-views button[aria-pressed="true"]{color:var(--ink);font-weight:700;border-bottom-color:var(--ink)}
+.jr-views .jr-newsbtn{margin-left:auto;border-bottom:0;font-weight:var(--w-text);color:var(--mute)}
+.jr-views .jr-newsbtn::before{content:"";display:inline-block;width:9px;height:9px;margin-right:7px;border:1.25px solid currentColor;border-radius:2px;vertical-align:-1px}
+.jr-views .jr-newsbtn[aria-pressed="true"]{font-weight:var(--w-text);color:var(--ink)}
+.jr-views .jr-newsbtn[aria-pressed="true"]::before{background:currentColor}
+.jr:not([data-view="months"]) .jr-newsbtn{display:none}
+.jr.nonews [data-view="months"] .jr-news{display:none}
+.jv{display:none}.jv.on{display:block}
+.jr-thnav{display:none}
+.jr[data-view="threads"] .jr-thnav{display:block}
+.jr[data-view="threads"] .jr-year,.jr[data-view="threads"] .jr-m,.jr[data-view="threads"] .jr-cals,.jr[data-view="year"] .jr-cals{display:none}
+.jr[data-view="year"] .jr-m.on .jr-wks{display:none}
+.jr[data-view="year"] .jr-m.on .jr-mn{font-weight:var(--w-text);color:var(--mute)}
+.jr-thnav .jr-mn{display:block;padding:3px 0}
+.jr-thnav .jr-mn:first-child{padding-top:0}
+.jt-month{display:none}.jt-month.on{display:block}
+.jt-heads,.jt-cols{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);column-gap:32px}
+.jt-heads{margin-top:14px;font:700 var(--t-micro)/1.2 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--faded)}
+.jt-week{margin-top:22px;padding-top:12px;border-top:1px solid var(--line);scroll-margin-top:73px}
+.jt-news .jr-row{color:var(--faded)}
+.jy-row{display:grid;grid-template-columns:95px minmax(0,1fr);column-gap:28px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.jy-cal{width:95px;height:auto;color:var(--ink)}
+.jy-t b{display:block;font:700 var(--t-small)/1.3 var(--font);margin-bottom:2px}
+.jy-t span{font:var(--w-text) var(--t-small)/1.43 var(--font);color:var(--mute)}
+.jy-row:hover b{color:var(--link)}
+.jl-month{scroll-margin-top:73px}
+.jl-month + .jl-month{margin-top:40px}
+.jl-rows{margin-top:10px}
+.jl-rows .jr-row{grid-template-columns:4.2em minmax(0,1fr)}
+@media (max-width:45.98rem){.jt-heads{display:none}.jt-cols{grid-template-columns:minmax(0,1fr)}.jt-news{margin-top:6px;padding-top:6px;border-top:1px dashed var(--line)}}
+</style>
+<style>
+.jr-src{margin-left:6px;font-size:var(--t-micro);color:var(--faded);white-space:nowrap}
+a.jr-row[target]:hover span:last-child{color:inherit}
+a.jr-row[target]:hover>span:last-child{color:var(--link)}
+@media (max-width:45.98rem){
+.jr-cals,.jr-year,.jr-m .jr-wks,.jr-m.on .jr-wks{display:none}
+.jr-rail{display:flex;flex-wrap:wrap;column-gap:16px;row-gap:2px;padding-bottom:12px;border-bottom:1px solid var(--hair)}
+.jt-news:empty{display:none}
+.jr-thnav{flex-wrap:wrap;column-gap:16px;row-gap:2px}
+.jr[data-view="threads"] .jr-thnav{display:flex}
+.jr-thnav .jr-mn,.jr-thnav .jr-mn:first-child{padding:3px 0}
+}
+</style>
+<style>@media (max-width:45.98rem){.meta-links{display:none}.bar-search{flex:1 1 auto;min-width:0}}</style>
+<style>@media (max-width:45.98rem){.meta-links{display:none}.crumb{flex:none}.bar-right{flex:1 1 0;min-width:0;justify-content:flex-end}.bar-search{flex:1 1 0;min-width:0;max-width:170px}}</style>
+<style>
+.vsw{display:flex;flex-wrap:wrap;column-gap:18px;row-gap:4px;margin:28px 0 22px}
+.vsw button{appearance:none;background:none;border:0;padding:2px 0;cursor:pointer;font:var(--w-text) var(--t-small)/1.39 var(--font);letter-spacing:.034em;color:var(--mute);border-bottom:1.5px solid transparent}
+.vsw button:hover{color:var(--link)}
+.vsw button[aria-pressed="true"]{color:var(--ink);font-weight:700;border-bottom-color:var(--ink)}
+.vw{display:none}.vw.on{display:block}
+.sec-h{margin:34px 0 0;padding-bottom:9px;font:700 clamp(19px,18px + .3vw,22px)/1.15 var(--font);letter-spacing:-.01em}
+.vw > .sec-h:first-child{margin-top:0}
+.rw{display:grid;grid-template-columns:minmax(0,1fr);row-gap:2px;padding:9px 0;border-top:1px solid var(--line);font:var(--w-text) var(--t-small)/1.43 var(--font);letter-spacing:.034em;color:var(--mute);text-decoration:none}
+.rw b{font-weight:700;color:var(--ink)}
+a.rw:hover b{color:var(--link)}
+.rw .d{font-size:var(--t-micro);color:var(--faded);white-space:nowrap}
+.sum{margin:6px 0 0;max-width:640px;font:var(--w-text) 15px/1.5 var(--font);letter-spacing:.034em;color:var(--mute)}
+@media (min-width:46rem){.rw{grid-template-columns:300px minmax(0,1fr);column-gap:28px;align-items:baseline}.rw.r3{grid-template-columns:300px minmax(0,1fr) 5.5em}}
+</style>
+<style>
+.pj-top{display:grid;grid-template-columns:minmax(0,1fr);row-gap:18px}
+.pj-facts{font:var(--w-text) var(--t-small)/1.39 var(--font);letter-spacing:.034em;border-left:1px solid var(--line);padding-left:16px;align-self:start}
+.pj-facts h6{margin:12px 0 2px;font:700 var(--t-micro)/1.2 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--faded)}
+.pj-facts h6:first-child{margin-top:0}.pj-facts p{margin:0}.pj-facts a{color:var(--link);text-decoration:none}
+.pj-lede + .pj-lede{margin-top:14px}
+.pj-lede{margin:12px 0 0;max-width:none;font:var(--w-text) clamp(17.5px,16.9px + .24vw,19.5px)/1.43 var(--font);letter-spacing:.034em}
+.rw a{color:var(--link);text-decoration:none}
+.cast{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:34px 32px}
+@media (min-width:46rem){.cast{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cc img{display:block;width:100%;height:auto;border-radius:8px}
+.cc h3{margin:12px 0 0;font:700 clamp(19px,18px + .3vw,22px)/1.15 var(--font)}.cc h3 small{font:var(--w-text) var(--t-small)/1 var(--font);color:var(--mute);letter-spacing:.034em}
+.cc p{margin:6px 0 0;font:var(--w-text) var(--t-small)/1.43 var(--font);letter-spacing:.034em;color:var(--mute)}
+.cc .role{color:var(--faded)}.cc .say{color:var(--ink);font-weight:700;margin-top:10px}.cc .tr{margin-top:2px;font-size:var(--t-micro)}
+.tlr{grid-template-columns:4.2em minmax(0,1fr) !important;column-gap:14px !important}
+@media (min-width:46rem){.pj-top{grid-template-columns:minmax(0,1fr) 196px;column-gap:48px}}
+</style><style>
+.st-intro{max-width:none}
+.pj-up{display:inline-block;margin-bottom:4px;font:700 var(--t-micro)/1.2 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--faded);text-decoration:none}
+.pj-up:hover{color:var(--link)}
+.st-intro .pj-lede{max-width:none}
+.st-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:34px}
+.st-b{appearance:none;background:none;border:0;padding:0 0 8px;margin:0;cursor:pointer;text-align:left;color:var(--mute);font:var(--w-text) var(--t-micro)/1.3 var(--font);letter-spacing:.034em;border-bottom:2px solid transparent}
+.st-b img{display:block;width:100%;height:auto;border-radius:3px;transition:opacity .15s}
+.st-b:hover img{opacity:.82}
+.st-b span{display:block;margin-top:9px;font:700 var(--t-small)/1.2 var(--font);color:var(--ink)}
+.st-b small{display:block;font-size:var(--t-micro)}
+.st-b[aria-pressed="true"]{border-bottom-color:var(--ink)}
+.vsw{margin-top:30px}
+.st-p{display:none}.st-p.on{display:block}
+.st-p h2{margin:0;font:700 clamp(21px,20px + .4vw,25px)/1.15 var(--font)}
+.st-p h2 small{font:var(--w-text) var(--t-small)/1 var(--font);letter-spacing:.034em;color:var(--mute)}
+.st-p h2 em{font:var(--w-text) var(--t-small)/1 var(--font);font-style:normal;letter-spacing:.034em;color:var(--faded);margin-left:6px}
+.st-d{margin:10px 0 0;font:var(--w-text) clamp(16.7px,15.6px + .3vw,18.8px)/1.43 var(--font);letter-spacing:.034em}
+.st-say{margin:14px 0 0;font:700 var(--t-small)/1.4 var(--font)}
+.st-tr{margin:2px 0 0;font:var(--w-text) var(--t-micro)/1.4 var(--font);letter-spacing:.034em;color:var(--mute)}
+.st-profs{min-height:8em}
+.st-sup{display:grid;grid-template-columns:minmax(0,1fr);gap:22px 32px;margin-top:6px}
+.st-s{display:grid;grid-template-columns:88px minmax(0,1fr);column-gap:16px;align-items:start;padding-top:14px;border-top:1px solid var(--line)}
+.st-s img{display:block;width:88px;height:88px;border-radius:3px}
+.st-s h3{margin:0;font:700 var(--t-small)/1.25 var(--font)}
+.st-s h3 small{font:var(--w-text) var(--t-micro)/1 var(--font);letter-spacing:.034em;color:var(--mute)}
+.st-s p{margin:4px 0 0;font:var(--w-text) var(--t-small)/1.43 var(--font);letter-spacing:.034em;color:var(--mute)}
+.st-s .role{margin-top:2px;color:var(--faded)}
+.st-say2{color:var(--ink) !important;font-weight:700 !important}
+.st-say2 span{font-weight:var(--w-text);font-size:var(--t-micro);color:var(--mute)}
+@media (min-width:46rem){.st-sup{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:45.98rem){.st-row{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<style>
+.st-voice{display:flex;align-items:center;gap:14px;margin-top:16px}
+.st-voice .st-say,.st-voice .st-tr{margin-top:0}
+.st-vt{min-width:0}
+.vp{flex:none;appearance:none;width:38px;height:38px;border-radius:50%;border:0;background:var(--ink);color:var(--bg,#f6f6f5);cursor:pointer;display:grid;place-items:center;padding:0}
+.vp svg{width:13px;height:13px;fill:currentColor}
+.vp .vp-stop{display:none}.vp.playing .vp-play{display:none}.vp.playing .vp-stop{display:block}
+.vp:hover{opacity:.82}
+.vw-bars{flex:none;width:224px;height:24px;color:var(--ink)}
+.vw-bars rect{fill:currentColor;opacity:.28}
+.vw-bars rect.on{opacity:1}
+@media (max-width:45.98rem){.st-voice{flex-wrap:wrap}.vw-bars{width:180px}}
+</style>
+<style>
+html[data-theme="dark"] .st-b,html[data-theme="dark"] .st-p{--cc:var(--ccd)}
+.st-b{border-bottom-width:3px}
+.st-b[aria-pressed="true"]{border-bottom-color:var(--cc)}
+.st-p .vp{background:var(--cc);color:#1a1a1a}
+.st-p .vw-bars rect.on{fill:var(--cc)}
+.st-p h2 em{position:relative;padding-left:14px}
+.st-p h2 em::before{content:"";position:absolute;left:0;top:.28em;width:8px;height:8px;border-radius:50%;background:var(--cc)}
+</style>
+<style>
+.vw-wave{position:relative;flex:none;width:224px;height:38px;display:flex;align-items:center;cursor:pointer;touch-action:none;user-select:none}
+.vw-wave .vw-bars{width:100%;pointer-events:none}
+.vw-region{display:none;position:absolute;top:0;bottom:0;background:var(--cc);opacity:.2;border-radius:3px;pointer-events:none}
+@media (max-width:45.98rem){.vw-wave{width:180px}}
+</style>
+<style>
+.st-profs{min-height:0;margin-top:0}
+.st-p.on{margin-top:22px}
+.st-p{padding:24px;border-radius:6px;background:color-mix(in srgb,var(--cc) 10%,transparent)}
+.st-p.on{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;align-items:start}
+.sx-img{display:block;width:100%;max-width:300px;height:auto;border-radius:3px}
+.st-p h2{font-size:clamp(25px,23px + .6vw,31px)}
+.sx-role{position:relative;margin:6px 0 0;padding-left:15px;font:var(--w-text) var(--t-small)/1.3 var(--font);letter-spacing:.034em;color:var(--mute)}
+.sx-role::before{content:"";position:absolute;left:0;top:.36em;width:9px;height:9px;border-radius:50%;background:var(--cc)}
+.st-p .st-d{margin-top:16px}
+.st-p .st-voice{margin-top:22px}
+.sx-h{margin-top:48px}
+.st-more{margin-top:40px}
+.sx-craft{display:grid;grid-template-columns:minmax(0,1fr);column-gap:32px}
+.sx-craft .rw{grid-template-columns:minmax(0,1fr)}
+@media (min-width:46rem){.st-p.on{grid-template-columns:300px minmax(0,1fr);gap:32px}.sx-craft{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<style>
+/* Tsumugu Core project page: the reader demo, the foundation figure.
+   Colours, type sizes and the wave/play-button base styles come from the site stylesheet. */
+.cr [lang="zh-Hant"],.cr-pop [lang="zh-Hant"]{font-family:"PingFang TC","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",var(--font)}
+.cr{position:relative;margin-top:34px;border-top:1px solid var(--hair)}
+.cr-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;padding:14px 0 12px}
+.cr-ttl{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;min-width:0}
+.cr-ttl b{font:700 var(--t-small)/1.3 var(--font)}
+.cr-ttl span{font:var(--w-text) var(--t-micro)/1.3 var(--font);letter-spacing:.034em;color:var(--mute)}
+.cr-lv{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.cr-lbl{font:700 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.cr-seg{display:inline-flex;border:1px solid var(--hair);border-radius:7px;overflow:hidden}
+.cr-seg button{appearance:none;border:0;border-left:1px solid var(--hair);background:none;padding:6px 10px;font:700 12px/1 var(--font);letter-spacing:.02em;color:var(--mute);cursor:pointer}
+.cr-seg button:first-child{border-left:0}
+.cr-seg button:hover{color:var(--ink)}
+.cr-seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.cr-meter{position:relative;width:168px;height:26px;flex:none}
+.cr-meter i{position:absolute;left:0;right:0;top:6px;height:4px;border-radius:2px;background:var(--line)}
+.cr-meter em{position:absolute;top:3px;height:10px;border-radius:2px;background:rgba(0,195,255,.24);left:80%;width:15%}
+.cr-meter u{position:absolute;top:1px;width:2px;height:14px;margin-left:-1px;border-radius:1px;background:var(--ink);transition:left .25s ease}
+.cr-meter s{position:absolute;top:16px;font:400 9.5px/1 var(--neon);color:var(--mute);text-decoration:none;transform:translateX(-50%)}
+.cr-out{font:var(--w-text) var(--t-micro)/1.2 var(--font);letter-spacing:.034em;color:var(--mute);white-space:nowrap;min-width:10.5em}
+.cr-out b{font-weight:700;color:var(--ink)}
+
+.cr-row{display:grid;grid-template-columns:52px minmax(0,1fr) auto;column-gap:16px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+.cr-who{display:flex;align-items:center;gap:6px;padding-top:7px;font:700 13px/1.2 var(--font)}
+.cr-who i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--cc)}
+.cr-zh{font:400 20px/1.7 var(--font);letter-spacing:.02em;color:var(--ink)}
+.cr-zh .w{appearance:none;border:0;margin:0;padding:1px 0;background:none;font:inherit;letter-spacing:inherit;color:inherit;line-height:1.3;white-space:nowrap;border-radius:4px;cursor:pointer;vertical-align:baseline}
+.cr-zh .w:hover{background:var(--line)}
+.cr-zh .w.new{background:rgba(0,195,255,.17);box-shadow:inset 0 -1.5px 0 rgba(0,144,204,.5)}
+.cr-zh .w.new:hover{background:rgba(0,195,255,.28)}
+.cr-zh .w.sel{box-shadow:0 0 0 1.5px var(--ink)}
+.cr-zh .dl{color:var(--mute);font-size:15px}
+.cr-en{margin:1px 0 3px;font:var(--w-text) var(--t-micro)/1.45 var(--font);letter-spacing:.034em;color:var(--mute)}
+.cr-en[hidden]{display:none}
+
+.cr-ctl{display:flex;align-items:center;gap:8px;padding-top:2px}
+.cr-ctl .vp{width:30px;height:30px;background:var(--cc);color:#1a1a1a}
+.cr-ctl .vp svg{width:11px;height:11px}
+.cr-ctl .vw-wave{appearance:none;border:0;padding:0;background:none;font:inherit;color:inherit;width:190px;height:30px;border-radius:4px}
+.cr-ctl .vw-bars{width:100%;height:24px}
+.cr-ctl .vw-bars rect.on{fill:var(--cc);opacity:1}
+.cr-ctl .vw-wave.dead{opacity:.45;cursor:default}
+.cr-b{appearance:none;min-width:30px;height:26px;padding:0 7px;border:1px solid var(--hair);border-radius:6px;background:none;font:700 11.5px/1 var(--font);color:var(--mute);cursor:pointer;display:inline-grid;place-items:center}
+.cr-b:hover{color:var(--ink);border-color:var(--mute)}
+.cr-b svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.cr-b[aria-pressed="true"],.cr-b[aria-expanded="true"],.cr-b.on{border-color:var(--ink);color:var(--ink);background:var(--wash)}
+.cr-b[lang]{font-weight:500;font-size:13px}
+.cr-spd{min-width:38px}
+.cr :is(button,a):focus-visible,.cr-pop :is(button,a):focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.cr-pop:focus{outline:none}
+
+.sb-cap{margin:6px 0 14px;font:var(--w-text) var(--t-micro)/1.45 var(--font);letter-spacing:.034em;color:var(--mute)}
+.cr-cap{margin:0;padding-top:10px;border-top:1px solid var(--line)}
+
+.cr-pop{position:absolute;z-index:5;width:286px;max-width:calc(100% - 4px);padding:13px 15px 12px;border:1px solid var(--hair);border-radius:10px;background:var(--surface);box-shadow:0 10px 30px rgba(20,22,28,.14);font:var(--w-text) 13px/1.55 var(--font);letter-spacing:.02em;color:var(--ink)}
+.cr-pop[hidden]{display:none}
+.cr-pop button{appearance:none;border:0;background:none;font:inherit;color:inherit;cursor:pointer;padding:0}
+.cr-pop .x{position:absolute;top:5px;right:6px;width:26px;height:26px;border-radius:6px;font-size:12px;color:var(--mute)}
+.cr-pop .x:hover,.cr-pop .back:hover{color:var(--ink);background:var(--line)}
+.cr-pop .nav{display:flex;align-items:center;gap:5px;margin:-4px 0 2px -6px;font-size:12.5px;color:var(--mute)}
+.cr-pop .back{width:24px;height:24px;border-radius:6px;font-size:17px;line-height:1;color:var(--mute)}
+.cr-pop .g{font-size:32px;line-height:1.15;font-weight:500;padding-right:22px}
+.cr-pop .rd{margin-top:2px;color:var(--mute)}
+.cr-pop .gl{margin-top:6px}
+.cr-pop .chars{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px}
+.cr-pop .ch{display:flex;flex-direction:column;align-items:center;min-width:40px;padding:4px 7px 3px;border:1px solid var(--hair);border-radius:8px}
+.cr-pop .ch:hover{border-color:var(--ink)}
+.cr-pop .ch b{font-size:19px;font-weight:400;line-height:1.15}
+.cr-pop .ch i{font-style:normal;font-size:10.5px;line-height:1.2;color:var(--mute)}
+.cr-pop .sect{margin-top:11px;padding-top:9px;border-top:1px solid var(--line);color:var(--mute);line-height:1.6}
+.cr-pop .sect b{color:var(--ink);font-weight:500}
+.cr-pop .lbl{margin-right:6px;font-size:11.5px;color:var(--mute)}
+.cr-pop .acts{margin-top:11px;padding-top:9px;border-top:1px solid var(--line);font-size:12.5px}
+.cr-pop .acts a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--faded);text-underline-offset:3px}
+.cr-pop .acts a:hover{text-decoration-color:var(--ink)}
+
+.cf{display:grid;grid-template-columns:minmax(0,620px) minmax(0,1fr);column-gap:36px;align-items:start;border-top:1px solid var(--line);padding-top:16px}
+.cf-fig{min-width:0;overflow-x:auto}
+.cf svg{display:block;width:100%;height:auto}
+.cf .sb-cap{margin:2px 0 0;padding-left:12px;border-left:1.5px solid var(--hair);font-size:var(--t-small);line-height:1.4}
+.cf .t{font-family:var(--neon);font-size:13px;fill:#1a1a1a;letter-spacing:0;word-spacing:0}
+.cf .f{font-family:var(--neon);font-size:10.5px;fill:rgba(26,26,26,.74);letter-spacing:0;word-spacing:0}
+
+html[data-theme="dark"] .cr-row{--cc:var(--ccd)}
+html[data-theme="dark"] .cr-zh .w.new{background:rgba(0,195,255,.26);box-shadow:inset 0 -1.5px 0 rgba(76,201,245,.7)}
+html[data-theme="dark"] .cr-pop{box-shadow:0 10px 30px rgba(0,0,0,.5)}
+html[data-theme="dark"] .cf svg.diagram{filter:invert(1) hue-rotate(180deg)}
+
+@media (max-width:45.98rem){
+  .cr-row{grid-template-columns:minmax(0,1fr);row-gap:4px}
+  .cr-who{padding-top:0;min-height:0}
+  .cr-who:empty{display:none}
+  .cr-ctl{flex-wrap:wrap}
+  .cr-ctl .vw-wave{flex:1 1 120px;width:auto}
+  .cr-meter{width:132px}
+  .cf{grid-template-columns:minmax(0,1fr);row-gap:12px}
+  .cf svg{min-width:540px}
+}
+@media (prefers-reduced-motion:reduce){.cr-meter u{transition:none}}
+</style>
+<style>
+/* ---- menu: About, Settings, Tools ---- */
+.menu nav{width:min(318px,calc(100vw - 20px));max-height:calc(100vh - var(--bar-h) - 20px);overflow:auto;padding:4px 0 8px}
+.mx-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.mx-nav{display:none;padding:6px 0;border-bottom:1px solid var(--line)}
+@media (max-width:45.98rem){.mx-nav{display:block}}
+.mx-g{padding:11px 20px 8px;border-top:1px solid var(--line)}
+.mx-g:first-child,.mx-nav+.mx-g{border-top:0}
+.mx-h{margin:0 0 5px;font:700 10.5px/14px var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.mx-out{margin:0;display:flex;flex-wrap:wrap;gap:2px 18px}
+.menu nav .mx a.mx-o{display:inline-flex;align-items:center;gap:4px;padding:4px 0;font:var(--w-text) 15.5px/1.4 var(--font);color:var(--ink);background:none;text-decoration:underline;text-decoration-color:var(--hair);text-underline-offset:3px}
+.mx-ext{width:10px;height:10px;flex:none;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;opacity:.75}
+.mx-row{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:36px}
+.mx-l{font:var(--w-text) 15.5px/1.2 var(--font);color:var(--ink)}
+.mx .seg{display:flex;gap:2px;padding:2px;border-radius:8px;background:var(--line)}
+.mx .seg button{appearance:none;display:flex;align-items:center;justify-content:center;min-width:34px;height:28px;padding:0 9px;border:0;border-radius:6px;background:transparent;color:var(--mute);font:var(--w-text) 13px/1 var(--font);letter-spacing:.02em;cursor:pointer}
+.mx .seg button svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.mx .seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);font-weight:700;box-shadow:0 0 0 1px var(--hair)}
+.mx-A{font-weight:700;line-height:1}.mx-A.s{font-size:11px}.mx-A.m{font-size:13.5px}.mx-A.l{font-size:16.5px}
+.menu nav .mx .mx-a,.mx-d>summary{display:flex;align-items:center;gap:5px;width:100%;margin:0;padding:6px 0;border:0;background:none;text-align:left;font:var(--w-text) 15.5px/1.35 var(--font);color:var(--ink);cursor:pointer;list-style:none}
+.menu .mx-d>summary,.menu[open] .mx-d>summary{height:auto;justify-content:flex-start;color:var(--ink)}
+.mx-d>summary::-webkit-details-marker,.mx-d>summary::marker{display:none;content:none}
+.mx-d>summary::after{content:"";margin-left:auto;width:6px;height:6px;border-right:1.4px solid currentColor;border-bottom:1.4px solid currentColor;transform:rotate(-45deg);opacity:.6}
+.mx-d[open]>summary::after{transform:rotate(45deg)}
+.menu nav .mx .mx-a:hover,.mx-d>summary:hover,.menu nav .mx a.mx-o:hover,.menu nav .mx .mx-list a:hover{background:none;text-decoration:underline;text-underline-offset:3px}
+.mx button.mx-a[aria-pressed="true"]{font-weight:700}
+.mx-n{font:var(--w-text) 12.5px/1 var(--font);color:var(--mute)}
+.mx-list{list-style:none;margin:0 0 4px;padding:0 0 0 12px;border-left:1.5px solid var(--hair)}
+.mx-list li{display:flex;align-items:baseline;gap:8px}
+.menu nav .mx .mx-list a{flex:1;min-width:0;padding:3px 0;font:var(--w-text) 14px/1.35 var(--font);color:var(--ink);background:none}
+.mx-list button{appearance:none;flex:none;border:0;background:none;padding:2px 4px;font:var(--w-text) 12.5px/1 var(--font);color:var(--mute);cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.mx-keys{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:0 0 4px;padding:0 0 0 12px;border-left:1.5px solid var(--hair);font:var(--w-text) 14px/1.35 var(--font);color:var(--ink)}
+.mx-keys dt,.mx-keys dd{margin:0}
+.mx-keys kbd{display:inline-block;min-width:22px;padding:1px 5px;border:1px solid var(--hair);border-radius:4px;font:var(--w-text) 12px/1.4 var(--neon);text-align:center}
+.mx button:focus-visible,.mx a:focus-visible,.mx summary:focus-visible{outline:2px solid var(--link);outline-offset:2px;border-radius:4px}
+/* the bar and the menu keep their own sizes whatever the text size */
+.ia-bar{--t-small:clamp(15.698px, 15.222px + 0.149vw, 16.744px);--t-micro:clamp(12.558px, 12.082px + 0.149vw, 13.605px)}
+/* ---- Text size: the text of the body only (owner, 29 Nov). On an article that is the text column and what hangs on it;
+   on other pages it is the opening paragraphs, further down. Lists, cards and rails keep their sizes. ---- */
+html[data-text="s"] #page-article{--t-article:calc(clamp(16.744px, 15.6px + 0.3vw, 18.8px)*.92);--t-body:calc(clamp(17.791px, 16.363px + 0.446vw, 20.930px)*.92);--t-small:calc(clamp(15.698px, 15.222px + 0.149vw, 16.744px)*.94);--t-micro:calc(clamp(12.558px, 12.082px + 0.149vw, 13.605px)*.96)}
+html[data-text="l"] #page-article{--t-article:calc(clamp(16.744px, 15.6px + 0.3vw, 18.8px)*1.14);--t-body:calc(clamp(17.791px, 16.363px + 0.446vw, 20.930px)*1.14);--t-small:calc(clamp(15.698px, 15.222px + 0.149vw, 16.744px)*1.1);--t-micro:calc(clamp(12.558px, 12.082px + 0.149vw, 13.605px)*1.08);--t-section:calc(clamp(23.023px, 21.121px + 0.594vw, 27.209px)*1.06)}
+html[data-text="s"] .essay-body h2{font-size:calc(clamp(21px,20px + .4vw,25px)*.95)}
+html[data-text="l"] .essay-body h2{font-size:calc(clamp(21px,20px + .4vw,25px)*1.08)}
+/* the opening paragraphs on Home, Explainers and the project pages: body text that sets its own size */
+html[data-text="s"] #intro,html[data-text="s"] .pj-lede{font-size:calc(clamp(17.5px, 16.9px + 0.24vw, 19.5px)*.92)}
+html[data-text="l"] #intro,html[data-text="l"] .pj-lede{font-size:calc(clamp(17.5px, 16.9px + 0.24vw, 19.5px)*1.14)}
+html[data-text="s"] .ex-intro{font-size:calc(clamp(16.744px, 15.6px + 0.3vw, 18.8px)*.92)}
+html[data-text="l"] .ex-intro{font-size:calc(clamp(16.744px, 15.6px + 0.3vw, 18.8px)*1.14)}
+/* ---- Side comments off: the numbered comments go, with the highlight each one hangs on; other highlights stay ---- */
+html[data-notes="off"] aside.note,html[data-notes="off"] a.sidenote-ref{display:none}
+html[data-notes="off"] i.mark:has(+ a.sidenote-ref){background:none;padding:0}
+/* ...and the page runs the full width: no side column. The page facts become one line under the summary and
+   each figure caption sits under its figure, the way both already do on a phone. Pages with a side column only. */
+@media (min-width:46rem){
+html[data-notes="off"] #page-article{--measure:var(--inner-width)}
+html[data-notes="off"] #page-article .top-block{display:flex;flex-direction:column;align-items:stretch}
+html[data-notes="off"] #page-article .top-block>.intro-col{display:contents}
+html[data-notes="off"] #page-article .intro-col>.mast{order:0}
+html[data-notes="off"] #page-article .intro-col>.abstract{order:1;margin-bottom:8px}
+html[data-notes="off"] #page-article .top-block>aside.org{order:2;width:auto;max-width:none;margin:0 0 18px}
+html[data-notes="off"] #page-article .intro-col>.essay-body{order:3}
+html[data-notes="off"] #page-article #article-facts{display:block;padding-bottom:0;border-bottom:0;font:var(--w-text) var(--t-micro)/1.4 var(--font);color:var(--mute)}
+html[data-notes="off"] #page-article #article-facts .mark-rail,html[data-notes="off"] #page-article #article-facts h6{display:none}
+html[data-notes="off"] #page-article #article-facts p{display:inline;margin:0;font:inherit;color:inherit}
+html[data-notes="off"] #page-article #article-facts p:last-of-type::before{content:" · Updated "}
+html[data-notes="off"] #page-article .essay-body figcaption{position:static;width:auto;left:auto;margin:8px 0 0}
+html[data-notes="off"] #page-article .essay-body figure.opener{padding-top:0 !important;background:none}
+html[data-notes="off"] #page-article .essay-body figure.wide{margin-right:0}
+/* a screenshot's numbered dots are placed as a share of the picture's box, so the caption under it must not count */
+html[data-notes="off"] #page-article .essay-body figure.shot{display:grid;grid-template-columns:minmax(0,1fr)}
+html[data-notes="off"] #page-article .essay-body figure.shot>img,html[data-notes="off"] #page-article .essay-body figure.shot>.callout{grid-area:1/1/2/2}
+html[data-notes="off"] #page-article .essay-body figure.shot>figcaption{grid-area:2/1/3/2}
+html[data-notes="off"] #page-article .essay-body figure.shot.dark{padding:0}
+html[data-notes="off"] #page-article .essay-body figure.shot.dark>img{margin:16px;width:calc(100% - 32px)}
+html[data-notes="off"] #page-article .essay-body figure.shot.dark>figcaption{margin:-8px 16px 16px}
+}
+/* ---- Stronger contrast ---- */
+html[data-contrast="more"]{--link:#006a9c;--mute:rgba(26,26,26,.86);--faded:rgba(26,26,26,.72);--line:rgba(26,26,26,.2);--hair:rgba(26,26,26,.34)}
+html[data-contrast="more"][data-theme="dark"]{--link:#7fd8f8;--mute:rgba(237,237,237,.9);--faded:rgba(237,237,237,.76);--line:rgba(255,255,255,.24);--hair:rgba(255,255,255,.38)}
+html[data-contrast="more"] aside.note,html[data-contrast="more"] .essay-body figcaption,html[data-contrast="more"] .abstract{color:var(--mute)}
+html[data-contrast="more"] aside.org h6{color:var(--faded)}
+html[data-contrast="more"] .essay-body a.wl{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+html[data-contrast="more"] .menu nav a.current{color:var(--link)}
+html[data-contrast="more"] svg.diagram .a{fill:#006a9c !important}
+html[data-contrast="more"] svg.diagram .e{fill:#4f4f4f !important}
+</style>
+<style>
+/* ---- Tsumugu Encoding Dictionary page: entries, parts, coverage ---- */
+#page-project{--r-meaning:#b25a44;--r-sound:#46698c;--r-form:#6e675c;--r-empty:#8f8778}
+html[data-theme="dark"] #page-project{--r-meaning:#cd7a62;--r-sound:#7d9cbf;--r-form:#9d957f;--r-empty:#8a8371}
+.ed [lang="zh-Hant"],.ed-fam [lang="zh-Hant"]{font-family:"PingFang TC","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",var(--font)}
+.ed-row{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-top:16px}
+.ed-b{appearance:none;border:1px solid var(--line);border-bottom:3px solid transparent;border-radius:6px;background:var(--surface);padding:10px 4px 8px;cursor:pointer;color:var(--ink);text-align:center}
+.ed-b b{display:block;font:400 34px/1.1 "Songti TC","Noto Serif TC","Noto Serif CJK TC","Source Han Serif TC",serif}
+.ed-b i{display:block;margin-top:4px;font:normal var(--w-text) var(--t-micro)/1.2 var(--font);letter-spacing:.034em;color:var(--mute)}
+.ed-b:hover{border-color:var(--hair)}
+.ed-b[aria-pressed="true"]{border-bottom-color:var(--ink)}
+.ed-p{display:none;margin-top:18px;padding:24px;border-radius:6px;background:rgba(26,26,26,.04)}
+html[data-theme="dark"] .ed-p{background:rgba(255,255,255,.05)}
+.ed-p.on{display:grid;grid-template-columns:minmax(0,1fr);gap:20px 36px}
+.ed-g{font:400 clamp(84px,60px + 6vw,128px)/1 "Songti TC","Noto Serif TC","Noto Serif CJK TC","Source Han Serif TC",serif;color:var(--ink)}
+.ed-rd{margin:10px 0 0;font:700 var(--t-small)/1.3 var(--font)}
+.ed-rd span{font-weight:var(--w-text);color:var(--mute);margin-left:8px}
+.ed-lv{margin:2px 0 0;font:var(--w-text) var(--t-micro)/1.3 var(--font);letter-spacing:.034em;color:var(--mute)}
+.ed-df{margin:8px 0 0;font:var(--w-text) var(--t-small)/1.43 var(--font);letter-spacing:.034em;color:var(--ink)}
+.ed-cmp{margin:0;font:400 26px/1.3 "Songti TC","Noto Serif TC","Noto Serif CJK TC",serif;color:var(--mute)}
+.ed-c{appearance:none;border:0;background:none;padding:0 2px;margin:0;font:inherit;cursor:pointer;border-bottom:2px solid transparent}
+.ed-c.meaning,.ed-k.meaning b,.ed-t.meaning b{color:var(--r-meaning)}.ed-c.sound,.ed-k.sound b,.ed-t.sound b{color:var(--r-sound)}
+.ed-c.form,.ed-k.form b,.ed-t.form b{color:var(--r-form)}.ed-c.empty,.ed-k.empty b,.ed-t.empty b{color:var(--r-empty)}
+.ed-c:hover,.ed-c[aria-pressed="true"]{border-bottom-color:currentColor}
+.ed-duo{display:grid;grid-template-columns:minmax(0,1fr);gap:22px 32px;margin-top:16px}
+.ed-card h3{margin:0 0 8px;padding-bottom:7px;border-bottom:1px solid var(--hair);font:700 11.5px/1.3 var(--font);letter-spacing:.08em;color:var(--ink)}
+.ed-card h3 span{display:inline-block;margin-right:6px;padding:1px 6px;border:1px solid var(--hair);border-radius:4px;font:400 12.5px/1.4 var(--font);letter-spacing:0}
+.ed-card h3 small{font:var(--w-text) var(--t-micro)/1.3 var(--font);letter-spacing:.034em;color:var(--mute)}
+.ed-k{appearance:none;display:grid;grid-template-columns:34px auto minmax(0,1fr);column-gap:10px;align-items:baseline;width:100%;border:0;border-bottom:1px solid var(--line);background:none;margin:0;padding:7px 0;text-align:left;cursor:pointer;font:var(--w-text) var(--t-small)/1.4 var(--font);letter-spacing:.034em;color:var(--ink)}
+.ed-k b{font:400 24px/1.1 "Songti TC","Noto Serif TC","Noto Serif CJK TC",serif}
+.ed-k u{text-decoration:none;align-self:center;padding:1px 7px;border-radius:4px;font:700 11px/1.5 var(--font);letter-spacing:.02em;color:#fff;white-space:nowrap}
+.ed-k.meaning u{background:var(--r-meaning)}.ed-k.sound u{background:var(--r-sound)}.ed-k.form u{background:var(--r-form)}.ed-k.empty u{background:#766e60}
+html[data-theme="dark"] .ed-k u{color:#1f2021}
+.ed-k small{grid-column:3;font-size:var(--t-micro);color:var(--mute)}
+.ed-k:hover,.ed-k[aria-pressed="true"]{background:rgba(0,195,255,.09)}
+.ed-pr{margin:10px 0 0;font:var(--w-text) var(--t-small)/1.5 var(--font);letter-spacing:.034em;color:var(--mute)}
+.ed-st{margin:0;font:var(--w-text) clamp(16.7px,15.6px + .3vw,18.8px)/1.43 var(--font);letter-spacing:.034em;color:var(--ink)}
+.ed-mk{margin:12px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font:var(--w-text) var(--t-micro)/1.4 var(--font);letter-spacing:.034em;color:var(--mute)}
+.ed-mk span{padding:1px 6px;border:1px solid var(--hair);border-radius:4px;color:var(--ink)}
+.ed-mk a{margin-left:auto;color:var(--ink);text-decoration:underline;text-decoration-color:var(--faded);text-underline-offset:3px}
+.ed-fam{margin-top:18px;padding-top:14px;border-top:1px solid var(--hair);min-height:7.5em}
+.ed-fam h3{margin:0;font:700 var(--t-small)/1.3 var(--font)}
+.ed-fam h3 b{font:400 22px/1 "Songti TC","Noto Serif TC","Noto Serif CJK TC",serif;margin-right:6px}
+.ed-fam p{margin:3px 0 0;font:var(--w-text) var(--t-micro)/1.45 var(--font);letter-spacing:.034em;color:var(--mute)}
+.ed-ts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.ed-t{display:flex;flex-direction:column;align-items:center;min-width:46px;padding:5px 6px 4px;border:1px solid var(--line);border-radius:6px;text-decoration:none;background:var(--surface)}
+.ed-t b{font:400 22px/1.15 "Songti TC","Noto Serif TC","Noto Serif CJK TC",serif}
+.ed-t i{font:normal var(--w-text) 11px/1.3 var(--font);color:var(--mute)}
+.ed-t:hover{border-color:var(--ink)}
+.ed-t.self{border-color:var(--ink)}
+.ed :is(button,a):focus-visible,.ed-fam a:focus-visible{outline:2px solid var(--link);outline-offset:2px;border-radius:4px}
+.ed-svg text{font-family:var(--neon)} .ed-svg,.ed-svg *{letter-spacing:0;word-spacing:0} .ed-svg .s{font-size:9.5px} .ed-svg .t{font-size:11.5px;fill:#1a1a1a}
+.ed-built .rw{grid-template-columns:minmax(0,1fr);cursor:default}
+.ed-built .rw em{font-style:normal;font-size:var(--t-micro);color:var(--mute);white-space:nowrap}
+.ed-built .rw em.now{color:var(--ink)}
+.ed-built .rw:hover b{color:var(--ink)}
+.sbp-sum{margin:2px 0 0;font:var(--w-text) var(--t-small)/1.43 var(--font);letter-spacing:.034em;color:var(--mute)}
+@media (min-width:46rem){.ed-p.on{grid-template-columns:190px minmax(0,1fr)}.ed-duo{grid-template-columns:repeat(2,minmax(0,1fr))}.ed-built .rw{grid-template-columns:230px minmax(0,1fr) 8.5em}}
+@media (max-width:45.98rem){.ed-row{grid-template-columns:repeat(4,minmax(0,1fr))}.ed-p{padding:18px}.ed-mk a{margin-left:0;flex-basis:100%}}
+</style></head>
+<body>
+
+<header class="ia-bar">
+  <div class="ia-bar-inner">
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a class="brand" href="/"><svg class="mark-bar" xmlns="http://www.w3.org/2000/svg" viewBox="4 6 40 40" aria-hidden="true"><path d="M24 25 L11 25 M24 25 L31 38" stroke="#1a1a1a" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="25" r="6.5" fill="#1a1a1a"/><circle cx="11" cy="25" r="4" fill="#1a1a1a"/><circle cx="31" cy="38" r="4" fill="#1a1a1a"/><circle cx="38" cy="13" r="3.5" fill="#1a1a1a"/></svg>Logos52</a>
+      <span class="slash">/</span>
+      <span class="here">Projects</span>
+    </nav>
+    <div class="bar-right">
+      <nav class="meta-links" aria-label="Site">
+        <a href="/explainers/">Explainers</a>
+        <a href="/projects/" class="current">Projects</a>
+        <a href="/journal/">Journal</a>
+        <a href="/about/">About</a>
+      </nav>
+      <label class="bar-search">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 L14 14"/></svg>
+        <input type="search" id="site-search" placeholder="Search" aria-label="Search this page" autocomplete="off">
+        <kbd>/</kbd>
+      </label>
+      <details class="menu">
+        <summary aria-label="Menu">
+          <svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3.5 6.5h15M3.5 11h15M3.5 15.5h15"/></svg>
+        </summary>
+        <nav aria-label="Menu">
+<div class="mx">
+<div class="mx-nav"><a href="/">Home</a><a href="/explainers/">Explainers</a><a href="/projects/" class="current">Projects</a><a href="/journal/">Journal</a><a href="/about/">About</a></div>
+<div class="mx-g" role="group" aria-labelledby="mx-h-about"><p class="mx-h" id="mx-h-about">About</p>
+<p class="mx-out"><a class="mx-o" href="https://x.com/webigis" target="_blank" rel="noopener">X<svg class="mx-ext" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5h5.5V8M9.5 2.5 2.5 9.5"/></svg><span class="mx-sr"> (opens in a new tab)</span></a><a class="mx-o" href="https://github.com/logos52" target="_blank" rel="noopener">GitHub<svg class="mx-ext" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5h5.5V8M9.5 2.5 2.5 9.5"/></svg><span class="mx-sr"> (opens in a new tab)</span></a><a class="mx-o" href="https://instagram.com/wabi.logos" target="_blank" rel="noopener">Instagram<svg class="mx-ext" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5h5.5V8M9.5 2.5 2.5 9.5"/></svg><span class="mx-sr"> (opens in a new tab)</span></a></p></div>
+<div class="mx-g" role="group" aria-labelledby="mx-h-set"><p class="mx-h" id="mx-h-set">Settings</p>
+<div class="mx-row"><span class="mx-l" id="mx-l-theme">Appearance</span><div class="seg" role="group" aria-labelledby="mx-l-theme">
+<button type="button" data-theme-set="light" aria-label="Light"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.05 3.05l1.4 1.4M11.55 11.55l1.4 1.4M3.05 12.95l1.4-1.4M11.55 4.45l1.4-1.4"/></svg></button>
+<button type="button" data-theme-set="dark" aria-label="Dark"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 9.5 A5.5 5.5 0 1 1 6.5 3 A4.3 4.3 0 0 0 13 9.5 Z"/></svg></button>
+<button type="button" data-theme-set="auto" aria-label="Follow this device">Auto</button></div></div>
+<div class="mx-row"><span class="mx-l" id="mx-l-text">Text size</span><div class="seg" role="group" aria-labelledby="mx-l-text">
+<button type="button" data-text-set="s" aria-label="Smaller"><span class="mx-A s" aria-hidden="true">A</span></button>
+<button type="button" data-text-set="m" aria-label="Standard"><span class="mx-A m" aria-hidden="true">A</span></button>
+<button type="button" data-text-set="l" aria-label="Larger"><span class="mx-A l" aria-hidden="true">A</span></button></div></div>
+<div class="mx-row"><span class="mx-l" id="mx-l-notes">Side comments</span><div class="seg" role="group" aria-labelledby="mx-l-notes">
+<button type="button" data-notes-set="on">On</button><button type="button" data-notes-set="off">Off</button></div></div>
+<div class="mx-row"><span class="mx-l" id="mx-l-con">Contrast</span><div class="seg" role="group" aria-labelledby="mx-l-con">
+<button type="button" data-contrast-set="std">Standard</button><button type="button" data-contrast-set="more">Stronger</button></div></div></div>
+<div class="mx-g" role="group" aria-labelledby="mx-h-tools"><p class="mx-h" id="mx-h-tools">Tools</p>
+<a class="mx-a" href="#" data-act="random">Random page</a><button class="mx-a" type="button" data-act="save" aria-pressed="false">Save this page</button><details class="mx-d" data-box="saved" hidden><summary>Saved pages <span class="mx-n" data-count="saved"></span></summary><ul class="mx-list" data-list="saved"></ul></details><details class="mx-d" data-box="recent" hidden><summary>Recently read</summary><ul class="mx-list" data-list="recent"></ul></details><a class="mx-a" href="https://github.com/Logos52/logos52.github.io/issues/new?title=Tsumugu%20Encoding%20Dictionary%3A%20&amp;body=Page%3A%20Tsumugu%20Encoding%20Dictionary%0A%0AWhat%20is%20wrong%3A%0A" target="_blank" rel="noopener">Report an error<svg class="mx-ext" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5h5.5V8M9.5 2.5 2.5 9.5"/></svg><span class="mx-sr"> (opens in a new tab)</span></a><a class="mx-a" href="/rss.xml" target="_blank" rel="noopener">RSS<svg class="mx-ext" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5h5.5V8M9.5 2.5 2.5 9.5"/></svg><span class="mx-sr"> (opens in a new tab)</span></a><details class="mx-d"><summary>Keyboard shortcuts</summary><dl class="mx-keys"><dt><kbd>/</kbd></dt><dd>Search</dd><dt><kbd>Esc</kbd></dt><dd>Close the menu, or clear the search</dd></dl></details></div>
+</div>
+</nav>
+      </details>
+    </div>
+  </div>
+</header>
+  <div class="page" id="page-project" data-pagefind-body data-pagefind-meta="title:Tsumugu Encoding Dictionary">
+<a class="pj-up" href="/projects/tsumugu/">Tsumugu</a>
+<header class="mast"><span class="title">Tsumugu Encoding Dictionary</span></header>
+<div class="st-intro"><p class="pj-lede">The Tsumugu Encoding Dictionary is the public encoding dictionary for Tsumugu. Each entry opens a character&#x27;s form — the components that carry its meaning and its sound — and gives it a story to remember it by, labeled 字源 history or 記憶法 memory aid. Definitions and example sentences stay within the learner&#x27;s level.</p></div>
+<h2 class="sec-h sx-h">An entry</h2>
+<p class="sbp-sum">Seven entries from the dictionary&rsquo;s front page. Pick a character, then pick one of its parts to see where else that part appears.</p>
+<div class="ed"><div class="ed-row" role="group" aria-label="Seven entries"><button type="button" class="ed-b" data-h="很" aria-pressed="false" aria-label="很 hěn: open this entry"><b lang="zh-Hant">很</b><i>hěn</i></button><button type="button" class="ed-b" data-h="好" aria-pressed="false" aria-label="好 hǎo/hào: open this entry"><b lang="zh-Hant">好</b><i>hǎo/hào</i></button><button type="button" class="ed-b" data-h="家" aria-pressed="false" aria-label="家 jiā: open this entry"><b lang="zh-Hant">家</b><i>jiā</i></button><button type="button" class="ed-b" data-h="取" aria-pressed="false" aria-label="取 qǔ: open this entry"><b lang="zh-Hant">取</b><i>qǔ</i></button><button type="button" class="ed-b" data-h="尖" aria-pressed="false" aria-label="尖 jiān: open this entry"><b lang="zh-Hant">尖</b><i>jiān</i></button><button type="button" class="ed-b" data-h="益" aria-pressed="false" aria-label="益 yì: open this entry"><b lang="zh-Hant">益</b><i>yì</i></button><button type="button" class="ed-b" data-h="莫" aria-pressed="false" aria-label="莫 mò/mù: open this entry"><b lang="zh-Hant">莫</b><i>mò/mù</i></button></div>
+<div class="ed-p" data-h="很">
+<div class="ed-l"><div class="ed-g" lang="zh-Hant">很</div><p class="ed-rd">hěn<span>ㄏㄣˇ</span></p><p class="ed-lv">TOCFL 1 (est.)</p><p class="ed-df">adverb — very</p></div>
+<div class="ed-r"><p class="ed-cmp" lang="zh-Hant">很 ＝ <button type="button" class="ed-c meaning" data-g="彳" aria-pressed="false" aria-label="彳: where else it appears">彳</button> ＋ <button type="button" class="ed-c sound" data-g="艮" aria-pressed="false" aria-label="艮: where else it appears">艮</button></p>
+<div class="ed-duo"><section class="ed-card"><h3><span lang="zh-Hant">字源</span>FORM <small>— what the parts do</small></h3><button type="button" class="ed-k meaning" data-g="彳" aria-pressed="false"><b lang="zh-Hant">彳</b><u>義 meaning</u><span>a step</span></button><button type="button" class="ed-k sound" data-g="艮" aria-pressed="false"><b lang="zh-Hant">艮</b><u>聲 sound</u><span>gèn — gives the sound</span><small>gèn → hěn — the {g,k,h} crossing; tone shifts too</small></button><p class="ed-pr">A step (彳) on the left; 艮 gèn carries the sound, g worn to h — its old graph an eye glaring back over the shoulder. The first word is defiance, fierce and unyielding (that sense now written 狠); the fierceness wore down into the everyday degree word: 很多、很好.</p></section>
+<section class="ed-card"><h3><span lang="zh-Hant">故事</span>STORY <small>— a scene to remember it by</small></h3><p class="ed-st">On the road (彳) a figure glares back over his shoulder (艮), feet nailed down — stubborn to the extreme, not yielding a step.</p>
+<p class="ed-mk"><span lang="zh-Hant">字源</span><span lang="zh-Hant">記憶法</span><a href="https://tsumugu-ed.com/c/很" target="_blank" rel="noopener">Full entry</a></p></section></div></div></div><div class="ed-p" data-h="好">
+<div class="ed-l"><div class="ed-g" lang="zh-Hant">好</div><p class="ed-rd">hǎo/hào<span>ㄏㄠˇ</span></p><p class="ed-lv">TOCFL 1 (est.)</p><p class="ed-df">adjective — good; well; (hào) to be fond of</p></div>
+<div class="ed-r"><p class="ed-cmp" lang="zh-Hant">好 ＝ <button type="button" class="ed-c meaning" data-g="女" aria-pressed="false" aria-label="女: where else it appears">女</button> ＋ <button type="button" class="ed-c meaning" data-g="子" aria-pressed="false" aria-label="子: where else it appears">子</button></p>
+<div class="ed-duo"><section class="ed-card"><h3><span lang="zh-Hant">字源</span>FORM <small>— what the parts do</small></h3><button type="button" class="ed-k meaning" data-g="女" aria-pressed="false"><b lang="zh-Hant">女</b><u>義 meaning</u><span>a woman</span></button><button type="button" class="ed-k meaning" data-g="子" aria-pressed="false"><b lang="zh-Hant">子</b><u>義 meaning</u><span>a child</span></button><p class="ed-pr">A woman (女) with her child (子) — good. The pair stands for whatever is well: 好看、好吃、你好. Read hào, the goodness leans toward something — to be fond of it: 愛好、好奇.</p></section>
+<section class="ed-card"><h3><span lang="zh-Hant">故事</span>STORY <small>— a scene to remember it by</small></h3><p class="ed-st">A woman (女) lifts a child (子) high; the child clings to her neck, and something in her settles — everything is just right.</p>
+<p class="ed-mk"><span lang="zh-Hant">字源</span><span lang="zh-Hant">記憶法</span><a href="https://tsumugu-ed.com/c/好" target="_blank" rel="noopener">Full entry</a></p></section></div></div></div><div class="ed-p" data-h="家">
+<div class="ed-l"><div class="ed-g" lang="zh-Hant">家</div><p class="ed-rd">jiā<span>ㄐㄧㄚ</span></p><p class="ed-lv">TOCFL 1 (est.)</p><p class="ed-df">noun — home, family; suffix — -ist</p></div>
+<div class="ed-r"><p class="ed-cmp" lang="zh-Hant">家 ＝ <button type="button" class="ed-c meaning" data-g="宀" aria-pressed="false" aria-label="宀: where else it appears">宀</button> ＋ <button type="button" class="ed-c meaning" data-g="豕" aria-pressed="false" aria-label="豕: where else it appears">豕</button></p>
+<div class="ed-duo"><section class="ed-card"><h3><span lang="zh-Hant">字源</span>FORM <small>— what the parts do</small></h3><button type="button" class="ed-k meaning" data-g="宀" aria-pressed="false"><b lang="zh-Hant">宀</b><u>義 meaning</u><span>a roof</span></button><button type="button" class="ed-k meaning" data-g="豕" aria-pressed="false"><b lang="zh-Hant">豕</b><u>義 meaning</u><span>a pig</span></button><p class="ed-pr">A pig (豕) under the roof (宀): livestock inside the house — a household. The expert suffix moved in later: 畫家, the one at home in painting.</p></section>
+<section class="ed-card"><h3><span lang="zh-Hant">故事</span>STORY <small>— a scene to remember it by</small></h3><p class="ed-st">The roof (宀) slants low; a fat pig (豕) shoulders in, wallows beneath it, and won&#x27;t budge — the place is a home now.</p>
+<p class="ed-mk"><span lang="zh-Hant">字源</span><a href="https://tsumugu-ed.com/c/家" target="_blank" rel="noopener">Full entry</a></p></section></div></div></div><div class="ed-p" data-h="取">
+<div class="ed-l"><div class="ed-g" lang="zh-Hant">取</div><p class="ed-rd">qǔ<span>ㄑㄩˇ</span></p><p class="ed-lv">TOCFL 2 (est.)</p><p class="ed-df">verb — to take, obtain</p></div>
+<div class="ed-r"><p class="ed-cmp" lang="zh-Hant">取 ＝ <button type="button" class="ed-c meaning" data-g="耳" aria-pressed="false" aria-label="耳: where else it appears">耳</button> ＋ <button type="button" class="ed-c meaning" data-g="又" aria-pressed="false" aria-label="又: where else it appears">又</button></p>
+<div class="ed-duo"><section class="ed-card"><h3><span lang="zh-Hant">字源</span>FORM <small>— what the parts do</small></h3><button type="button" class="ed-k meaning" data-g="耳" aria-pressed="false"><b lang="zh-Hant">耳</b><u>義 meaning</u><span>an ear</span></button><button type="button" class="ed-k meaning" data-g="又" aria-pressed="false"><b lang="zh-Hant">又</b><u>義 meaning</u><span>a right hand</span></button><p class="ed-pr">A hand (又) holding an ear (耳). Armies counted merit by the ears cut from the slain — the hand with the ear is the act of taking. To take, to obtain (取得、爭取); with 女 added it became 娶, taking a bride.</p></section>
+<section class="ed-card"><h3><span lang="zh-Hant">故事</span>STORY <small>— a scene to remember it by</small></h3><p class="ed-st">A right hand (又) clamps onto an ear (耳) and wrenches it off, fist clenched tight — seized.</p>
+<p class="ed-mk"><span lang="zh-Hant">字源</span><span lang="zh-Hant">記憶法</span><a href="https://tsumugu-ed.com/c/取" target="_blank" rel="noopener">Full entry</a></p></section></div></div></div><div class="ed-p" data-h="尖">
+<div class="ed-l"><div class="ed-g" lang="zh-Hant">尖</div><p class="ed-rd">jiān<span>ㄐㄧㄢ</span></p><p class="ed-lv">TOCFL 3 (est.)</p><p class="ed-df">adj/noun — pointed, sharp; a tip, point</p></div>
+<div class="ed-r"><p class="ed-cmp" lang="zh-Hant">尖 ＝ <button type="button" class="ed-c meaning" data-g="小" aria-pressed="false" aria-label="小: where else it appears">小</button> ＋ <button type="button" class="ed-c meaning" data-g="大" aria-pressed="false" aria-label="大: where else it appears">大</button></p>
+<div class="ed-duo"><section class="ed-card"><h3><span lang="zh-Hant">字源</span>FORM <small>— what the parts do</small></h3><button type="button" class="ed-k meaning" data-g="小" aria-pressed="false"><b lang="zh-Hant">小</b><u>義 meaning</u><span>small — the narrow top</span></button><button type="button" class="ed-k meaning" data-g="大" aria-pressed="false"><b lang="zh-Hant">大</b><u>義 meaning</u><span>big — the wide base</span></button><p class="ed-pr">Small (小) stacked on big (大) — wide at the bottom, tapering to nothing at the top: a point. The whole stack reads as the shape itself. From the point: 尖銳、尖端、筆尖.</p></section>
+<section class="ed-card"><h3><span lang="zh-Hant">故事</span>STORY <small>— a scene to remember it by</small></h3><p class="ed-st">Small (小) perches on top of big (大), tapering upward into a single needle point.</p>
+<p class="ed-mk"><span lang="zh-Hant">字源</span><span lang="zh-Hant">記憶法</span><a href="https://tsumugu-ed.com/c/尖" target="_blank" rel="noopener">Full entry</a></p></section></div></div></div><div class="ed-p" data-h="益">
+<div class="ed-l"><div class="ed-g" lang="zh-Hant">益</div><p class="ed-rd">yì<span>ㄧˋ</span></p><p class="ed-lv">TOCFL 2 (est.)</p><p class="ed-df">noun/verb — benefit, profit; to increase</p></div>
+<div class="ed-r"><p class="ed-cmp" lang="zh-Hant">益 ＝ <button type="button" class="ed-c meaning" data-g="水" aria-pressed="false" aria-label="水: where else it appears">水</button> ＋ <button type="button" class="ed-c meaning" data-g="皿" aria-pressed="false" aria-label="皿: where else it appears">皿</button></p>
+<div class="ed-duo"><section class="ed-card"><h3><span lang="zh-Hant">字源</span>FORM <small>— what the parts do</small></h3><button type="button" class="ed-k meaning" data-g="水" aria-pressed="false"><b lang="zh-Hant">水</b><u>義 meaning</u><span>water, lying sideways on top</span></button><button type="button" class="ed-k meaning" data-g="皿" aria-pressed="false"><b lang="zh-Hant">皿</b><u>義 meaning</u><span>a vessel, open dish</span></button><p class="ed-pr">Water (the top is 水 laid on its side) brimming over a vessel (皿) — the dish so full it spills. The picture is more: pour past the rim and the amount only grows. The parts draw the increase; no piece spells a sound. From the overflow: 利益、益處, and the original &quot;more&quot; survives in 溢, the same graph with 氵 added back.</p></section>
+<section class="ed-card"><h3><span lang="zh-Hant">故事</span>STORY <small>— a scene to remember it by</small></h3><p class="ed-st">(水) Water brims sideways over (皿) the dish, spilling the rim; the overflow keeps piling into an ever-growing surplus — a mounting gain.</p>
+<p class="ed-mk"><span lang="zh-Hant">字源</span><span lang="zh-Hant">記憶法</span><a href="https://tsumugu-ed.com/c/益" target="_blank" rel="noopener">Full entry</a></p></section></div></div></div><div class="ed-p" data-h="莫">
+<div class="ed-l"><div class="ed-g" lang="zh-Hant">莫</div><p class="ed-rd">mò/mù<span>ㄇㄛˋ</span></p><p class="ed-lv">TOCFL 3 (est.)</p><p class="ed-df">adverb — do not, none, no one; (mù) dusk, evening (now written 暮)</p></div>
+<div class="ed-r"><p class="ed-cmp" lang="zh-Hant">莫 ＝ <button type="button" class="ed-c meaning" data-g="艹" aria-pressed="false" aria-label="艹: where else it appears">艹</button> ＋ <button type="button" class="ed-c meaning" data-g="日" aria-pressed="false" aria-label="日: where else it appears">日</button></p>
+<div class="ed-duo"><section class="ed-card"><h3><span lang="zh-Hant">字源</span>FORM <small>— what the parts do</small></h3><button type="button" class="ed-k meaning" data-g="艹" aria-pressed="false"><b lang="zh-Hant">艹</b><u>義 meaning</u><span>grass</span></button><button type="button" class="ed-k meaning" data-g="日" aria-pressed="false"><b lang="zh-Hant">日</b><u>義 meaning</u><span>the sun</span></button><p class="ed-pr">The sun (日) sinking into grass on every side (茻) — dusk, the original word for evening. That picture got borrowed for the negative &quot;do not, none,&quot; and stuck; the dusk sense regrew a second sun as 暮. In the modern glyph the lower grass has worn into 大. As a sound 莫 heads a wide series: 慕、墓、暮、漠、寞、模.</p></section>
+<section class="ed-card"><h3><span lang="zh-Hant">故事</span>STORY <small>— a scene to remember it by</small></h3><p class="ed-st">The sun （日） sinks among the grass （艹）; the light fails all round into dusk. The &#x27;do not / none&#x27; sense is a loan riding the same sound.</p>
+<p class="ed-mk"><span lang="zh-Hant">字源</span><span lang="zh-Hant">記憶法</span><a href="https://tsumugu-ed.com/c/莫" target="_blank" rel="noopener">Full entry</a></p></section></div></div></div></div>
+<div class="ed-fam" id="ed-fam" aria-live="polite"></div>
+<h2 class="sec-h sx-h">Coverage</h2>
+<div class="cf"><div class="cf-fig"><svg class="diagram ed-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 214" width="640" height="214" role="img" aria-label="2,662 characters and 7,001 words by TOCFL band, and the 5,189 parts of the characters by what they do"><defs><pattern id="dped" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="0.9" fill="#cfcfcf"/></pattern></defs><rect width="640" height="214" rx="3" fill="rgba(26,26,26,0.035)"/><rect width="640" height="214" rx="3" fill="url(#dped)"/><text class="t" x="20" y="39">characters</text><text class="s" x="20" y="52" fill="#5c5c5c">2,662</text><rect x="112.0" y="26" width="102.1" height="20" fill="#ececec"><title>A1 549</title></rect><text class="s" x="116.0" y="39.5" fill="#1a1a1a">A1</text><text class="s" x="116.0" y="59" fill="#5c5c5c">549</text><rect x="215.1" y="26" width="111.5" height="20" fill="#dcdcdc"><title>A2 599</title></rect><text class="s" x="219.1" y="39.5" fill="#1a1a1a">A2</text><text class="s" x="219.1" y="59" fill="#5c5c5c">599</text><rect x="327.6" y="26" width="111.3" height="20" fill="#c8c8c8"><title>B1 598</title></rect><text class="s" x="331.6" y="39.5" fill="#1a1a1a">B1</text><text class="s" x="331.6" y="59" fill="#5c5c5c">598</text><rect x="439.9" y="26" width="86.7" height="20" fill="#b0b0b0"><title>B2 467</title></rect><text class="s" x="443.9" y="39.5" fill="#1a1a1a">B2</text><text class="s" x="443.9" y="59" fill="#5c5c5c">467</text><rect x="527.7" y="26" width="73.9" height="20" fill="#6a6a6a"><title>C1 399</title></rect><text class="s" x="531.7" y="39.5" fill="#fff">C1</text><text class="s" x="531.7" y="59" fill="#5c5c5c">399</text><rect x="602.6" y="26" width="8.0" height="20" fill="#4a4a4a"><title>C2 48</title></rect><rect x="611.6" y="26" width="0.6" height="20" fill="#f4f4f4"><title>– 2</title></rect><text class="t" x="20" y="101">words</text><text class="s" x="20" y="114" fill="#5c5c5c">7,001</text><rect x="112.0" y="88" width="30.1" height="20" fill="#ececec"><title>A1 435</title></rect><text class="s" x="116.0" y="101.5" fill="#1a1a1a">A1</text><text class="s" x="116.0" y="121" fill="#5c5c5c">435</text><rect x="143.1" y="88" width="32.7" height="20" fill="#dcdcdc"><title>A2 472</title></rect><text class="s" x="147.1" y="101.5" fill="#1a1a1a">A2</text><text class="s" x="147.1" y="121" fill="#5c5c5c">472</text><rect x="176.8" y="88" width="54.8" height="20" fill="#c8c8c8"><title>B1 782</title></rect><text class="s" x="180.8" y="101.5" fill="#1a1a1a">B1</text><text class="s" x="180.8" y="121" fill="#5c5c5c">782</text><rect x="232.6" y="88" width="130.5" height="20" fill="#b0b0b0"><title>B2 1,841</title></rect><text class="s" x="236.6" y="101.5" fill="#1a1a1a">B2</text><text class="s" x="236.6" y="121" fill="#5c5c5c">1,841</text><rect x="364.1" y="88" width="200.2" height="20" fill="#6a6a6a"><title>C1 2,817</title></rect><text class="s" x="368.1" y="101.5" fill="#fff">C1</text><text class="s" x="368.1" y="121" fill="#5c5c5c">2,817</text><rect x="565.3" y="88" width="36.8" height="20" fill="#4a4a4a"><title>C2 529</title></rect><text class="s" x="569.3" y="101.5" fill="#fff">C2</text><text class="s" x="569.3" y="121" fill="#5c5c5c">529</text><rect x="603.1" y="88" width="7.9" height="20" fill="#f4f4f4"><title>– 125</title></rect><text class="t" x="20" y="163">parts</text><text class="s" x="20" y="176" fill="#5c5c5c">5,189</text><rect x="112.0" y="150" width="269.3" height="20" fill="#b25a44"><title>義 meaning 2,805</title></rect><text class="s" x="116.0" y="163.5" fill="#fff">義 meaning</text><text class="s" x="116.0" y="183" fill="#5c5c5c">2,805</text><rect x="382.3" y="150" width="186.5" height="20" fill="#46698c"><title>聲 sound 1,946</title></rect><text class="s" x="386.3" y="163.5" fill="#fff">聲 sound</text><text class="s" x="386.3" y="183" fill="#5c5c5c">1,946</text><rect x="569.8" y="150" width="37.3" height="20" fill="#6e675c"><title>形 form 397</title></rect><text class="s" x="573.8" y="163.5" fill="#fff">形</text><text class="s" x="573.8" y="183" fill="#5c5c5c">397</text><rect x="608.0" y="150" width="3.0" height="20" fill="#766e60"><title>空 empty 41</title></rect></svg></div>
+<p class="sb-cap">2,662 characters and 7,001 words, by TOCFL band, and what the 5,189 parts of the characters do. 1,132 different parts make up every character, and 684 of them appear in more than one.</p></div>
+<h2 class="sec-h sx-h">How an entry is built</h2>
+<p class="sbp-sum">Each part of an entry follows a finding from memory research. Parts that aren&#x27;t finished yet are marked.</p>
+<div class="ed-built sx-list" style="margin-top:12px"><div class="rw"><b>形 · Form</b><span>Each character is broken into its components — which part carries the meaning, which carries the sound. Components recur across characters, so one analysis carries into the next entry.</span><em class="now">✓ in every entry</em></div><div class="rw"><b>故事 · Story</b><span>Each character carries a story built from its components, judged by one outcome: the character sticks. A small mark notes which stories are sourced history（字源）and which are memory aids（記憶法）.</span><em class="now">✓ in every entry</em></div><div class="rw"><b>Two definitions</b><span>An English definition and a 簡明中文 definition written within the level&#x27;s own vocabulary. Reading the Chinese one is practice in itself; the English one is there when speed matters.</span><em class="now">✓ in every entry</em></div><div class="rw"><b>Examples inside the level</b><span>Example sentences stay within the level&#x27;s vocabulary, so the headword is the only new thing in the sentence.</span><em class="loom">◌ in progress</em></div><div class="rw"><b>Sound and script</b><span>Audio for words and sentences, readings in both zhuyin and pinyin — two channels of encoding instead of one.</span><em class="loom">◌ in progress</em></div></div>
+<h2 class="sec-h sx-h">Links</h2>
+<div class="sx-list"><a class="rw" href="https://tsumugu-ed.com/" target="_blank" rel="noopener"><b>Dictionary</b><span>A Chinese dictionary. Each character is explained by its form and by a story.</span></a><a class="rw" href="https://tsumugu-ed.com/method" target="_blank" rel="noopener"><b>Method</b><span>How entries work</span></a><a class="rw" href="https://tsumugu-ed.com/browse" target="_blank" rel="noopener"><b>Browse</b><span>Browse by band</span></a><a class="rw" href="/projects/tsumugu-core/"><b>Tsumugu Core</b><span>A graded reader that writes its own pages from known words.</span></a></div>
+<script id="ed-data" type="application/json">{"samples":[{"h":"很","comps":[{"g":"彳"},{"g":"艮"}]},{"h":"好","comps":[{"g":"女"},{"g":"子"}]},{"h":"家","comps":[{"g":"宀"},{"g":"豕"}]},{"h":"取","comps":[{"g":"耳"},{"g":"又"}]},{"h":"尖","comps":[{"g":"小"},{"g":"大"}]},{"h":"益","comps":[{"g":"水"},{"g":"皿"}]},{"h":"莫","comps":[{"g":"艹"},{"g":"日"}]}],"families":{"彳":[{"h":"從","py":"cóng","b":"A1","r":"meaning","d":"","g":"prep — from; verb — to follow"},{"h":"得","py":"dé/de/děi","b":"A1","r":"meaning","d":"","g":"verb — to get, obtain; (de) verb-complement link; (děi) must"},{"h":"很","py":"hěn","b":"A1","r":"meaning","d":"","g":"adverb — very"},{"h":"後","py":"hòu","b":"A1","r":"meaning","d":"","g":"noun — behind; after"},{"h":"往","py":"wǎng","b":"A1","r":"meaning","d":"","g":"verb/adj — to go toward; past, former"},{"h":"德","py":"dé","b":"A2","r":"meaning","d":"","g":"noun — virtue, moral character; kindness"},{"h":"彼","py":"bǐ","b":"B1","r":"meaning","d":"","g":"pronoun — that, the other; he, the other party"},{"h":"徹","py":"chè","b":"B1","r":"meaning","d":"","g":"verb/adj — to penetrate through; thorough, complete"},{"h":"待","py":"dài","b":"B1","r":"meaning","d":"","g":"verb — to wait; to treat (someone)"},{"h":"復","py":"fù","b":"B1","r":"meaning","d":"","g":"verb — to return; to do again, repeat"},{"h":"律","py":"lǜ","b":"B1","r":"meaning","d":"","g":"noun — rule, law; pitch, rhythm"},{"h":"微","py":"wēi","b":"B1","r":"meaning","d":"","g":"adjective — tiny, slight, subtle"},{"h":"徑","py":"jìng","b":"B2","r":"meaning","d":"","g":"noun — a (foot)path; adv — directly"},{"h":"履","py":"lǚ","b":"B2","r":"meaning","d":"","g":"verb — to tread, to walk; to carry out; noun — a shoe"},{"h":"循","py":"xún","b":"B2","r":"meaning","d":"","g":"verb — to follow along, abide by"},{"h":"徵","py":"zhēng","b":"B2","r":"meaning","d":"","g":"verb — to levy, summon, collect; to seek out"},{"h":"徒","py":"tú","b":"C1","r":"meaning","d":"","g":"noun — a follower, disciple; on foot; in vain"},{"h":"役","py":"yì","b":"C1","r":"meaning","d":"","g":"noun/verb — labour service, conscription; a military campaign; to put to work, enslave"},{"h":"彿","py":"fú","b":"C2","r":"meaning","d":"","g":"used only in 彷彿 — to seem, resemble"},{"h":"彷","py":"páng/fǎng","b":"C2","r":"meaning","d":"","g":"(páng) in 彷徨 to pace, wander irresolute; (fǎng) in 彷彿 to seem, resemble"}],"艮":[{"h":"跟","py":"gēn","b":"A1","r":"sound","d":"gèn → gēn — only the tone levels","g":"verb — to follow; prep — with, and"},{"h":"很","py":"hěn","b":"A1","r":"sound","d":"gèn → hěn — the {g,k,h} crossing; tone shifts too","g":"adverb — very"},{"h":"眼","py":"yǎn","b":"A1","r":"sound","d":"gèn → yǎn — the 艮 series scatters: 根 gēn、銀 yín、很 hěn、限 xiàn","g":"noun — eye"},{"h":"根","py":"gēn","b":"A2","r":"sound","d":"gèn → gēn — only the tone bends","g":"noun — root; basis"},{"h":"退","py":"tuì","b":"A2","r":"form","d":"","g":"verb — to withdraw, retreat, step back"},{"h":"限","py":"xiàn","b":"A2","r":"sound","d":"gèn → xiàn — initial and tone shift","g":"noun/verb — a limit; to restrict"},{"h":"銀","py":"yín","b":"A2","r":"sound","d":"gèn → yín — initial and tone both shifted","g":"noun — silver; (by extension) money, bank"},{"h":"恨","py":"hèn","b":"B1","r":"sound","d":"gèn → hèn — the {g,k,h} crossing of the initial","g":"verb — to hate; to resent, regret"},{"h":"狠","py":"hěn","b":"B1","r":"sound","d":"gèn → hěn — the donor reading shifted","g":"adjective — fierce, ruthless, savage; verb — to steel oneself"},{"h":"痕","py":"hén","b":"B1","r":"sound","d":"gěn → hén — initial and tone shifted off the donor","g":"noun — a mark, scar, trace"},{"h":"艱","py":"jiān","b":"C1","r":"form","d":"","g":"adjective — hard, difficult, arduous"}],"女":[{"h":"安","py":"ān","b":"A1","r":"meaning","d":"","g":"adjective — peaceful, settled; verb — to place"},{"h":"好","py":"hǎo/hào","b":"A1","r":"meaning","d":"","g":"adjective — good; well; (hào) to be fond of"},{"h":"婚","py":"hūn","b":"A1","r":"meaning","d":"","g":"noun/verb — marriage; to marry (結婚)"},{"h":"姐","py":"jiě","b":"A1","r":"meaning","d":"","g":"noun — elder sister; miss"},{"h":"姊","py":"jiě/zǐ","b":"A1","r":"meaning","d":"","g":"noun — elder sister"},{"h":"媽","py":"mā","b":"A1","r":"meaning","d":"","g":"noun — mom, mother"},{"h":"妹","py":"mèi","b":"A1","r":"meaning","d":"","g":"noun — younger sister"},{"h":"母","py":"mǔ","b":"A1","r":"form","d":"","g":"noun — mother; source, origin"},{"h":"奶","py":"nǎi","b":"A1","r":"meaning","d":"","g":"noun — milk; grandma"},{"h":"妳","py":"nǐ","b":"A1","r":"meaning","d":"","g":"pron — you, said to a woman"},{"h":"女","py":"nǚ","b":"A1","r":"form","d":"","g":"noun — woman, female"},{"h":"如","py":"rú","b":"A1","r":"meaning","d":"","g":"verb — to be like; conj — if"},{"h":"始","py":"shǐ","b":"A1","r":"meaning","d":"","g":"verb/noun — to begin; the start"},{"h":"她","py":"tā","b":"A1","r":"meaning","d":"","g":"pron — she, her"},{"h":"姓","py":"xìng","b":"A1","r":"meaning","d":"","g":"noun — surname, family name"},{"h":"姑","py":"gū","b":"A2","r":"meaning","d":"","g":"noun — father's sister, aunt; (also) husband's mother; a young woman (姑娘)"},{"h":"娘","py":"niáng","b":"A2","r":"meaning","d":"","g":"noun — mother, ma; a young woman, girl"},{"h":"婆","py":"pó","b":"A2","r":"meaning","d":"","g":"noun — old woman; grandmother; wife (老婆)"},{"h":"娃","py":"wá","b":"A2","r":"meaning","d":"","g":"noun — a baby, child; a doll"},{"h":"姨","py":"yí","b":"A2","r":"meaning","d":"","g":"noun — mother's sister, aunt (阿姨); wife's sister"},{"h":"妒","py":"dù","b":"B1","r":"meaning","d":"","g":"verb — to be jealous, to envy"},{"h":"婦","py":"fù","b":"B1","r":"meaning","d":"","g":"noun — a married woman, a wife"},{"h":"嫉","py":"jí","b":"B1","r":"meaning","d":"","g":"verb — to envy, to be jealous of"},{"h":"嫁","py":"jià","b":"B1","r":"meaning","d":"","g":"verb — (of a woman) to marry, marry into a household"},{"h":"姻","py":"yīn","b":"B1","r":"meaning","d":"","g":"noun — marriage, a marriage tie (chiefly the wife's side, in-laws)"},{"h":"妝","py":"zhuāng","b":"B1","r":"meaning","d":"","g":"verb — to make up, adorn; noun — makeup, attire"},{"h":"媒","py":"méi","b":"B2","r":"meaning","d":"","g":"noun — go-between, matchmaker; medium"},{"h":"妙","py":"miào","b":"B2","r":"meaning","d":"","g":"adjective — wonderful, subtle, ingenious"},{"h":"妻","py":"qī","b":"B2","r":"meaning","d":"","g":"noun — wife"},{"h":"娶","py":"qǔ","b":"B2","r":"meaning","d":"","g":"verb — to marry (a woman), take a wife"},{"h":"嫂","py":"sǎo","b":"B2","r":"meaning","d":"","g":"noun — elder brother's wife, sister-in-law"},{"h":"耍","py":"shuǎ","b":"B2","r":"meaning","d":"","g":"verb — to play, fool around, show off"},{"h":"妥","py":"tuǒ","b":"B2","r":"meaning","d":"","g":"adjective — settled, proper, secure; (with 當) all in order"},{"h":"妄","py":"wàng","b":"B2","r":"meaning","d":"","g":"adjective — absurd, reckless, presumptuous"},{"h":"委","py":"wěi","b":"B2","r":"meaning","d":"","g":"verb — to entrust; bent, roundabout"},{"h":"威","py":"wēi","b":"B2","r":"meaning","d":"","g":"noun — power that commands awe, authority; verb — to overawe, threaten"},{"h":"媳","py":"xí","b":"B2","r":"meaning","d":"","g":"noun — a daughter-in-law; (媳婦) a son's wife, a wife"},{"h":"嫌","py":"xián","b":"B2","r":"meaning","d":"","g":"verb — to dislike, mind, find fault with; noun — suspicion"},{"h":"嬰","py":"yīng","b":"B2","r":"meaning","d":"","g":"noun — an infant, newborn baby"},{"h":"娛","py":"yú","b":"B2","r":"meaning","d":"","g":"verb — to amuse, entertain, give delight"},{"h":"妨","py":"fáng","b":"C1","r":"meaning","d":"","g":"verb — to hinder, obstruct, get in the way of"},{"h":"姆","py":"mǔ","b":"C1","r":"meaning","d":"","g":"noun — a nurse, governess; (阿姆) auntie"},{"h":"奴","py":"nú","b":"C1","r":"meaning","d":"","g":"noun — slave, bondservant"},{"h":"姿","py":"zī","b":"C1","r":"meaning","d":"","g":"noun — bearing, posture, pose; looks, grace"}],"子":[{"h":"孩","py":"hái","b":"A1","r":"meaning","d":"","g":"noun — child"},{"h":"好","py":"hǎo/hào","b":"A1","r":"meaning","d":"","g":"adjective — good; well; (hào) to be fond of"},{"h":"教","py":"jiāo/jiào","b":"A1","r":"meaning","d":"","g":"verb — to teach (jiāo); noun — teaching, religion (jiào)"},{"h":"學","py":"xué","b":"A1","r":"meaning","d":"","g":"verb — to learn; noun — school, study"},{"h":"子","py":"zǐ","b":"A1","r":"form","d":"","g":"noun — child, son; seed; noun suffix (read light)"},{"h":"字","py":"zì","b":"A1","r":"sound","d":"zǐ → zì — tone only","g":"noun — a character; a written word"},{"h":"仔","py":"zǐ/zǎi","b":"A1","r":"sound","d":"","g":"adjective — careful, meticulous (zǐ) — noun — a young animal, a kid (zǎi)"},{"h":"季","py":"jì","b":"A2","r":"meaning","d":"","g":"noun — season; a quarter; the youngest"},{"h":"李","py":"lǐ","b":"A2","r":"sound","d":"zǐ → lǐ — initial and tone both shifted","g":"noun — plum (tree and fruit); a surname"},{"h":"孫","py":"sūn","b":"A2","r":"meaning","d":"","g":"noun — grandchild; descendant"},{"h":"孝","py":"xiào","b":"A2","r":"meaning","d":"","g":"noun/verb — filial duty; to serve one's parents"},{"h":"存","py":"cún","b":"B1","r":"meaning","d":"","g":"verb — to exist; to keep, store"},{"h":"疑","py":"yí","b":"B1","r":"empty","d":"","g":"verb — to doubt, suspect, be unsure"},{"h":"孕","py":"yùn","b":"B1","r":"meaning","d":"","g":"verb — to be pregnant, carry a child; to gestate"},{"h":"孤","py":"gū","b":"B2","r":"meaning","d":"","g":"adjective — orphaned, alone, solitary"},{"h":"享","py":"xiǎng","b":"B2","r":"form","d":"","g":"verb — to enjoy; to receive (an offering)"},{"h":"孔","py":"kǒng","b":"C1","r":"meaning","d":"","g":"noun — a hole, opening, aperture"}],"宀":[{"h":"安","py":"ān","b":"A1","r":"meaning","d":"","g":"adjective — peaceful, settled; verb — to place"},{"h":"定","py":"dìng","b":"A1","r":"meaning","d":"","g":"verb — to settle, to fix"},{"h":"家","py":"jiā","b":"A1","r":"meaning","d":"","g":"noun — home, family; suffix — -ist"},{"h":"客","py":"kè","b":"A1","r":"meaning","d":"","g":"noun — guest, visitor; customer"},{"h":"室","py":"shì","b":"A1","r":"meaning","d":"","g":"noun — a room"},{"h":"完","py":"wán","b":"A1","r":"meaning","d":"","g":"verb/adj — to finish; whole, intact"},{"h":"向","py":"xiàng","b":"A1","r":"meaning","d":"","g":"verb/prep — to face, toward; noun — direction"},{"h":"寫","py":"xiě","b":"A1","r":"meaning","d":"","g":"verb — to write"},{"h":"宜","py":"yí","b":"A1","r":"form","d":"","g":"adjective — fitting; (便宜) cheap"},{"h":"字","py":"zì","b":"A1","r":"meaning","d":"","g":"noun — a character; a written word"},{"h":"寶","py":"bǎo","b":"A2","r":"meaning","d":"","g":"noun/adj — treasure; precious"},{"h":"富","py":"fù","b":"A2","r":"meaning","d":"","g":"adjective — rich, wealthy; well-stocked"},{"h":"害","py":"hài","b":"A2","r":"meaning","d":"","g":"noun/verb — harm, damage; to injure"},{"h":"寒","py":"hán","b":"A2","r":"meaning","d":"","g":"adjective — cold; poor, humble (寒士)"},{"h":"寄","py":"jì","b":"A2","r":"meaning","d":"","g":"verb — to entrust; to send (mail); to lodge with"},{"h":"寬","py":"kuān","b":"A2","r":"meaning","d":"","g":"adjective — wide, broad; lenient"},{"h":"密","py":"mì","b":"A2","r":"meaning","d":"","g":"adjective — dense, close-packed; secret"},{"h":"寧","py":"níng/nìng","b":"A2","r":"meaning","d":"","g":"adj/adv — peaceful, at ease; (nìng) rather, would sooner"},{"h":"守","py":"shǒu","b":"A2","r":"meaning","d":"","g":"verb — to guard, defend; to keep, abide by"},{"h":"宿","py":"sù/xiǔ/xiù","b":"A2","r":"meaning","d":"","g":"verb/noun — to lodge for the night; (xiǔ) a night's stay; (xiù) a star lodge"},{"h":"察","py":"chá","b":"B1","r":"meaning","d":"","g":"verb — to examine closely, observe, detect"},{"h":"宮","py":"gōng","b":"B1","r":"meaning","d":"","g":"noun — a palace; a temple hall"},{"h":"寂","py":"jì","b":"B1","r":"meaning","d":"","g":"adjective — still, silent, lonely"},{"h":"寞","py":"mò","b":"B1","r":"meaning","d":"","g":"adjective — lonely, still, desolate"},{"h":"容","py":"róng","b":"B1","r":"meaning","d":"","g":"verb/noun — to hold, contain; the face"},{"h":"實","py":"shí","b":"B1","r":"meaning","d":"","g":"adj/noun — solid, real; fruit"},{"h":"宵","py":"xiāo","b":"B1","r":"meaning","d":"","g":"noun — night, nighttime"},{"h":"宣","py":"xuān","b":"B1","r":"meaning","d":"","g":"verb — to proclaim, announce, declare aloud"},{"h":"穴","py":"xué","b":"B1","r":"meaning","d":"","g":"noun — cave, hole, den; acupuncture point"},{"h":"寓","py":"yù","b":"B1","r":"meaning","d":"","g":"verb/noun — to lodge; a dwelling"},{"h":"宅","py":"zhái","b":"B1","r":"meaning","d":"","g":"noun — a residence, a house, a dwelling"},{"h":"宗","py":"zōng","b":"B1","r":"meaning","d":"","g":"noun — ancestral temple; clan, lineage; school, sect"},{"h":"寡","py":"guǎ","b":"B2","r":"meaning","d":"","g":"adjective — few, scant; noun — a widow; (of a ruler) \"I, the solitary one\""},{"h":"官","py":"guān","b":"B2","r":"meaning","d":"","g":"noun — official, officer; office, organ (of the body)"},{"h":"牢","py":"láo","b":"B2","r":"form","d":"","g":"noun/adj — a pen, fold; firm, secure; prison"},{"h":"寢","py":"qǐn","b":"B2","r":"meaning","d":"","g":"verb — to sleep, lie down to rest; noun — sleeping chamber"},{"h":"審","py":"shěn","b":"B2","r":"meaning","d":"","g":"verb — to examine closely, investigate; to try (a case)"},{"h":"宴","py":"yàn","b":"B2","r":"meaning","d":"","g":"noun/verb — a banquet; to feast, host a banquet"},{"h":"奧","py":"ào","b":"C1","r":"meaning","d":"","g":"adjective — deep, profound, hard to fathom; noun — the inner recess"},{"h":"賓","py":"bīn","b":"C1","r":"sound","d":"","g":"noun — a guest, a visitor of honor"},{"h":"宸","py":"chén","b":"C1","r":"meaning","d":"","g":"noun — the eaves, a dwelling; the imperial palace, the throne"},{"h":"寵","py":"chǒng","b":"C1","r":"meaning","d":"","g":"verb/noun — to favor, dote on; favor"},{"h":"宏","py":"hóng","b":"C1","r":"meaning","d":"","g":"adjective — grand, vast, on a great scale"},{"h":"宋","py":"sòng","b":"C1","r":"meaning","d":"","g":"noun — the Song dynasty; a surname"},{"h":"宇","py":"yǔ","b":"C1","r":"meaning","d":"","g":"noun — eaves, dwelling; space, the cosmos"},{"h":"宰","py":"zǎi","b":"C1","r":"meaning","d":"","g":"verb — to butcher, slaughter; noun — a chief steward, a minister"},{"h":"宙","py":"zhòu","b":"C1","r":"meaning","d":"","g":"noun — endless time, the span of the cosmos"}],"豕":[{"h":"家","py":"jiā","b":"A1","r":"meaning","d":"","g":"noun — home, family; suffix — -ist"},{"h":"豬","py":"zhū","b":"A1","r":"meaning","d":"","g":"noun — a pig"},{"h":"逐","py":"zhú","b":"B1","r":"sound","d":"shǐ → zhú — the sound shifts hard from the pig-donor","g":"verb — to chase, to pursue; (adv) one by one, gradually"},{"h":"豪","py":"háo","b":"C1","r":"meaning","d":"","g":"noun — a person of outstanding ability, a hero; adj — bold, grand, lavish"}],"耳":[{"h":"聰","py":"cōng","b":"A1","r":"meaning","d":"","g":"adjective — clever, sharp-witted; quick of hearing"},{"h":"耳","py":"ěr","b":"A1","r":"form","d":"","g":"noun — the ear"},{"h":"聽","py":"tīng","b":"A1","r":"meaning","d":"","g":"verb — to listen, to hear"},{"h":"聯","py":"lián","b":"A2","r":"meaning","d":"","g":"verb — to join, connect; noun — a couplet, paired lines"},{"h":"聊","py":"liáo","b":"A2","r":"meaning","d":"","g":"verb — to chat; adv — merely, just (for want of better)"},{"h":"取","py":"qǔ","b":"A2","r":"meaning","d":"","g":"verb — to take, obtain"},{"h":"聲","py":"shēng","b":"A2","r":"meaning","d":"","g":"noun — sound; voice; tone"},{"h":"聞","py":"wén","b":"A2","r":"meaning","d":"","g":"verb — to hear; to smell; what is heard — news"},{"h":"聘","py":"pìn","b":"B1","r":"meaning","d":"","g":"verb — to engage, hire; to betroth"},{"h":"職","py":"zhí","b":"B1","r":"meaning","d":"","g":"noun — duty, post, occupation"},{"h":"耽","py":"dān","b":"B2","r":"form","d":"","g":"verb — to indulge in; to delay"},{"h":"聖","py":"shèng","b":"B2","r":"meaning","d":"","g":"noun/adj — sage; holy, sacred"}],"又":[{"h":"寸","py":"cùn","b":"A1","r":"form","d":"","g":"noun — an inch; a tiny measure"},{"h":"父","py":"fù","b":"A1","r":"meaning","d":"","g":"noun — father"},{"h":"雙","py":"shuāng","b":"A1","r":"meaning","d":"","g":"noun/measure word — a pair, both; a count for paired things (一雙手, 一雙鞋)"},{"h":"又","py":"yòu","b":"A1","r":"form","d":"","g":"adverb — again, once more; also"},{"h":"友","py":"yǒu","b":"A1","r":"meaning","d":"","g":"noun — friend; adj — friendly"},{"h":"有","py":"yǒu","b":"A1","r":"meaning","d":"","g":"verb — to have; there is"},{"h":"報","py":"bào","b":"A2","r":"meaning","d":"","g":"verb/noun — to report, announce; to repay; newspaper"},{"h":"叉","py":"chā","b":"A2","r":"meaning","d":"","g":"noun — fork; verb — to cross, to fork"},{"h":"度","py":"dù/duó","b":"A2","r":"meaning","d":"","g":"noun — a measure, degree; (duó) to gauge"},{"h":"及","py":"jí","b":"A2","r":"meaning","d":"","g":"verb — to reach, catch up; conj — and"},{"h":"皮","py":"pí","b":"A2","r":"meaning","d":"","g":"noun — skin, hide, leather; the outer surface, peel"},{"h":"取","py":"qǔ","b":"A2","r":"meaning","d":"","g":"verb — to take, obtain"},{"h":"史","py":"shǐ","b":"A2","r":"meaning","d":"","g":"noun — history; the scribe"},{"h":"受","py":"shòu","b":"A2","r":"meaning","d":"","g":"verb — to receive; to be subjected to; to bear"},{"h":"叔","py":"shū","b":"A2","r":"meaning","d":"","g":"noun — father's younger brother; uncle"},{"h":"尤","py":"yóu","b":"A2","r":"sound","d":"","g":"adv/noun — especially, particularly; a fault, blame"},{"h":"隻","py":"zhī","b":"A2","r":"meaning","d":"","g":"measure word — one of a pair, a count for animals, ships, hands (一隻鳥, 一隻手)"},{"h":"反","py":"fǎn","b":"B1","r":"meaning","d":"","g":"verb/adj — to turn over, reverse; opposite"},{"h":"灰","py":"huī","b":"B1","r":"meaning","d":"","g":"noun/adj — ash; grey; downhearted"},{"h":"兼","py":"jiān","b":"B1","r":"meaning","d":"","g":"verb — to hold two at once, combine, do both"},{"h":"支","py":"zhī","b":"B1","r":"meaning","d":"","g":"verb — to prop, support; to pay out; measure — for sticks, pens, troops"},{"h":"侵","py":"qīn","b":"B2","r":"meaning","d":"","g":"verb — to encroach, invade; to infringe"},{"h":"丈","py":"zhàng","b":"B2","r":"meaning","d":"","g":"noun — a unit of ten chi; an elder, a man"},{"h":"彗","py":"huì","b":"C1","r":"meaning","d":"","g":"noun — a broom; (in 彗星) a comet"},{"h":"祭","py":"jì","b":"C1","r":"form","d":"","g":"verb/noun — to offer sacrifice (to spirits, the dead); a rite"},{"h":"奴","py":"nú","b":"C1","r":"meaning","d":"","g":"noun — slave, bondservant"}],"小":[{"h":"少","py":"shǎo/shào","b":"A1","r":"meaning","d":"","g":"adjective — few, little; (shào) young"},{"h":"小","py":"xiǎo","b":"A1","r":"form","d":"","g":"adjective — small"},{"h":"尖","py":"jiān","b":"B1","r":"meaning","d":"","g":"adj/noun — pointed, sharp; a tip, point"},{"h":"雀","py":"què","b":"B2","r":"meaning","d":"","g":"noun — a small bird, a sparrow"},{"h":"肖","py":"xiào","b":"B2","r":"sound","d":"xiǎo → xiào — the tone shifted off the donor","g":"verb — to resemble, be like; (noun) likeness"}],"大":[{"h":"大","py":"dà","b":"A1","r":"form","d":"","g":"adjective — big, great"},{"h":"立","py":"lì","b":"A1","r":"meaning","d":"","g":"verb — to stand; to set up"},{"h":"美","py":"měi","b":"A1","r":"meaning","d":"","g":"adjective — beautiful, fine"},{"h":"太","py":"tài","b":"A1","r":"meaning","d":"","g":"adverb — too, overly; adj — utmost"},{"h":"套","py":"tào","b":"A1","r":"meaning","d":"","g":"noun/verb/measure-word — a cover, sheath; a set; to slip over; (m.w.) a set of"},{"h":"天","py":"tiān","b":"A1","r":"meaning","d":"","g":"noun — sky; day"},{"h":"因","py":"yīn","b":"A1","r":"meaning","d":"","g":"conj — because; noun — cause"},{"h":"奔","py":"bēn","b":"A2","r":"meaning","d":"","g":"verb — to run fast, rush; to flee"},{"h":"乘","py":"chéng/shèng","b":"A2","r":"meaning","d":"","g":"verb — to ride, mount; to multiply; noun (shèng) — a war chariot"},{"h":"夸","py":"kuā","b":"A2","r":"meaning","d":"","g":"verb — to boast, exaggerate; to praise"},{"h":"奇","py":"qí/jī","b":"A2","r":"meaning","d":"","g":"adjective — strange, rare; (jī) odd (of numbers), not even"},{"h":"爽","py":"shuǎng","b":"A2","r":"meaning","d":"","g":"adjective — crisp, refreshing; bright, clear; frank (涼爽, 爽快)"},{"h":"夫","py":"fū","b":"B1","r":"meaning","d":"","g":"noun — an adult man; a husband"},{"h":"衡","py":"héng","b":"B1","r":"meaning","d":"","g":"verb/noun — to weigh; balance; horizontal bar"},{"h":"夾","py":"jiá","b":"B1","r":"meaning","d":"","g":"verb — to clamp, press between; noun — a clip, folder"},{"h":"尖","py":"jiān","b":"B1","r":"meaning","d":"","g":"adj/noun — pointed, sharp; a tip, point"},{"h":"奢","py":"shē","b":"B1","r":"meaning","d":"","g":"adjective — extravagant, luxurious; to overspend"},{"h":"央","py":"yāng","b":"B1","r":"meaning","d":"","g":"noun — the center, middle"},{"h":"奪","py":"duó","b":"B2","r":"form","d":"","g":"verb — to seize, snatch; to strip away"},{"h":"奈","py":"nài","b":"B2","r":"meaning","d":"","g":"verb — to do something about, cope with (mostly in 無奈, 奈何)"},{"h":"亦","py":"yì","b":"C1","r":"form","d":"","g":"adverb — also, too; likewise"}],"水":[{"h":"冰","py":"bīng","b":"A1","r":"meaning","d":"","g":"noun — ice; adj — icy cold"},{"h":"尿","py":"niào","b":"A1","r":"meaning","d":"","g":"noun — urine; verb — to urinate"},{"h":"水","py":"shuǐ","b":"A1","r":"form","d":"","g":"noun — water"},{"h":"漿","py":"jiāng","b":"A2","r":"meaning","d":"","g":"noun — a thick drink or liquid; paste, pulp"},{"h":"澆","py":"jiāo","b":"A2","r":"meaning","d":"","g":"verb — to pour water on, irrigate, sprinkle"},{"h":"益","py":"yì","b":"A2","r":"meaning","d":"","g":"noun/verb — benefit, profit; to increase"},{"h":"潮","py":"cháo","b":"B1","r":"meaning","d":"","g":"noun — tide; a surge, trend, current"},{"h":"澈","py":"chè","b":"B1","r":"meaning","d":"","g":"adjective — clear, transparent to the bottom"},{"h":"沸","py":"fèi","b":"B1","r":"meaning","d":"","g":"verb — to boil, seethe, bubble up"},{"h":"潔","py":"jié","b":"B1","r":"meaning","d":"","g":"adjective — clean, pure, spotless"},{"h":"濃","py":"nóng","b":"B1","r":"meaning","d":"","g":"adjective — thick, dense, concentrated"},{"h":"瀑","py":"pù","b":"B1","r":"meaning","d":"","g":"noun — a waterfall"},{"h":"灑","py":"sǎ","b":"B1","r":"form","d":"","g":"verb — to sprinkle, scatter, spill"},{"h":"永","py":"yǒng","b":"B1","r":"meaning","d":"","g":"adj/adv — eternal, forever; long-lasting"},{"h":"澤","py":"zé","b":"B1","r":"meaning","d":"","g":"noun — a marsh; moisture, sheen, grace"},{"h":"漲","py":"zhǎng/zhàng","b":"B1","r":"meaning","d":"","g":"verb — (zhǎng) to rise (water, prices); (zhàng) to swell, distend"},{"h":"泌","py":"bì","b":"B2","r":"meaning","d":"","g":"verb — to secrete, ooze, seep out (of a fluid)"},{"h":"濫","py":"làn","b":"B2","r":"meaning","d":"","g":"verb/adj — to overflow; excessive, indiscriminate"}],"皿":[{"h":"盤","py":"pán","b":"A1","r":"meaning","d":"","g":"noun — a plate, tray, flat dish; verb — to coil, to take stock"},{"h":"血","py":"xuè","b":"A1","r":"meaning","d":"","g":"noun — blood"},{"h":"盜","py":"dào","b":"A2","r":"meaning","d":"","g":"verb/noun — to steal, rob; a thief"},{"h":"盒","py":"hé","b":"A2","r":"meaning","d":"","g":"noun — a box, case (with a lid)"},{"h":"監","py":"jiān/jiàn","b":"A2","r":"meaning","d":"","g":"verb/noun — (jiān) to watch over, oversee; (jiàn) office, prison"},{"h":"寧","py":"níng/nìng","b":"A2","r":"form","d":"","g":"adj/adv — peaceful, at ease; (nìng) rather, would sooner"},{"h":"益","py":"yì","b":"A2","r":"meaning","d":"","g":"noun/verb — benefit, profit; to increase"},{"h":"盡","py":"jìn","b":"B1","r":"meaning","d":"","g":"verb — to exhaust, use up; to the utmost"},{"h":"盆","py":"pén","b":"B1","r":"meaning","d":"","g":"noun — a basin, pot, tub"},{"h":"盛","py":"shèng/chéng","b":"B1","r":"meaning","d":"","g":"adjective — flourishing, abundant; (chéng) verb — to fill, hold (in a vessel)"},{"h":"盟","py":"méng","b":"B2","r":"sound","d":"mǐn → méng — worn far from the donor","g":"noun/verb — alliance, sworn pact; to ally"},{"h":"盞","py":"zhǎn","b":"C1","r":"meaning","d":"","g":"noun — a small shallow cup; a lamp; (classifier for lamps and cups)"}],"艹":[{"h":"菜","py":"cài","b":"A1","r":"meaning","d":"","g":"noun — vegetables; a dish (of food)"},{"h":"茶","py":"chá","b":"A1","r":"meaning","d":"","g":"noun — tea"},{"h":"花","py":"huā","b":"A1","r":"meaning","d":"","g":"noun — a flower; verb — to spend"},{"h":"蕉","py":"jiāo","b":"A1","r":"meaning","d":"","g":"noun — banana, plantain"},{"h":"藥","py":"yào","b":"A1","r":"meaning","d":"","g":"noun — medicine"},{"h":"著","py":"zhe/zhuó/zháo/zhù","b":"A1","r":"empty","d":"","g":"particle — ongoing state (走著); (zhuó) to attach, wear; (zháo) to catch; (zhù) marked, famous"},{"h":"英","py":"yīng","b":"A2","r":"meaning","d":"","g":"noun — flower; the outstanding; England (loan)"},{"h":"蓋","py":"gài","b":"B1","r":"meaning","d":"","g":"verb — to cover, build (roof over); noun — a lid, cover; conj — (literary) for, because"},{"h":"莫","py":"mò/mù","b":"B1","r":"meaning","d":"","g":"adverb — do not, none, no one; (mù) dusk, evening (now written 暮)"},{"h":"藝","py":"yì","b":"B1","r":"meaning","d":"","g":"noun — skill, craft; art"},{"h":"葬","py":"zàng","b":"B1","r":"meaning","d":"","g":"verb — to bury, inter"},{"h":"蕩","py":"dàng","b":"B2","r":"meaning","d":"","g":"verb — to sweep away, wash clean; (adj) vast, rippling"},{"h":"蔓","py":"màn","b":"B2","r":"meaning","d":"","g":"noun/verb — vine, creeper; to spread, creep"},{"h":"茫","py":"máng","b":"B2","r":"meaning","d":"","g":"adjective — vast and blurred; vague, at a loss"},{"h":"蒙","py":"méng","b":"B2","r":"meaning","d":"","g":"verb — to cover; to receive (a favor); to deceive; dim (蒙蔽, 蒙受, 啟蒙)"},{"h":"董","py":"dǒng","b":"C1","r":"meaning","d":"","g":"verb — to oversee, direct; a common surname"},{"h":"藩","py":"fān","b":"C1","r":"meaning","d":"","g":"noun — fence, screen; a vassal state, frontier guard"},{"h":"荊","py":"jīng","b":"C1","r":"meaning","d":"","g":"noun — thorn bush, brambles; the old name of the Chu lands"},{"h":"蓬","py":"péng","b":"C1","r":"meaning","d":"","g":"noun — a bushy wild grass, fleabane; adj — fluffy, disheveled, luxuriant"},{"h":"藻","py":"zǎo","b":"C1","r":"meaning","d":"","g":"noun — algae, water plants"},{"h":"蔽","py":"bì","b":"C2","r":"meaning","d":"","g":"verb — to cover, conceal, screen, shield"}],"日":[{"h":"春","py":"chūn","b":"A1","r":"meaning","d":"","g":"noun — spring (the season); youth, vitality"},{"h":"間","py":"jiān/jiàn","b":"A1","r":"meaning","d":"","g":"noun — between; measure — a room; (jiàn) gap, to set apart"},{"h":"明","py":"míng","b":"A1","r":"meaning","d":"","g":"adjective — bright; clear"},{"h":"日","py":"rì","b":"A1","r":"form","d":"","g":"noun — sun; day"},{"h":"是","py":"shì","b":"A1","r":"meaning","d":"","g":"verb — to be; adj — right, correct"},{"h":"時","py":"shí","b":"A1","r":"meaning","d":"","g":"noun — time; hour; season"},{"h":"晚","py":"wǎn","b":"A1","r":"meaning","d":"","g":"noun/adj — evening; late"},{"h":"星","py":"xīng","b":"A1","r":"meaning","d":"","g":"noun — a star"},{"h":"早","py":"zǎo","b":"A1","r":"meaning","d":"","g":"adj/noun — early; morning"},{"h":"昨","py":"zuó","b":"A1","r":"meaning","d":"","g":"noun — yesterday"},{"h":"景","py":"jǐng","b":"A2","r":"meaning","d":"","g":"noun — view, scenery; light; situation"},{"h":"量","py":"liàng/liáng","b":"A2","r":"form","d":"","g":"noun — amount, quantity; (liáng) verb — to measure"},{"h":"暖","py":"nuǎn","b":"A2","r":"meaning","d":"","g":"adjective — warm"},{"h":"普","py":"pǔ","b":"A2","r":"meaning","d":"","g":"adjective — general, widespread, universal"},{"h":"晴","py":"qíng","b":"A2","r":"meaning","d":"","g":"adjective — clear, fine (of weather)"},{"h":"晒","py":"shài","b":"A2","r":"meaning","d":"","g":"verb — to dry in the sun; to bask; to expose to sunlight"},{"h":"暑","py":"shǔ","b":"A2","r":"meaning","d":"","g":"noun — heat, hot weather; summer"},{"h":"旬","py":"xún","b":"A2","r":"meaning","d":"","g":"noun — a ten-day period; a span of ten"},{"h":"朝","py":"cháo/zhāo","b":"B1","r":"meaning","d":"","g":"noun — (zhāo) morning; (cháo) court, dynasty; verb — to face toward"},{"h":"旦","py":"dàn","b":"B1","r":"meaning","d":"","g":"noun — dawn, daybreak; the first day"},{"h":"昏","py":"hūn","b":"B1","r":"meaning","d":"","g":"noun — dusk — adj — dim, dark; dazed, faint"},{"h":"晶","py":"jīng","b":"B1","r":"meaning","d":"","g":"noun/adj — crystal; sparkling, clear (水晶, 晶瑩)"},{"h":"莫","py":"mò/mù","b":"B1","r":"meaning","d":"","g":"adverb — do not, none, no one; (mù) dusk, evening (now written 暮)"},{"h":"晰","py":"xī","b":"B1","r":"meaning","d":"","g":"adjective — clear, distinct"},{"h":"曉","py":"xiǎo","b":"B1","r":"meaning","d":"","g":"noun — dawn — verb — to know, understand; to make known"},{"h":"暈","py":"yūn","b":"B1","r":"meaning","d":"","g":"noun/verb — a halo of light; to feel dizzy, faint"},{"h":"暫","py":"zhàn","b":"B1","r":"meaning","d":"","g":"adverb — for a short while, temporarily; briefly"},{"h":"智","py":"zhì","b":"B1","r":"meaning","d":"","g":"noun — wisdom, intelligence; adj — wise, clever"},{"h":"暗","py":"àn","b":"B2","r":"meaning","d":"","g":"adjective — dark, dim; secret, hidden"},{"h":"晨","py":"chén","b":"B2","r":"meaning","d":"","g":"noun — dawn, early morning"},{"h":"晉","py":"jìn","b":"B2","r":"meaning","d":"","g":"verb — to advance, rise; (as name) the state/dynasty Jin"},{"h":"曠","py":"kuàng","b":"B2","r":"meaning","d":"","g":"adjective — vast, open, empty; verb — to neglect, let go to waste"},{"h":"昆","py":"kūn","b":"B2","r":"meaning","d":"","g":"noun/adj — elder; together, the same; (in 昆蟲) insect"},{"h":"冥","py":"míng","b":"B2","r":"meaning","d":"","g":"adj/noun — dark, dim; the unseen, the underworld (冥想, 幽冥)"},{"h":"映","py":"yìng","b":"B2","r":"meaning","d":"","g":"verb — to reflect, shine on; to show (a film)"},{"h":"昂","py":"áng","b":"C1","r":"meaning","d":"","g":"verb — to raise (the head); adj — high, soaring; spirited"},{"h":"昌","py":"chāng","b":"C1","r":"meaning","d":"","g":"adjective — flourishing, prosperous, thriving"},{"h":"晃","py":"huǎng","b":"C1","r":"meaning","d":"","g":"verb — to dazzle, flash; to sway, shake"},{"h":"曝","py":"pù/bào","b":"C1","r":"meaning","d":"","g":"verb — (pù) to expose to the sun, air-dry; (bào) to expose, lay bare (曝光)"},{"h":"昇","py":"shēng","b":"C1","r":"meaning","d":"","g":"verb — to rise, ascend"},{"h":"旺","py":"wàng","b":"C1","r":"meaning","d":"","g":"adjective — flourishing, vigorous, thriving"},{"h":"旭","py":"xù","b":"C2","r":"meaning","d":"","g":"noun/adj — the rising sun; the light of dawn"},{"h":"旨","py":"zhǐ","b":"C2","r":"meaning","d":"","g":"noun — delicious; the gist, the main point; an imperial decree"}]}}</script>
+</div>
+<script>
+(function(){var D=JSON.parse(document.getElementById('ed-data').textContent),fam=document.getElementById('ed-fam'),cur='';
+var SAY={meaning:'carries the meaning',sound:'carries the sound',form:'draws the thing',empty:'is a worn part'};
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+function family(g){var rows=D.families[g],n={};rows.forEach(function(r){n[r.r]=(n[r.r]||0)+1;});fam.textContent='';
+var h=el('h3'),b=el('b',null,g);b.lang='zh-Hant';h.appendChild(b);h.appendChild(document.createTextNode(rows.length===1?'in one character':'in '+rows.length+' characters'));fam.appendChild(h);
+fam.appendChild(el('p',null,['meaning','sound','form','empty'].filter(function(r){return n[r];}).map(function(r){return SAY[r]+' in '+n[r];}).join(', ')+'. Each opens its entry in the dictionary.'));
+var box=el('div','ed-ts');rows.forEach(function(r){var a=el('a','ed-t '+r.r+(r.h===cur?' self':''));a.href='https://tsumugu-ed.com/c/'+encodeURIComponent(r.h);a.target='_blank';a.rel='noopener';
+a.title=r.g+(r.d?' · '+r.d:'');a.setAttribute('aria-label',r.h+' '+r.py+', '+g+' '+SAY[r.r]+(r.d?', '+r.d:''));var k=el('b',null,r.h);k.lang='zh-Hant';a.appendChild(k);a.appendChild(el('i',null,r.py));box.appendChild(a);});fam.appendChild(box);}
+function part(g){document.querySelectorAll('.ed-p.on [data-g]').forEach(function(x){x.setAttribute('aria-pressed',String(x.getAttribute('data-g')===g));});family(g);}
+function open(h,g){cur=h;document.querySelectorAll('.ed-b').forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-h')===h));});
+document.querySelectorAll('.ed-p').forEach(function(p){p.classList.toggle('on',p.getAttribute('data-h')===h);});
+var s=D.samples.filter(function(x){return x.h===h;})[0];part(g||s.comps[s.comps.length-1].g);}
+document.querySelectorAll('.ed-b').forEach(function(b){b.addEventListener('click',function(){open(b.getAttribute('data-h'));});});
+document.querySelectorAll('.ed-p [data-g]').forEach(function(x){x.addEventListener('click',function(){part(x.getAttribute('data-g'));});});
+open(D.samples[0].h);})();
+</script>
+<script>
+
+(function () {
+  const menu = document.querySelector(".menu");
+  if (menu) {
+    document.addEventListener("click", (e) => {
+      if (menu.open && !menu.contains(e.target)) menu.removeAttribute("open");
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && menu.open) menu.removeAttribute("open");
+    });
+  }
+})();
+</script>
+<script>
+(function(){var input=document.getElementById('site-search');if(!input)return;
+var rows=[].slice.call(document.querySelectorAll('.works > a, .journal > a, .pages > a, .cards > a, .jw-row'));
+var nodes=[].slice.call(document.querySelectorAll('#hmap a.node'));
+function run(){var q=input.value.trim().toLowerCase();
+rows.forEach(function(r){var hit=!q||r.textContent.toLowerCase().indexOf(q)>-1;if(hit)r.removeAttribute('data-search-hide');else r.setAttribute('data-search-hide','');});
+nodes.forEach(function(n){var hit=!q||(n.getAttribute('data-title')||'').toLowerCase().indexOf(q)>-1;if(hit)n.removeAttribute('data-search-dim');else n.setAttribute('data-search-dim','');});}
+input.addEventListener('input',run);
+if(rows.length){try{var q0=new URLSearchParams(location.search).get('q');if(q0){input.value=q0;run();}}catch(e){}}
+document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement!==input&&!/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)){e.preventDefault();input.focus();}
+else if(e.key==='Enter'&&document.activeElement===input&&!rows.length&&input.value.trim()){location.href='/?q='+encodeURIComponent(input.value.trim());}
+else if(e.key==='Escape'&&document.activeElement===input){input.value='';run();input.blur();}});})();
+</script>
+
+<script defer src="/site/menu.js"></script>
+</body>
+</html>
