@@ -1,86 +1,164 @@
-import drawn from '../data/home-hmap.json' with { type: 'json' };
+import { drawn } from './home-hmap-data';
 import { basename, slugifyFilePath, slugToUrl } from './slug';
 import { parseWikilink } from './wikilinks';
 
-type Note = { slug: string; title: string; body: string };
-type Drawn = { title: string; x: string; y: string; r: string; fill: string };
-type DrawnMap = { width: number; height: number; nodes: Drawn[]; edges: [number, number][] };
-
-const map = drawn as DrawnMap;
-
 const WIKILINK = /\[\[([^\]\n]+)\]\]/g;
 
-function resolveAgainst(slugs: Set<string>, byBase: Map<string, string[]>, target: string) {
-  const straight = target.replace(/[\u2018\u2019]/g, "'").replace(/[\u201C\u201D]/g, '"');
-  const wanted = slugifyFilePath(straight);
-  if (!wanted) return null;
-  if (slugs.has(wanted)) return wanted;
-  const suffix = [...slugs].filter((slug) => slug === wanted || slug.endsWith(`/${wanted}`));
-  if (suffix.length) return suffix.sort((a, b) => a.length - b.length)[0];
-  const cands = byBase.get(basename(wanted));
-  if (cands?.length) return [...cands].sort((a, b) => a.length - b.length)[0];
-  return null;
+function noteOf(slug: string, title: string, body: string) {
+  return { slug, title, body };
 }
 
-function linkedPairs(notes: Note[]) {
+function pushTitle(byTitle: Map<string, ReturnType<typeof noteOf>[]>, note: ReturnType<typeof noteOf>) {
+  const list = byTitle.get(note.title) ?? [];
+  list.push(note);
+  byTitle.set(note.title, list);
+}
+
+function titlesOf(notes: ReturnType<typeof noteOf>[]) {
+  const byTitle = new Map<string, ReturnType<typeof noteOf>[]>();
+  for (const note of notes) pushTitle(byTitle, note);
+  return byTitle;
+}
+
+function placePage(node: (typeof drawn.nodes)[number], page: ReturnType<typeof noteOf>) {
+  return {
+    title: node.title,
+    x: node.x,
+    y: node.y,
+    r: node.r,
+    fill: node.fill,
+    slug: page.slug,
+    href: slugToUrl(page.slug),
+  };
+}
+
+function hold(byTitle: ReturnType<typeof titlesOf>, missing: string[], node: (typeof drawn.nodes)[number]) {
+  const hits = byTitle.get(node.title) ?? [];
+  const page = hits.length === 1 ? hits[0] : null;
+  if (!page) {
+    missing.push(node.title);
+    return null;
+  }
+  return placePage(node, page);
+}
+
+function placedNodes(notes: ReturnType<typeof noteOf>[]) {
+  const byTitle = titlesOf(notes);
+  const missing: string[] = [];
+  const placed = drawn.nodes.map((node) => hold(byTitle, missing, node));
+  return { missing, placed };
+}
+
+function pushBase(byBase: Map<string, string[]>, slug: string) {
+  const key = basename(slug);
+  const list = byBase.get(key) ?? [];
+  list.push(slug);
+  byBase.set(key, list);
+}
+
+function slugIndex(notes: ReturnType<typeof noteOf>[]) {
   const slugs = new Set(notes.map((note) => note.slug));
   const byBase = new Map<string, string[]>();
-  for (const slug of slugs) {
-    const key = basename(slug);
-    byBase.set(key, [...(byBase.get(key) ?? []), slug]);
-  }
+  for (const slug of slugs) pushBase(byBase, slug);
+  return { slugs, byBase };
+}
+
+function straight(target: string) {
+  return target.replace(/[\u2018\u2019]/g, "'").replace(/[\u201C\u201D]/g, '"');
+}
+
+function shortest(cands: string[]) {
+  const ordered = [...cands].sort((a, b) => a.length - b.length);
+  return ordered[0] ?? null;
+}
+
+function suffixHits(slugs: Set<string>, wanted: string) {
+  return [...slugs].filter((slug) => slug === wanted || slug.endsWith(`/${wanted}`));
+}
+
+function resolveAgainst(slugs: Set<string>, byBase: Map<string, string[]>, target: string) {
+  const wanted = slugifyFilePath(straight(target));
+  if (!wanted) return null;
+  if (slugs.has(wanted)) return wanted;
+  const suffix = shortest(suffixHits(slugs, wanted));
+  if (suffix) return suffix;
+  return shortest(byBase.get(basename(wanted)) ?? []);
+}
+
+function pairKey(left: string, right: string) {
+  return [left, right].sort().join('\0');
+}
+
+function remember(linked: Set<string>, index: ReturnType<typeof slugIndex>, slug: string, raw: string) {
+  const { path } = parseWikilink(raw);
+  if (!path) return;
+  const target = resolveAgainst(index.slugs, index.byBase, path);
+  if (!target || target === slug || !index.slugs.has(target)) return;
+  linked.add(pairKey(slug, target));
+}
+
+function addBody(linked: Set<string>, index: ReturnType<typeof slugIndex>, note: ReturnType<typeof noteOf>) {
+  for (const match of note.body.matchAll(WIKILINK)) remember(linked, index, note.slug, match[1]);
+}
+
+function linkedPairs(notes: ReturnType<typeof noteOf>[]) {
+  const index = slugIndex(notes);
   const linked = new Set<string>();
-  for (const note of notes) {
-    for (const match of note.body.matchAll(WIKILINK)) {
-      const { path } = parseWikilink(match[1]);
-      if (!path) continue;
-      const target = resolveAgainst(slugs, byBase, path);
-      if (!target || target === note.slug || !slugs.has(target)) continue;
-      linked.add([note.slug, target].sort().join('\0'));
-    }
-  }
+  for (const note of notes) addBody(linked, index, note);
   return linked;
 }
 
-export function homeMap(notes: Note[]) {
-  const byTitle = new Map<string, Note[]>();
-  for (const note of notes) {
-    const list = byTitle.get(note.title) ?? [];
-    list.push(note);
-    byTitle.set(note.title, list);
-  }
-  const missing: string[] = [];
-  const placed = map.nodes.map((node) => {
-    const hits = byTitle.get(node.title) ?? [];
-    if (hits.length !== 1) {
-      missing.push(node.title);
-      return null;
-    }
-    const page = hits[0];
-    return { ...node, slug: page.slug, href: slugToUrl(page.slug) };
-  });
-  const linked = linkedPairs(notes);
-  const dropped: string[] = [];
-  const edges: { d: string }[] = [];
-  for (const [left, right] of map.edges) {
-    const a = placed[left];
-    const b = placed[right];
-    const titleA = map.nodes[left]?.title ?? String(left);
-    const titleB = map.nodes[right]?.title ?? String(right);
-    if (!a || !b || !linked.has([a.slug, b.slug].sort().join('\0'))) {
-      dropped.push(`${titleA} — ${titleB}`);
-      continue;
-    }
-    edges.push({ d: `M${a.x} ${a.y}L${b.x} ${b.y}` });
-  }
-  const nodes = placed.flatMap((node) => (node ? [node] : []));
-  return { width: map.width, height: map.height, nodes, edges, missing, dropped };
+function edgeName(left: number, right: number) {
+  const titleA = drawn.nodes[left] ? drawn.nodes[left].title : String(left);
+  const titleB = drawn.nodes[right] ? drawn.nodes[right].title : String(right);
+  return `${titleA} — ${titleB}`;
 }
 
-export function requireHomeMap(notes: Note[]) {
-  const map = homeMap(notes);
-  if (map.missing.length) {
-    throw new Error(`Home map node has no single wiki page: ${map.missing.join('; ')}`);
+function pathOf(a: NonNullable<ReturnType<typeof placePage>>, b: NonNullable<ReturnType<typeof placePage>>) {
+  return { d: `M${a.x} ${a.y}L${b.x} ${b.y}` };
+}
+
+function edgeOf(linked: Set<string>, placed: ReturnType<typeof placedNodes>['placed'], left: number, right: number) {
+  const a = placed[left];
+  const b = placed[right];
+  if (!a || !b || !linked.has(pairKey(a.slug, b.slug))) return null;
+  return pathOf(a, b);
+}
+
+function keptEdges(notes: ReturnType<typeof noteOf>[], placed: ReturnType<typeof placedNodes>['placed']) {
+  const linked = linkedPairs(notes);
+  const dropped = [];
+  const edges = [];
+  for (const edge of drawn.edges) {
+    const path = edgeOf(linked, placed, edge.left, edge.right);
+    if (path) edges.push(path);
+    else dropped.push(edgeName(edge.left, edge.right));
   }
-  return map;
+  return { edges, dropped };
+}
+
+function drawnNodes(placed: ReturnType<typeof placedNodes>['placed']) {
+  return placed.flatMap((node) => (node ? [node] : []));
+}
+
+export function homeMap(notes: ReturnType<typeof noteOf>[]) {
+  const clean = notes.map((note) => noteOf(note.slug, note.title, note.body));
+  const placed = placedNodes(clean);
+  const kept = keptEdges(clean, placed.placed);
+  return {
+    width: drawn.width,
+    height: drawn.height,
+    nodes: drawnNodes(placed.placed),
+    edges: kept.edges,
+    missing: placed.missing,
+    dropped: kept.dropped,
+  };
+}
+
+export function requireHomeMap(notes: ReturnType<typeof noteOf>[]) {
+  const result = homeMap(notes);
+  if (result.missing.length) {
+    throw new Error(`Home map node has no single wiki page: ${result.missing.join('; ')}`);
+  }
+  return result;
 }
