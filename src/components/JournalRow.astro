@@ -1,0 +1,17 @@
+---
+type Props = { day: number; title: string; href?: string };
+const { day, title, href = '' } = Astro.props;
+---
+{
+  href ? (
+    <a class="jr-row" href={href}>
+      <span class="jr-d">{day}</span>
+      <span>{title}</span>
+    </a>
+  ) : (
+    <div class="jr-row">
+      <span class="jr-d">{day}</span>
+      <span>{title}</span>
+    </div>
+  )
+}
