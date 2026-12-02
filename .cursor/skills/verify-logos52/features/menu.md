@@ -2,7 +2,7 @@
 
 The menu is the panel behind `summary[aria-label="Menu"]`. It holds Settings and Tools. The four header links stay in `nav.meta-links` at laptop width. This panel is not how you reach Explainers, Projects, Journal, or About on a wide window.
 
-Source: `src/layouts/Base.astro` (the `details.menu` markup), `public/site/settings.js`, `public/site/menu.js`, `src/styles/ndc/settings.css`, `src/styles/ndc/chrome.css`, `src/pages/site/pages.json.ts`. Static pages copy a panel and load the same two scripts.
+Source: `src/layouts/Shell.astro` (the `details.menu` markup). `Base.astro` wraps Shell and passes `source` through. `public/site/settings.js`, `public/site/menu.js`, `src/styles/ndc/settings.css`, `src/styles/ndc/chrome.css`, `src/pages/site/pages.json.ts`. Static pages copy a panel and load the same two scripts.
 
 ## Sub-features
 
@@ -13,7 +13,7 @@ Source: `src/layouts/Base.astro` (the `details.menu` markup), `public/site/setti
 - `menu-contrast` is `button[data-contrast-set]` `std` (Standard) and `more` (Stronger). The click sets `html[data-contrast]` and `logos52-contrast`.
 - `menu-save` is `button[data-act="save"]`. A click stores this page in `localStorage` `logos52-saved` as `{t, u}`, sets `aria-pressed="true"`, and the label becomes `Saved. Remove this page`. The saved list is `[data-box="saved"]`.
 - `menu-random` is `a[data-act="random"]`. Opening the menu fetches `/site/pages.json` (`src/pages/site/pages.json.ts`, wiki notes as `{t, u}`). The click goes to a wiki URL other than the current page.
-- `menu-tools` also lists Recently read (`logos52-recent`), Report an error, RSS (`/rss.xml`), and Keyboard shortcuts (`/` and Esc). This page on GitHub and History of this page render when the page passes `source` (`Base.astro`). Home does (`source="index.md"`). `src/pages/personal.astro` and the digital-gardeners pages pass no `source`, so those two links are absent. The static story, core, and story-board pages omit them. About and the Tsumugu hub include them. GitHub, history, and the error report open on `github.com`. RSS is `href="/rss.xml"` with `target="_blank"`, so it stays on this origin and opens a new tab.
+- `menu-tools` also lists Recently read (`logos52-recent`), Report an error, RSS (`/rss.xml`), and Keyboard shortcuts (`/` and Esc). This page on GitHub and History of this page render when the page passes `source` (`Shell.astro`). Home does (`source="index.md"`). `src/pages/personal.astro` and the digital-gardeners pages pass no `source`, so those two links are absent. The static story, core, and story-board pages omit them. The designed Builders' Logs, Tsumugu Encoding Dictionary, and WNAC pages omit them too. About and the Tsumugu hub include them. GitHub, history, and the error report open on `github.com`. RSS is `href="/rss.xml"` with `target="_blank"`, so it stays on this origin and opens a new tab.
 
 ## How to get to it (user POV)
 

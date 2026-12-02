@@ -2,7 +2,7 @@
 
 About is the static article "How this wiki works". The header link `About` opens it. The vault file `about.md` is not this page.
 
-Source: `public/about/index.html`. The nav href is `/about/` in `src/layouts/Base.astro`. `[...slug].astro` lists `about` in the owned set, so the markdown note is not rendered at this URL. There is no `src/pages/about.astro`.
+Source: `public/about/index.html`. The nav href is `/about/` in `src/layouts/Shell.astro` (`Base.astro` only forwards props into Shell). `[...slug].astro` lists `about` in the owned set, so the markdown note is not rendered at this URL. There is no `src/pages/about.astro`.
 
 ## Sub-features
 
