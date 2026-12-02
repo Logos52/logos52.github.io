@@ -1,0 +1,75 @@
+---
+type Node = { title: string; x: string; y: string; r: string; fill: string; href: string };
+type Props = { width: number; height: number; nodes: Node[]; edges: { d: string }[]; label: string };
+const { width, height, nodes, edges, label } = Astro.props;
+---
+
+<figure class="home-map">
+  <svg
+    class="diagram"
+    id="hmap"
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox={`0 0 ${width} ${height}`}
+    width={width}
+    height={height}
+    role="img"
+    aria-label={label}
+  >
+    <defs>
+      <pattern id="dotshmap" width="16" height="16" patternUnits="userSpaceOnUse">
+        <circle cx="8" cy="8" r="0.9" fill="#cfcfcf" />
+      </pattern>
+    </defs>
+    <rect width={width} height={height} rx="3" fill="rgba(26,26,26,0.035)" />
+    <rect width={width} height={height} rx="3" fill="url(#dotshmap)" />
+    <g stroke="#1a1a1a" stroke-opacity="0.22" stroke-width="0.6" fill="none">
+      {edges.map((edge) => <path d={edge.d} />)}
+    </g>
+    {
+      nodes.map((node) => (
+        <a href={node.href} class="node" data-title={node.title} data-x={node.x} data-y={node.y} aria-label={node.title}>
+          <circle cx={node.x} cy={node.y} r="8" fill="transparent" stroke="none" />
+          <circle cx={node.x} cy={node.y} r={node.r} fill={node.fill} />
+        </a>
+      ))
+    }
+    <g id="hmap-tip" visibility="hidden" pointer-events="none">
+      <rect height="15" rx="2" fill="#1a1a1a" />
+      <text class="t" style="fill:#f9f9f9" y="10.5" />
+    </g>
+  </svg>
+  <script is:inline>
+    (function () {
+      var svg = document.getElementById('hmap');
+      if (!svg) return;
+      var tip = svg.querySelector('#hmap-tip'),
+        box = tip.querySelector('rect'),
+        txt = tip.querySelector('text');
+      function show(n) {
+        txt.textContent = n.getAttribute('data-title');
+        var w = txt.getComputedTextLength() + 10,
+          x = +n.getAttribute('data-x'),
+          y = +n.getAttribute('data-y');
+        var tx = Math.min(414 - w - 4, Math.max(4, x - w / 2)),
+          ty = y < 34 ? y + 9 : y - 24;
+        box.setAttribute('width', w);
+        txt.setAttribute('x', 5);
+        tip.setAttribute('transform', 'translate(' + tx + ' ' + ty + ')');
+        tip.setAttribute('visibility', 'visible');
+      }
+      function hide() {
+        tip.setAttribute('visibility', 'hidden');
+      }
+      svg.querySelectorAll('a.node').forEach(function (n) {
+        n.addEventListener('mouseenter', function () {
+          show(n);
+        });
+        n.addEventListener('focus', function () {
+          show(n);
+        });
+        n.addEventListener('mouseleave', hide);
+        n.addEventListener('blur', hide);
+      });
+    })();
+  </script>
+</figure>
