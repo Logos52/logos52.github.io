@@ -89,16 +89,21 @@ function pairKey(left: string, right: string) {
   return [left, right].sort().join('\0');
 }
 
-function remember(linked: Set<string>, index: ReturnType<typeof slugIndex>, slug: string, raw: string) {
+function linkJob(linked: Set<string>, index: ReturnType<typeof slugIndex>, slug: string) {
+  return { linked, index, slug };
+}
+
+function remember(job: ReturnType<typeof linkJob>, raw: string) {
   const { path } = parseWikilink(raw);
   if (!path) return;
-  const target = resolveAgainst(index.slugs, index.byBase, path);
-  if (!target || target === slug || !index.slugs.has(target)) return;
-  linked.add(pairKey(slug, target));
+  const target = resolveAgainst(job.index.slugs, job.index.byBase, path);
+  if (!target || target === job.slug || !job.index.slugs.has(target)) return;
+  job.linked.add(pairKey(job.slug, target));
 }
 
 function addBody(linked: Set<string>, index: ReturnType<typeof slugIndex>, note: ReturnType<typeof noteOf>) {
-  for (const match of note.body.matchAll(WIKILINK)) remember(linked, index, note.slug, match[1]);
+  const job = linkJob(linked, index, note.slug);
+  for (const match of note.body.matchAll(WIKILINK)) remember(job, match[1]);
 }
 
 function linkedPairs(notes: ReturnType<typeof noteOf>[]) {
@@ -118,11 +123,13 @@ function pathOf(a: NonNullable<ReturnType<typeof placePage>>, b: NonNullable<Ret
   return { d: `M${a.x} ${a.y}L${b.x} ${b.y}` };
 }
 
-function edgeOf(linked: Set<string>, placed: ReturnType<typeof placedNodes>['placed'], left: number, right: number) {
-  const a = placed[left];
-  const b = placed[right];
-  if (!a || !b || !linked.has(pairKey(a.slug, b.slug))) return null;
-  return pathOf(a, b);
+function ends(placed: ReturnType<typeof placedNodes>['placed'], left: number, right: number) {
+  return { a: placed[left], b: placed[right] };
+}
+
+function edgeOf(linked: Set<string>, pair: ReturnType<typeof ends>) {
+  if (!pair.a || !pair.b || !linked.has(pairKey(pair.a.slug, pair.b.slug))) return null;
+  return pathOf(pair.a, pair.b);
 }
 
 function keptEdges(notes: ReturnType<typeof noteOf>[], placed: ReturnType<typeof placedNodes>['placed']) {
@@ -130,7 +137,7 @@ function keptEdges(notes: ReturnType<typeof noteOf>[], placed: ReturnType<typeof
   const dropped = [];
   const edges = [];
   for (const edge of drawn.edges) {
-    const path = edgeOf(linked, placed, edge.left, edge.right);
+    const path = edgeOf(linked, ends(placed, edge.left, edge.right));
     if (path) edges.push(path);
     else dropped.push(edgeName(edge.left, edge.right));
   }
@@ -141,7 +148,7 @@ function drawnNodes(placed: ReturnType<typeof placedNodes>['placed']) {
   return placed.flatMap((node) => (node ? [node] : []));
 }
 
-export function homeMap(notes: ReturnType<typeof noteOf>[]) {
+function homeMap(notes: ReturnType<typeof noteOf>[]) {
   const clean = notes.map((note) => noteOf(note.slug, note.title, note.body));
   const placed = placedNodes(clean);
   const kept = keptEdges(clean, placed.placed);
