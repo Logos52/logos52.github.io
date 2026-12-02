@@ -1,8 +1,8 @@
 # Article
 
-A published note is one `[...slug].astro` route wrapped in `Note.astro`. Home cards, explainers rows, and project links open one. The visible title is the mast, not an `h1` in the prose.
+A published note is one `[...slug].astro` route wrapped in `Note.astro`. Explainers rows and the featured links under the home graph open one. The designed project pages (`public/projects/builders-logs-2026/`, `tsumugu-ed/`, `wnac/`, and the Tsumugu hub) are static HTML, not this route. The visible title is the mast, not an `h1` in the prose.
 
-Source: `src/pages/[...slug].astro`, `src/layouts/Note.astro`, `src/layouts/Base.astro`, `src/lib/note.ts` (`deriveTitle`, `readerTypeLabel`), `src/scripts/ndc-article.ts`, `src/lib/article-extras.ts`, `src/redirects/doors/legacy-spaced.json` (loaded by `astro.config.ts`).
+Source: `src/pages/[...slug].astro`, `src/layouts/Note.astro`, `src/layouts/Base.astro` (wraps `Shell.astro`), `src/lib/note.ts` (`deriveTitle`, `readerTypeLabel`), `src/scripts/ndc-article.ts`, `src/lib/article-extras.ts`, `src/redirects/doors/legacy-spaced.json` (loaded by `astro.config.ts`).
 
 ## Sub-features
 
@@ -18,7 +18,7 @@ Source: `src/pages/[...slug].astro`, `src/layouts/Note.astro`, `src/layouts/Base
 
 ## How to get to it (user POV)
 
-From Explainers, use `Learning systems` or an `a.rw`. From Projects, use `Builders' Logs 2026`. A stable note with an abstract, a kind line, and a prose link is `/wiki/Systems/AI--and--Agentic-Systems/Builders'-Logs-2026/`.
+From Explainers, use `Learning systems` or an `a.rw`. The Projects card `Builders' Logs 2026` opens the static project page, not this note. A stable note with an abstract, a kind line, and a prose link is `/wiki/Systems/AI--and--Agentic-Systems/Builders'-Logs-2026/`.
 
 ## Driving it with computerUse
 

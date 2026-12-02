@@ -2,7 +2,7 @@
 
 The header field filters the rows already on the page. It does not open a Pagefind dropdown and it does not navigate to a hit.
 
-Source: `src/layouts/Base.astro` (`input#site-search`), `src/scripts/ndc-ui.ts`, `src/scripts/ndc-search.ts` (`bindSearch`). Hide rule: `[data-search-hide]` in `src/styles/ndc/extras.css`.
+Source: `src/layouts/Shell.astro` (`input#site-search`). Home imports Shell directly. Other Astro pages reach that field through `Base.astro`, which only wraps Shell. `src/scripts/ndc-ui.ts`, `src/scripts/ndc-search.ts` (`bindSearch`). Hide rule: `[data-search-hide]` in `src/styles/ndc/extras.css`. Static HTML copies the field and an inline filter.
 
 ## Sub-features
 
@@ -13,7 +13,7 @@ Source: `src/layouts/Base.astro` (`input#site-search`), `src/scripts/ndc-ui.ts`,
 
 ## How to get to it (user POV)
 
-The field is in the bar on every `Base` page and on the static About and Tsumugu pages. Click it, or press `/`. Type. Matching rows stay. The rest get `data-search-hide`.
+The field is in the bar on every Shell page and on the static About and `public/projects/*/index.html` pages. Click it, or press `/`. Type. Matching rows stay. The rest get `data-search-hide`. The header does not query Pagefind. Sitemap `customPages` still lists the three designed project URLs (`builders-logs-2026`, `tsumugu-ed`, `wnac`) from `designedProjectPages()` in `astro.config.ts`. The WNAC dashboard is not in that list.
 
 ## Driving it with computerUse
 

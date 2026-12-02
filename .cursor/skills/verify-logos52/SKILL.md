@@ -70,7 +70,7 @@ The CI sequence is the same script with `--ci`. It runs the cheap checks, then c
 
 Harness: Chrome via the `computerUse` subagent, or CDP against http://127.0.0.1:4321. Prefer accessible names, `data-*` attributes, and route paths. Do not use click coordinates.
 
-Drive only an instance this skill launched, and only after doctor passed. Open http://127.0.0.1:4321/. Chrome is `header.ia-bar` (`src/layouts/Base.astro`) on Astro pages. Static pages (`public/about/index.html`, `public/projects/tsumugu-story/index.html`, and the other `public/projects/*/index.html` pages) copy the same bar. At laptop width (wider than `45.98rem`) the four nav links are visible. Do not open the menu to reach those four. At `max-width: 45.98rem`, `nav.meta-links` is `display: none` and the same links are inside `details.menu` (`.mx-nav`).
+Drive only an instance this skill launched, and only after doctor passed. Open http://127.0.0.1:4321/. Chrome is `header.ia-bar` in `src/layouts/Shell.astro`. Home imports Shell directly. Other Astro pages import `Base.astro`, which wraps Shell and passes props through. Static pages (`public/about/index.html`, `public/projects/tsumugu-story/index.html`, and the other `public/projects/*/index.html` pages) copy the same bar. The WNAC dashboard (`public/projects/wnac/dashboard/index.html`) does not. At laptop width (wider than `45.98rem`) the four nav links are visible. Do not open the menu to reach those four. At `max-width: 45.98rem`, `nav.meta-links` is `display: none` and the same links are inside `details.menu` (`.mx-nav`).
 
 On an Astro page, the current section is class `current` on `nav.meta-links a`. The static About page does not do that: class `current` is on `.mx-nav a[href="/about/"]`. There is no `aria-current` and no `a.kb-nav__link`. The footer does not repeat the nav. There is no `header.kb-chrome` on a rendered page. `src/components/Chrome.astro` is not imported.
 
@@ -89,7 +89,7 @@ Home (`src/pages/index.astro`):
 
 - `div#page-home`. `a.wordmark` text `Logos52`. The lede is `#intro`.
 - `section#work` `h1` `Projects`, `section#journal` `h1` `Journal`, `section#explainers` `h1` `Explainers`, and `h1` `Top of mind`.
-- The Explainers column includes `figure.home-map` `svg#hmap.diagram` (`LinkedGraph`). Nodes are `a.node` with `href="#"`.
+- The Explainers column includes `figure.home-map` `svg#hmap.diagram` (`LinkedGraph`) and `div.pages` (`src/data/home-pages.html`). Nodes are `a.node` with `href` from `slugToUrl`. A click opens that note.
 
 Article (`src/pages/[...slug].astro` → `src/layouts/Note.astro`):
 
@@ -99,13 +99,13 @@ Article (`src/pages/[...slug].astro` → `src/layouts/Note.astro`):
 - Kind and updated sit in `#article-facts` (`h6` `Kind`, `h6` `Updated`)
 - Body is `.essay-body`. The markdown `h1` inside it is hidden.
 - `h2` `Linked from` and `div.lf` when anything links here
-- Figures and side notes are not on every note. The pages, the `a.sidenote-ref` markers, and the `button.fig-open` diagram control are in `features/wiki-page.md`. Builders' Logs 2026 has neither.
+- Figures and side notes are not on every note. The pages, the `a.sidenote-ref` markers, and the `button.fig-open` diagram control are in `features/wiki-page.md`. The wiki note Builders' Logs 2026 has neither. The project page at `/projects/builders-logs-2026/` is static HTML, not that note.
 
 Explainers (`/explainers/`, `src/pages/explainers.astro`): `span.title` is `Explainers`. View buttons are `Sections`, `A to Z`, `Recently updated`. Topic cards are `.ex-hubs a`.
 
 Journal (`/journal/`, `src/pages/journal.astro`): `span.title` is `Journal`. View buttons are `Months`, `Two tracks`, `Year`, `Threads`, plus `AI news`.
 
-Projects (`/projects/`, `src/pages/projects.astro`): `span.title` is `Projects`. View buttons are `Whiteboard`, `List`, `Activity`.
+Projects (`/projects/`, `src/pages/projects.astro`): `span.title` is `Projects`. View buttons are `Whiteboard`, `List`, `Activity`. The six cards link to on-site pages. List rows carry a thumb. Styles are `src/styles/ndc/page-projects-1.css` and `page-projects-2.css`.
 
 About (`/about/`, `public/about/index.html`): `span.title` is `How this wiki works`.
 
@@ -113,7 +113,15 @@ Tsumugu Story (`/projects/tsumugu-story/`, `public/projects/tsumugu-story/index.
 
 Tsumugu Core (`/projects/tsumugu-core/`, `public/projects/tsumugu-core/index.html`): `span.title` is `Tsumugu Core`. The level switch is `button[data-level]`.
 
-`/about/`, `/projects/tsumugu/`, `/projects/tsumugu-story/`, `/projects/tsumugu-core/`, `/projects/tsumugu-story-board/`, and `/projects/tsumugu-story/board/` are 200 on `npm run preview`. On `npm run dev` those directory URLs are Astro's 404, and the file is at the same path plus `index.html`. The feature files record that split. Do not patch the route from this skill.
+Builders' Logs 2026 (`/projects/builders-logs-2026/`, `public/projects/builders-logs-2026/index.html`): `span.title` is `Builders' Logs 2026`. A use-case `button.uc` selects a builder in `#lg-who`.
+
+Tsumugu Encoding Dictionary (`/projects/tsumugu-ed/`, `public/projects/tsumugu-ed/index.html`): `span.title` is `Tsumugu Encoding Dictionary`. Entry buttons are `button.ed-b`.
+
+WNAC (`/projects/wnac/`, `public/projects/wnac/index.html`): `span.title` is `WNAC / Wedge Needs A Copilot`. The demo frame is `iframe[title="The WNAC dashboard, running on demo data"]`.
+
+WNAC dashboard (`/projects/wnac/dashboard/`, `public/projects/wnac/dashboard/index.html`): no Logos52 bar. Sidebar links are `.nav a[data-view]`. The first heading is `Dashboard`.
+
+`/about/`, `/projects/tsumugu/`, `/projects/tsumugu-story/`, `/projects/tsumugu-core/`, `/projects/tsumugu-story-board/`, `/projects/tsumugu-story/board/`, `/projects/builders-logs-2026/`, `/projects/tsumugu-ed/`, `/projects/wnac/`, and `/projects/wnac/dashboard/` are 200 on `npm run preview`. On `npm run dev` those directory URLs are Astro's 404, and the file is at the same path plus `index.html`. The feature files record that split. Do not patch the route from this skill.
 
 The menu's Settings and Tools, including Random page (`/site/pages.json`), are `features/menu.md`. Side comments Off hides article side notes. That interaction is in `features/wiki-page.md`.
 
@@ -180,3 +188,7 @@ See `features/README.md`.
 9. Tsumugu Core reader (`/projects/tsumugu-core/`)
 10. Menu (Settings and Tools)
 11. Tsumugu Story Board (`/projects/tsumugu-story-board/`)
+12. Builders' Logs 2026 (`/projects/builders-logs-2026/`)
+13. Tsumugu Encoding Dictionary (`/projects/tsumugu-ed/`)
+14. WNAC (`/projects/wnac/`)
+15. WNAC dashboard (`/projects/wnac/dashboard/`)

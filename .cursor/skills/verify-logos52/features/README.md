@@ -15,10 +15,14 @@ Visitor surfaces on the published Astro wiki after the NDC rebuild (`71839401`).
 | Tsumugu Core reader | a Projects card `Tsumugu Core` → `/projects/tsumugu-core/` | [tsumugu-core.md](tsumugu-core.md) |
 | Menu | `summary[aria-label="Menu"]` on any page | [menu.md](menu.md) |
 | Tsumugu Story Board | the Tsumugu project card, or the story page's board row | [tsumugu-story-board.md](tsumugu-story-board.md) |
+| Builders' Logs 2026 | a Projects or Home card → `/projects/builders-logs-2026/` | [builders-logs-2026.md](builders-logs-2026.md) |
+| Tsumugu Encoding Dictionary | a Projects or Home card → `/projects/tsumugu-ed/` | [tsumugu-ed.md](tsumugu-ed.md) |
+| WNAC | a Projects or Home card → `/projects/wnac/` | [wnac.md](wnac.md) |
+| WNAC dashboard | the WNAC page's "Open it on its own" link → `/projects/wnac/dashboard/` | [wnac-dashboard.md](wnac-dashboard.md) |
 
 ## What this map leaves out
 
-The header is `header.ia-bar` in `src/layouts/Base.astro`. The four nav links are Explainers, Projects, Journal, About. `src/components/Chrome.astro` is not imported by any page.
+The header is `header.ia-bar` in `src/layouts/Shell.astro`. Home imports Shell directly. Other Astro pages use `Base.astro`, which wraps Shell. The four nav links are Explainers, Projects, Journal, About. `src/components/Chrome.astro` is not imported by any page. The WNAC dashboard has no bar.
 
 These routes are not their own features:
 
@@ -43,4 +47,4 @@ The linked graph (`src/components/LinkedGraph.astro`) is a section on Home (`svg
 - Capture the action and the resulting state.
 - Report an unreachable path with the URL you opened and the precondition that failed.
 - Cleanup removes the server. It leaves the evidence directory in place.
-- `launch.sh` starts `npm run dev`. On that server, `/about/`, `/projects/tsumugu/`, `/projects/tsumugu-story/`, `/projects/tsumugu-core/`, `/projects/tsumugu-story-board/`, and `/projects/tsumugu-story/board/` are 404s. The HTML is at `index.html` on the same path. `npm run preview` returns 200 for the directory URLs. The feature files call that a product gap.
+- `launch.sh` starts `npm run dev`. On that server, `/about/`, `/projects/tsumugu/`, `/projects/tsumugu-story/`, `/projects/tsumugu-core/`, `/projects/tsumugu-story-board/`, `/projects/tsumugu-story/board/`, `/projects/builders-logs-2026/`, `/projects/tsumugu-ed/`, `/projects/wnac/`, and `/projects/wnac/dashboard/` are 404s. The HTML is at `index.html` on the same path. `npm run preview` returns 200 for the directory URLs. The feature files call that a product gap.
