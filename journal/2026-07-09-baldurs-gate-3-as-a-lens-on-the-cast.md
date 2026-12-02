@@ -1,6 +1,7 @@
 ---
 date: 2026-07-09
 title: "Baldur's Gate 3 as a lens on the cast"
+thread: "Other"
 description: "BG3 is the pinnacle of reactivity rather than of writing, most of its companion architecture is already in the Tsumugu canon, and running its two-axis test against our seven students found that only two of them pass."
 tags: [tsumugu, story-craft, characters, games, ensemble, diagnosis, deep-dive]
 ---

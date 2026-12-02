@@ -1,5 +1,6 @@
 ---
 title: "Xingye your turn always texts"
+thread: "Other"
 description: "Xingye texts as a friend from her day. A deck of files is not in the send path. Empty files cannot affect her because she does not open them."
 type: journal
 status: current

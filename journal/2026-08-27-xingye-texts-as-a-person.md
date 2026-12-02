@@ -1,5 +1,6 @@
 ---
 title: "Xingye texts as a person"
+thread: "Other"
 description: "XINGYE texts as 星野遙香 to 沈文, in character only. 小圖E (XIAOTU-E) is the English orchestrator: settings, wakes, compacted memory. No commands in Xingye's window."
 type: journal
 status: current

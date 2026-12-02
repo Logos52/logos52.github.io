@@ -1,5 +1,6 @@
 ---
-title: "Taste-bound tasks: generate vs elicit, and what twelve struck taglines taught about agent selection"
+title: "Taste-bound tasks: generate vs elicit"
+thread: "Models and agents"
 type: journal
 created: 2026-06-12
 updated: 2026-06-12

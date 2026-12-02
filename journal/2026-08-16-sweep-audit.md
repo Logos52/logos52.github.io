@@ -1,5 +1,6 @@
 ---
 title: "Sweep audit — silence is not a veto"
+thread: "Other"
 type: journal
 status: active
 created: 2026-08-16

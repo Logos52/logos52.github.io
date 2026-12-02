@@ -1,5 +1,6 @@
 ---
 title: "Underdone Beats Overdone"
+thread: "Other"
 description: "A working lesson from the voice production: when a fix pass keeps bouncing between too much and too little, the target sits below what the tool can control, so keep the nearest stable take, carry the nuance through the script and take-selection, and build candidate diversity on purpose instead of hoping seeds produce it."
 type: journal
 status: published

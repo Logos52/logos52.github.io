@@ -1,5 +1,6 @@
 ---
 title: "Two-window board — skills / writing / wiki lane"
+thread: "Writing"
 type: journal
 status: current
 created: 2026-08-20

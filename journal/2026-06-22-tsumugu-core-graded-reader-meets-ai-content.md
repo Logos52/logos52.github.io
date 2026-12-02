@@ -1,4 +1,5 @@
 ---
+thread: "Tsumugu"
 date: 2026-06-22
 tags: [tsumugu, tsumugu-core, reader, ai-content, graded-reader, han-viet, english, vietnamese, monetization, copyright, comics, decision, direction]
 ---

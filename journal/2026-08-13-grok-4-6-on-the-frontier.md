@@ -1,5 +1,6 @@
 ---
 title: "Grok 4.6 on the frontier, not the lead"
+thread: "Models and agents"
 description: "Grok 4.6 shipped 2026-08-12 at the same $2/$6 as 4.5 and scored 61 on Artificial Analysis — tying GPT-5.6 Sol, one to two points behind Claude Opus 5 and Fable 5. A same-price jump back onto the frontier, not a new leader. Day-one X read, not a stack change."
 type: journal
 status: published

@@ -1,5 +1,6 @@
 ---
 title: "Think-aloud brief"
+thread: "Other"
 description: "Superseded name. The hour is a hosted podcast, not a think-aloud. Wiki: The Four Things People Stay For."
 type: journal
 status: published

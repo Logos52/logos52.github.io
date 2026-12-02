@@ -1,5 +1,6 @@
 ---
 title: "Worldviews wing promoted"
+thread: "Worldviews"
 type: journal
 status: active
 created: 2026-08-17

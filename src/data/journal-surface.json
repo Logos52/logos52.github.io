@@ -2,7 +2,7 @@
   {
     "id": "2026-11",
     "heading": "November 2026",
-    "syn": "November was a rewrite and a cut. The wiki was rewritten in batches, redesigned on the 21st and cut to about 100 pages, then Builders’ Logs 2026 and the Lessons learned pages were added.",
+    "syn": "November was a rewrite and a cut. The wiki was rewritten in batches, redesigned on the 21st and cut to about 100 pages, then Builders’ Logs 2026 and the Lessons learned pages were added. Claude Fable 5.2 and Gemini 4 Carbon both opened during that work.",
     "weeks": [
       {
         "id": "2026-11-w4",
@@ -57,20 +57,20 @@
           {
             "day": 20,
             "title": "Inkling 2 Mini, an open model that runs on a laptop",
-            "source": "note.com",
-            "href": "https://note.com/hirokimiyano/n/n6a32c0aa1f59?hl=en"
+            "source": "Thinking Machines",
+            "href": "https://thinkingmachines.ai/news/inkling-2-mini/"
           },
           {
             "day": 18,
             "title": "Gemini 4 Neon",
-            "source": "TecAdmin",
-            "href": "https://tecadmin.net/november-2026-ai-model-releases/"
+            "source": "Google",
+            "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
           },
           {
             "day": 17,
             "title": "GPT-6.2 Astra and GPT-6.2 Sol",
-            "source": "TecAdmin",
-            "href": "https://tecadmin.net/november-2026-ai-model-releases/"
+            "source": "OpenAI",
+            "href": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
           }
         ]
       },
@@ -108,15 +108,15 @@
         "news": [
           {
             "day": 10,
-            "title": "Gemini 4 Carbon opens to paid API users",
-            "source": "TecAdmin",
-            "href": "https://tecadmin.net/november-2026-ai-model-releases/"
+            "title": "Gemini 4 Carbon opens to developers",
+            "source": "Google",
+            "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
           },
           {
             "day": 9,
             "title": "Claude Fable 5.2 and Mythos 5.2",
-            "source": "TecAdmin",
-            "href": "https://tecadmin.net/november-2026-ai-model-releases/"
+            "source": "Anthropic",
+            "href": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
           }
         ]
       },
@@ -129,14 +129,14 @@
           {
             "day": 5,
             "title": "Gemini Omni 1.2 Flash: 15-second video, 30% cheaper",
-            "source": "note.com",
-            "href": "https://note.com/kohei2292/n/n89a78280506d?hl=en"
+            "source": "Google",
+            "href": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
           },
           {
             "day": 4,
             "title": "ChatGPT Images 2.6: GIFs, faster generation",
-            "source": "note.com",
-            "href": "https://note.com/kohei2292/n/n89a78280506d?hl=en"
+            "source": "OpenAI",
+            "href": "https://openai.com/index/introducing-images-2-6/"
           }
         ]
       }
@@ -145,21 +145,16 @@
   {
     "id": "2026-10",
     "heading": "October 2026",
-    "syn": "October rebuilt two sections of the wiki. Working with Agents replaced 21 older AI and agent pages with 14 new ones, and Worldviews & the Political Order opened with a hub, seven question groups and a first wave of 13 pages. The writing rules also became enforced checks.",
+    "syn": "October rebuilt two sections of the wiki. Working with Agents replaced 21 older AI and agent pages with 14 new ones, and Worldviews & the Political Order opened with a first wave of 13 pages. The writing rules also became enforced checks, and Gemini 4 Carbon was announced on the 28th.",
     "weeks": [
       {
         "id": "2026-10-w4",
         "label": "W4 · 22–31 October",
-        "syn": "Worldviews took shape: a hub, seven question groups, and a first wave of 13 pages.",
+        "syn": "Worldviews wave 1 published 13 pages, including the rename to Proportionate Response.",
         "rows": [
           {
             "day": 28,
             "title": "Worldviews wave 1: 13 pages published",
-            "linked": false
-          },
-          {
-            "day": 23,
-            "title": "Worldviews & the Political Order: hub and seven question groups",
             "linked": false
           }
         ],
@@ -167,14 +162,14 @@
           {
             "day": 28,
             "title": "Gemini 4 Carbon announced",
-            "source": "DemandSphere",
-            "href": "https://www.demandsphere.com/research/demandsphere-radar/ai-frontier-model-tracker/releases/"
+            "source": "Google",
+            "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
           },
           {
             "day": 26,
             "title": "GPT-6.1 Terra",
-            "source": "DemandSphere",
-            "href": "https://www.demandsphere.com/research/demandsphere-radar/ai-frontier-model-tracker/releases/"
+            "source": "OpenAI",
+            "href": "https://openai.com/index/introducing-gpt-6-1-terra/"
           }
         ]
       },
@@ -218,14 +213,14 @@
           {
             "day": 21,
             "title": "Claude Duet research preview",
-            "source": "Evertune",
-            "href": "https://www.evertune.ai/resources/ai-model-tracker"
+            "source": "Anthropic",
+            "href": "https://claude.com/resources/articles/claude-duet"
           },
           {
             "day": 16,
             "title": "GPT-6 Pro with parallel agents",
-            "source": "Evertune",
-            "href": "https://www.evertune.ai/resources/ai-model-tracker"
+            "source": "OpenAI",
+            "href": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
           }
         ]
       },
@@ -238,14 +233,8 @@
           {
             "day": 13,
             "title": "Gemini 4 Argon generally available",
-            "source": "Evertune",
-            "href": "https://www.evertune.ai/resources/ai-model-tracker"
-          },
-          {
-            "day": 8,
-            "title": "Claude Haiku 5.5, about 75% cheaper than Haiku 4.5",
-            "source": "AI Weekly",
-            "href": "https://aiweekly.co/ai-news-today/edition/2026-10-08"
+            "source": "Google",
+            "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/"
           }
         ]
       },
@@ -257,15 +246,21 @@
         "news": [
           {
             "day": 7,
+            "title": "Claude Haiku 5.5, about 75% cheaper than Haiku 4.5",
+            "source": "Anthropic",
+            "href": "https://www.anthropic.com/claude-haiku-5-5"
+          },
+          {
+            "day": 7,
             "title": "GPT-6 reaches ChatGPT, answering with buttons, calculators and graphs",
-            "source": "AI Weekly",
-            "href": "https://aiweekly.co/ai-news-today/edition/2026-10-08"
+            "source": "OpenAI",
+            "href": "https://openai.com/index/gpt-6-for-everyone/"
           },
           {
             "day": 6,
             "title": "EmbeddingGemma 2, an open multimodal embedding model",
-            "source": "nocode.mba",
-            "href": "https://www.nocode.mba/ai-release-tracker/2026/10"
+            "source": "Google",
+            "href": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/"
           }
         ]
       }
@@ -274,7 +269,7 @@
   {
     "id": "2026-09",
     "heading": "September 2026",
-    "syn": "Grok 4.6 became the default writer on the 1st, and Grok text to speech was ruled out for Mandarin. The rest of the month went to plain writing, the East Asian Exams page, an Argument Validation hub, and a one-page set of rules from the Grok Bot Galaxy livestream.",
+    "syn": "Grok 4.6 became the default writer on the 1st, and Grok text to speech was ruled out for Mandarin. The rest of the month went to plain writing, the East Asian Exams page, an Argument Validation hub, and a one-page set of rules from the Grok Bot Galaxy livestream. Claude Opus 5.5 shipped on the 22nd, during the plain-writing work.",
     "weeks": [
       {
         "id": "2026-09-w4",
@@ -287,7 +282,20 @@
             "linked": false
           }
         ],
-        "news": []
+        "news": [
+          {
+            "day": 30,
+            "title": "Gemini 4 Argon announced",
+            "source": "Google",
+            "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"
+          },
+          {
+            "day": 22,
+            "title": "Claude Opus 5.5",
+            "source": "Anthropic",
+            "href": "https://www.anthropic.com/claude-opus-5-5"
+          }
+        ]
       },
       {
         "id": "2026-09-w3",
@@ -602,7 +610,14 @@
             "linked": false
           }
         ],
-        "news": []
+        "news": [
+          {
+            "day": 12,
+            "title": "Grok 4.6, for long-running agents",
+            "source": "xAI",
+            "href": "https://x.ai/news/grok-4-6"
+          }
+        ]
       },
       {
         "id": "2026-08-w1",

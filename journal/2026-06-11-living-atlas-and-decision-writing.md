@@ -1,5 +1,6 @@
 ---
 title: "Living Atlas redesign decided + High-Signal Decision Writing standard"
+thread: "Writing"
 type: journal
 created: 2026-06-11
 updated: 2026-06-11

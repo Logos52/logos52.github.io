@@ -1,5 +1,6 @@
 ---
 title: "Front-facing copy becomes law; Writing Standards reordered; June decisions backfilled"
+thread: "Writing"
 type: journal
 created: 2026-06-12
 updated: 2026-06-12

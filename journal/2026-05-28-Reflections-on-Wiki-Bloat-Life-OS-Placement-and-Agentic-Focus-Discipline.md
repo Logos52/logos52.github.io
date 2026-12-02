@@ -1,5 +1,6 @@
 ---
 title: "Reflections on Wiki Bloat, Life OS Placement, and Agentic Focus Discipline"
+thread: "Models and agents"
 description: "Journal entry capturing the shift back to primary work in the LLM knowledge base, concerns about self-updating wiki quality and bloat, decisions on Life OS dashboard location (single home vs adjacent), excitement around practical agentic engineering limits, and the new surface of distractability during AI/agent sessions."
 type: journal-entry
 created: 2026-05-28

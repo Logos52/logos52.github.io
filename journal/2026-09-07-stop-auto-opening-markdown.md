@@ -1,5 +1,6 @@
 ---
 title: "Stop auto-opening markdown"
+thread: "Other"
 type: journal
 status: settled
 created: 2026-09-07

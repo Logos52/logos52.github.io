@@ -1,5 +1,6 @@
 ---
 title: "多恩刊"
+thread: "Other"
 description: "The 20-minute graded ZH show is named 多恩刊 (DUOEN in the title). Midnight Grok Bot harvests and pings a paste block; he pastes it into Grok Build. Not 閱讀. Not Brief."
 type: journal
 status: published

@@ -1,5 +1,6 @@
 ---
 title: "Tsumugu grows a voice — local Qwen3-TTS, per-sentence"
+thread: "Tsumugu"
 type: journal
 created: 2026-06-06
 updated: 2026-06-06

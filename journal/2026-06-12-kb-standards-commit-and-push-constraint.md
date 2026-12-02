@@ -1,5 +1,6 @@
 ---
 title: "KB standards batch committed; push must run host-side (Cowork sandbox can't auth)"
+thread: "Other"
 type: journal
 created: 2026-06-12
 updated: 2026-06-12

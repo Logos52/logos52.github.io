@@ -1,5 +1,6 @@
 ---
 title: "Fertility collapse — the independence channel"
+thread: "Other"
 type: journal
 status: active
 created: 2026-08-20

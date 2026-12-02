@@ -1,4 +1,13 @@
-# 2026-07-02 — Tsumugu PRD set authored (core + ed)
+---
+title: "Tsumugu PRD set authored (core + ed)"
+type: journal
+status: current
+created: 2026-07-02
+updated: 2026-07-02
+thread: "Tsumugu"
+---
+
+# Tsumugu PRD set authored (core + ed)
 
 Session: Cowork (Claude Fable). Wedge asked for a comprehensive set of Opus-executable PRDs improving tsumugu-core and tsumugu-ed, written to durable locations with a change index.
 

@@ -1,5 +1,6 @@
 ---
 title: "Claude writing, public record"
+thread: "Models and agents"
 type: journal
 status: current
 created: 2026-08-29

@@ -1,5 +1,6 @@
 ---
 title: "The Break Comes First"
+thread: "Other"
 description: "Three days of fighting over podcast drafts end in a proposed working system: structure broken on a board before any line is written, the division of labor made explicit, and drift caught by machine instead of by argument."
 type: journal
 status: published

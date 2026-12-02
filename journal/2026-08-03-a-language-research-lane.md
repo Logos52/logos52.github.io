@@ -1,5 +1,6 @@
 ---
 title: "A Language Research Lane"
+thread: "Language study"
 description: "The ruling that research about how a language behaves gets its own wing: wiki/Language Research/ opens today with the 音譯 bank — two web lanes and 74 lookups commissioned for EP2 of the Tsumugu Podcast (Gaming), banked here with its confidence tags intact instead of injected into a script, while the citable production copy stays in tsumugu-core."
 type: journal
 status: published

@@ -1,5 +1,6 @@
 ---
 title: "What the session log says about the degradation"
+thread: "Other"
 type: journal
 status: active
 created: 2026-08-20

@@ -1,5 +1,6 @@
 ---
 title: "Tan grows a reader channel: 閱讀"
+thread: "Other"
 description: "Daily Dcard/news graded Chinese is tan channel 15, not a Grok Bot teacher. Channel 14 stays gym lore. Tan gains a Tsumugu-structure reader surface next to the existing Qwen audio."
 type: journal
 status: published

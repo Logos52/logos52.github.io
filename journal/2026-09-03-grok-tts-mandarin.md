@@ -1,5 +1,6 @@
 ---
 title: "Grok TTS is out for Mandarin"
+thread: "Language study"
 type: journal
 status: settled
 created: 2026-09-03

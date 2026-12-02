@@ -1,5 +1,6 @@
 ---
 title: "Tsumugu: YGSF / 以观书法 research for handwriting sections"
+thread: "Tsumugu"
 type: journal
 created: 2026-06-17
 updated: 2026-06-17

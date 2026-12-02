@@ -1,5 +1,6 @@
 ---
 title: "How to make the AI write plainly"
+thread: "Writing"
 type: journal
 status: current
 created: 2026-09-08

@@ -10,6 +10,11 @@ tags:
 
 Append-only operational history. Entries should start with `## [YYYY-MM-DD] operation | Title`.
 
+## [2026-12-02] compile | Official designs, journal wired to the vault
+
+- The December design export is the spec. `design/ndc-export/DESIGN-LANGUAGE.md` is that export's design note. The root vault `CLAUDE.md` stays the writing instruction set; the export's `CLAUDE.md` and `tools/copy-lint.mjs` were already the same text.
+- Journal: twelve October and November entries written from the commit record, titles cut the way the journal page already showed them, and a `thread` tag on each dated entry. AI news rows link to the maker's announcement. The seven Worldviews group hubs are dated 11 November, the day they were added.
+
 ## [2026-11-28] compile | NDC redesign becomes the site
 
 - The NDC export is the page design. Wiki, journal, and project notes pour into its templates.

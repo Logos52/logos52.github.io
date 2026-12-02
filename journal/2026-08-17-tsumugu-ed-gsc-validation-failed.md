@@ -1,11 +1,12 @@
 ---
 date: 2026-08-17
-title: "tsumugu-ed.com GSC validation failed because Google has not chosen to index, not because a new block appeared"
+title: "tsumugu-ed.com GSC validation failed because Google has not chosen to index"
+thread: "Tsumugu"
 description: "Search Console's 'Crawled — currently not indexed' validation failed on tsumugu-ed.com. Live technical SEO is clean. Googlebot is back but spending crawl budget on search JSON. tsumugu.cc is indexed and still has no crawlable link to the dictionary."
 tags: [tsumugu, dictionary, seo, search-console, indexing, measurement]
 ---
 
-# tsumugu-ed.com GSC validation failed because Google has not chosen to index, not because a new block appeared
+# tsumugu-ed.com GSC validation failed because Google has not chosen to index
 
 **Verdict:** the email is the expected result of clicking Validate Fix on a quality judgment. Nothing is blocking the crawl. Google last stored the canary pages in June, when canonicals still pointed at `.html` / `/index.html`; live pages are now extensionless, apex, 200, `robots ALLOWED`. Googlebot returned in mid-August and on 2026-08-17 spent 16 of 26 requests on `/assets/search/*.json`. tsumugu.cc `/` is **Submitted and indexed** (last crawl 2026-08-13) and its static HTML contains zero links to tsumugu-ed.com.
 

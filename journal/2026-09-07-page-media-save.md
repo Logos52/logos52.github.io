@@ -1,3 +1,12 @@
+---
+title: "Page Media Save instead of FastSave / VDH wait"
+type: journal
+status: current
+created: 2026-09-07
+updated: 2026-09-07
+thread: "Wiki and site"
+---
+
 # Page Media Save instead of FastSave / VDH wait
 
 Built a local unpacked Brave extension at `/Users/n1/Projects/private/page-media-save`. It saves media the current tab already loaded. No 2-hour wait. Unpublished local tools live under `/Users/n1/Projects/private/`, not at the `~/Projects` root.

@@ -1,5 +1,6 @@
 ---
 title: "Dcard ingest gets the full treatment"
+thread: "Other"
 type: journal
 status: settled
 created: 2026-09-07

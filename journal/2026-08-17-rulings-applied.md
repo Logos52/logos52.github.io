@@ -1,5 +1,6 @@
 ---
 title: "Rulings applied — B A B, keep, neither, retitle, pull closings"
+thread: "Other"
 type: journal
 status: active
 created: 2026-08-17

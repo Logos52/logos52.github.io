@@ -1,5 +1,6 @@
 ---
 title: "Finance & Investing — Reading & Resources (seed)"
+thread: "Other"
 description: Starter collection of high-signal money, investing, and minimalism books and sources — to grow into a Finance/Investing wiki section.
 type: journal-entry
 created: 2026-06-03

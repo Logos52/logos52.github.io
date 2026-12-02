@@ -1,5 +1,6 @@
 ---
 title: "Possible Paths: Autonomous OS Dashboard and Builder System"
+thread: "Other"
 description: "Full exploratory plan for implementing an ambitious autonomous operating system (PRD-first, data lake, queue-driven builder, mission control dashboard) adapted to the current root workbench synthesis pipeline, voice standards, Five Dimensions spine, and recent Karpathy-style self-updating wiki exploration."
 type: journal-entry
 created: 2026-05-23

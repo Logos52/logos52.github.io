@@ -1,4 +1,5 @@
 ---
+thread: "Tsumugu"
 date: 2026-06-22
 tags: [tsumugu, design, ulysses, ux, reader, dictionary, agentic-engineering, decision]
 ---

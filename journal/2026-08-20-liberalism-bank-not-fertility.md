@@ -1,5 +1,6 @@
 ---
 title: "Liberalism bank, not fertility page"
+thread: "Wiki and site"
 type: journal
 status: active
 created: 2026-08-20

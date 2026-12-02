@@ -1,5 +1,6 @@
 ---
 title: "Vietnamese localization + Hán-Việt bridge: PRD, agent lanes, first data pilot"
+thread: "Language study"
 type: journal
 created: 2026-06-18
 updated: 2026-06-18

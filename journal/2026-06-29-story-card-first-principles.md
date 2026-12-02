@@ -1,4 +1,5 @@
 ---
+thread: "Other"
 date: 2026-06-29
 tags: [tsumugu, tsumugu-ed, dictionary, story-cards, memory, method-of-loci, rote-memorization, encoding, first-principles, decision]
 ---

@@ -20,6 +20,10 @@ function cells(id: string) {
   return out;
 }
 const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+function threadTitle(thread: string, title: string) {
+  if (thread !== 'Tsumugu') return title;
+  return title.replace(/^Tsumugu\s*[:\u2014\u2013-]\s*/, '');
+}
 ---
 
 <Base title="Journal — Logos52" description="The lab notebook, week by week." section="journal" source="journal">
@@ -87,12 +91,19 @@ const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep
                       {week.syn && <p class="jr-syn">{week.syn}</p>}
                       <div class="jr-rows">
                         {
-                          week.entries.map((entry) => (
-                            <a class="jr-row" href={entry.href}>
-                              <span class="jr-d">{entry.day}</span>
-                              <span>{entry.title}</span>
-                            </a>
-                          ))
+                          week.entries.map((entry) =>
+                            entry.href ? (
+                              <a class="jr-row" href={entry.href}>
+                                <span class="jr-d">{entry.day}</span>
+                                <span>{entry.title}</span>
+                              </a>
+                            ) : (
+                              <div class="jr-row">
+                                <span class="jr-d">{entry.day}</span>
+                                <span>{entry.title}</span>
+                              </div>
+                            ),
+                          )
                         }
                       </div>
                       {
@@ -131,12 +142,19 @@ const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep
                       <div class="jt-cols">
                         <div>
                           {
-                            week.entries.map((entry) => (
-                              <a class="jr-row" href={entry.href}>
-                                <span class="jr-d">{entry.day}</span>
-                                <span>{entry.title}</span>
-                              </a>
-                            ))
+                            week.entries.map((entry) =>
+                              entry.href ? (
+                                <a class="jr-row" href={entry.href}>
+                                  <span class="jr-d">{entry.day}</span>
+                                  <span>{entry.title}</span>
+                                </a>
+                              ) : (
+                                <div class="jr-row">
+                                  <span class="jr-d">{entry.day}</span>
+                                  <span>{entry.title}</span>
+                                </div>
+                              ),
+                            )
                           }
                         </div>
                         <div class="jt-news">
@@ -182,12 +200,19 @@ const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep
               <section id={`thread-${thread.name.toLowerCase().replace(/\s+/g, '-')}`}>
                 <h2 class="sec-h">{thread.name}</h2>
                 {
-                  thread.entries.map((entry) => (
-                    <a class="jr-row" href={entry.href}>
-                      <span class="jr-d">{entry.day}</span>
-                      <span>{entry.title}</span>
-                    </a>
-                  ))
+                  thread.entries.map((entry) =>
+                    entry.href ? (
+                      <a class="jr-row" href={entry.href}>
+                        <span class="jr-d">{entry.day}</span>
+                        <span>{threadTitle(thread.name, entry.title)}</span>
+                      </a>
+                    ) : (
+                      <div class="jr-row">
+                        <span class="jr-d">{entry.day}</span>
+                        <span>{threadTitle(thread.name, entry.title)}</span>
+                      </div>
+                    ),
+                  )
                 }
               </section>
             ))

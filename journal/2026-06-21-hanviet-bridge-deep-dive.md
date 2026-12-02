@@ -1,9 +1,10 @@
 ---
+thread: "Language study"
 date: 2026-06-21
 tags: [tsumugu, hanviet, vietnamese, mandarin, linguistics, language-learning, agentic-engineering]
 ---
 
-# The Hán-Việt bridge — deep dive (linguistics, learning, and how it builds into tsumugu-ed)
+# The Hán-Việt bridge — deep dive
 
 **Verdict:** Sound is one of six channels of the Hán-Việt bridge, and the weakest of them for a learner. The payload that helps a Vietnamese student of Mandarin is **lexical-morphemic**: they already command ~3,000 Sino-Vietnamese morphemes as living vocabulary and can parse 學生 as học+sinh before meeting *xuéshēng*. Our current bridge (a `hanViet` string on 2,659/2,662 chars plus one example word on 940) ships only the thin sound version. The recommended build is the **MC-Pivot Bridge**: a Phase 1 with zero schema change and zero authoring (a third reading mode plus a derived entering-tone diagnostic), then each schema change earned behind a usage signal. The cost: one number the whole tone feature rests on does not exist publicly and must be measured locally first.
 

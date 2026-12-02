@@ -1,5 +1,6 @@
 ---
 title: "Tsumugu: Grok workstream — maximum offload, QA split by independence"
+thread: "Tsumugu"
 type: journal
 created: 2026-06-12
 updated: 2026-06-12

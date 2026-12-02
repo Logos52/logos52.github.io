@@ -1,5 +1,6 @@
 ---
 title: "Tsumugu: three-model bake-off settles the lanes; dual-crib cross-check goes live"
+thread: "Tsumugu"
 type: journal
 created: 2026-06-12
 updated: 2026-06-12

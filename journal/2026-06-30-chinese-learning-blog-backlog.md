@@ -1,4 +1,5 @@
 ---
+thread: "Language study"
 date: 2026-06-30
 draft: true
 tags: [writing, blog, language, chinese, learning, ics, outlier, backlog]

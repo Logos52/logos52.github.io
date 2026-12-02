@@ -1,5 +1,6 @@
 ---
-title: Ideas Bank — Expansion (2026-06-03)
+title: "Ideas Bank — Expansion"
+thread: "Other"
 description: High-signal ideas for later review across health, WNAC, vault, and Cowork OS. Not commitments.
 type: journal-entry
 created: 2026-06-03

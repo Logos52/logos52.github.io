@@ -1,5 +1,6 @@
 ---
-title: "Tsumugu-ed: Incorporating web.ygsf.com for handwriting sections with master calligrapher examples"
+title: "Tsumugu-ed: Incorporating web.ygsf.com for handwriting sections"
+thread: "Tsumugu"
 type: journal
 created: 2026-06-17
 updated: 2026-06-17

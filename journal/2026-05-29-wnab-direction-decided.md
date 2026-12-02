@@ -1,5 +1,6 @@
 ---
 title: "wnab — direction decided (session log)"
+thread: "Other"
 type: journal
 created: 2026-05-29
 updated: 2026-05-29

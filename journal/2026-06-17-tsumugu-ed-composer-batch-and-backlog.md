@@ -1,5 +1,6 @@
 ---
 title: "Tsumugu-ed: composer maintenance batch complete; backlog recorded"
+thread: "Tsumugu"
 type: journal
 created: 2026-06-17
 updated: 2026-06-17

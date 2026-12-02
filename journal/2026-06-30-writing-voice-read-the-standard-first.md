@@ -1,9 +1,10 @@
 ---
+thread: "Writing"
 date: 2026-06-30
 tags: [writing, writing-standards, voice, llm-wiki, agents, decision]
 ---
 
-# Writing voice — agent prose reverts to selling; the standing fix is to read the standard before drafting
+# Writing voice — agent prose reverts to selling
 
 **Verdict:** Before drafting any prose for the vault or any project — posts, briefs, blurbs, titles, chrome, journal entries, chat summaries kept for reference — the agent opens `02 - System/Writing Standards.md` and works from the file, never from a remembered paraphrase of it. The one test, lifted from the standard's own No Posing rule: *the attitude is the disease; the topic is irrelevant.* Read each line and ask what it wants from the reader. The only passing answer is nothing.
 

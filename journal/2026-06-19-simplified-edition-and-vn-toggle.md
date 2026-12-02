@@ -1,5 +1,6 @@
 ---
-title: "Simplified edition decided (hard toggle, fresh component stories) and the VN toggle goes live"
+title: "Simplified edition decided and the VN toggle goes live"
+thread: "Tsumugu"
 type: journal
 created: 2026-06-19
 updated: 2026-06-19

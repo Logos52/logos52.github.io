@@ -1,5 +1,6 @@
 ---
 title: "Tsumugu Encoding Dictionary deployed to tsumugu-ed.com"
+thread: "Tsumugu"
 type: journal
 created: 2026-06-15
 updated: 2026-06-15

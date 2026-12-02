@@ -1,5 +1,6 @@
 ---
 title: "Building a Story with a Writers' Room Stack"
+thread: "Writing"
 type: journal-draft
 status: draft
 created: 2026-07-12

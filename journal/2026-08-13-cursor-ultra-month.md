@@ -1,5 +1,6 @@
 ---
 title: "One month of Cursor Ultra, not a stack change"
+thread: "Other"
 description: "SuperGrok Heavy's Cursor offer is one free month of Ultra at $0, no auto-renew. Use it as a harness experiment: Fable 5 in Cursor vs Fable 5 in Cowork on the existing regen A/B/C pages, and Grok 4.6 in Cursor on one bank. Do not put Cursor in the standing stack until the month produces a job this desk cannot already do."
 type: journal
 status: published

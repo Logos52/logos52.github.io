@@ -57,7 +57,20 @@ function rowOpen(row: NonNullable<ReturnType<typeof exportWeek>>['rows'][number]
   return row.day === want.day && titlesMatch(row.title, want.title);
 }
 function shown(entry: JournalEntry, day: number, title: string) {
-  return { day, title, href: entry.href, date: entry.date };
+  return { day, title, href: entry.href, date: entry.date, thread: entry.thread };
+}
+function looseRow(day: number, title: string) {
+  return { day, title, href: '', date: '', thread: '' };
+}
+function withSurfaceRows(
+  entries: ReturnType<typeof shown>[],
+  rows: NonNullable<ReturnType<typeof exportWeek>>['rows'],
+  track: ReturnType<typeof trackOf>,
+) {
+  const extra = rows.flatMap((row, index) => (track.taken.has(index) ? [] : [looseRow(row.day, row.title)]));
+  const all = entries.concat(extra);
+  all.sort(byDay);
+  return all;
 }
 function takeTitle(entry: JournalEntry, checked: string, track: ReturnType<typeof trackOf>) {
   if (checked !== entry.title) track.changes.push(change(entry.date, entry.title, checked));
@@ -100,7 +113,7 @@ function plainWeek(input: ReturnType<typeof weekInput>) {
 }
 function filledWeek(input: ReturnType<typeof weekInput>, fromExport: NonNullable<ReturnType<typeof exportWeek>>, track: ReturnType<typeof trackOf>) {
   const bucket = input.repo.filter((entry) => weekNumber(dayOf(entry.date)) === input.week);
-  const entries = shownEntries(bucket, fromExport.rows, track);
+  const entries = withSurfaceRows(shownEntries(bucket, fromExport.rows, track), fromExport.rows, track);
   if (weekEmpty(entries.length, fromExport.syn, fromExport.news.length)) return undefined;
   const fallback = weekLabel(input.parts.year, input.parts.month, input.week);
   return {
@@ -152,7 +165,7 @@ function threadRow(name: string, entries: ReturnType<typeof flatten>) {
 function threadsOf(flat: ReturnType<typeof flatten>) {
   const threads: ReturnType<typeof threadRow>[] = [];
   for (const name of THREADS) {
-    const entries = flat.filter((entry) => threadOf(entry.title) === name);
+    const entries = flat.filter((entry) => (entry.thread || threadOf(entry.title)) === name);
     if (entries.length) threads.push(threadRow(name, entries));
   }
   return threads;

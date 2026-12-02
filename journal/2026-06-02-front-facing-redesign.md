@@ -1,5 +1,6 @@
 ---
 title: "Front-facing redesign — Projects section + declutter"
+thread: "Wiki and site"
 type: journal
 created: 2026-06-02
 updated: 2026-06-02

@@ -1,4 +1,5 @@
 ---
+thread: "Other"
 date: 2026-07-03
 draft: false
 tags: [blog, ai, agents, software, engineering]

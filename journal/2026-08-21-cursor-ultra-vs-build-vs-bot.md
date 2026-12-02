@@ -1,5 +1,6 @@
 ---
 title: "Cursor Ultra vs Grok Build vs Grok Bot"
+thread: "Models and agents"
 type: journal
 status: current
 created: 2026-08-21

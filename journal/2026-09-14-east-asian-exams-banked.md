@@ -1,5 +1,6 @@
 ---
 title: "East Asian Exams - The Arms Race: sources banked, title approved"
+thread: "Worldviews"
 type: journal
 status: active
 created: 2026-09-14

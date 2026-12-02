@@ -1,5 +1,6 @@
 ---
 title: "How to write a report intro"
+thread: "Writing"
 type: journal
 status: current
 created: 2026-08-20

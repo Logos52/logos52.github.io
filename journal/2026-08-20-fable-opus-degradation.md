@@ -1,5 +1,6 @@
 ---
 title: "What is actually going on with Fable and Opus"
+thread: "Models and agents"
 type: decision
 status: current
 created: 2026-08-20

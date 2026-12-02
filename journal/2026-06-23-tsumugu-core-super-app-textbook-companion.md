@@ -1,4 +1,5 @@
 ---
+thread: "Tsumugu"
 date: 2026-06-23
 tags: [tsumugu, tsumugu-core, reader, traditional-chinese, textbook-companion, super-app, taiwan, decision, direction]
 ---

@@ -1,5 +1,6 @@
 ---
 title: "The Least-Cost Interpretation"
+thread: "Other"
 description: "Why revision orders kept coming back as the same work in new words, and the three-lever protocol that breaks the spiral."
 aliases:
   - journal/following-directions

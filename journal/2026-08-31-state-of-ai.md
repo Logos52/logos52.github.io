@@ -1,5 +1,6 @@
 ---
 title: "State of AI, end of August 2026"
+thread: "Other"
 type: journal
 status: current
 created: 2026-08-31

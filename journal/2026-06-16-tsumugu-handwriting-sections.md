@@ -1,5 +1,6 @@
 ---
 title: "Tsumugu: handwriting and cursive sections for the encoding dictionary"
+thread: "Tsumugu"
 type: journal
 created: 2026-06-16
 updated: 2026-06-16

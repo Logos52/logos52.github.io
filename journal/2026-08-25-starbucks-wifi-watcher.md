@@ -1,3 +1,12 @@
+---
+title: "Starbucks Wi-Fi watcher saved"
+type: journal
+status: current
+created: 2026-08-25
+updated: 2026-08-25
+thread: "Other"
+---
+
 # Starbucks Wi-Fi watcher saved
 
 The Peplink at this store still dies on a ~2 minute clock. Hop 1 goes silent. That is the store router stopping forwarding, not a proved VNPT session drop.

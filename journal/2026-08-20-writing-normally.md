@@ -1,5 +1,6 @@
 ---
 title: "Writing normally"
+thread: "Writing"
 type: journal
 status: current
 created: 2026-08-20

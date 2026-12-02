@@ -1,5 +1,6 @@
 ---
 title: "The Context Problem"
+thread: "Other"
 type: journal
 status: current
 created: 2026-08-22

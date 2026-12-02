@@ -1,5 +1,6 @@
 ---
 title: "Skills, writing, and the wiki — study lane and rulings"
+thread: "Writing"
 type: journal
 status: current
 created: 2026-08-20

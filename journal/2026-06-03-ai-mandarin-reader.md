@@ -1,5 +1,6 @@
 ---
 title: "AI Mandarin Reader — graded reader meets LLM-wiki"
+thread: "Language study"
 type: journal
 created: 2026-06-03
 updated: 2026-06-03

@@ -1,5 +1,6 @@
 ---
 title: "KB audit: metadata debt, site gaps, and a scoped maintenance pass"
+thread: "Wiki and site"
 type: journal
 created: 2026-06-25
 updated: 2026-06-25

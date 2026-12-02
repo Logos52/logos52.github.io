@@ -1,5 +1,6 @@
 ---
 title: "Two agents, one reader — Tsumugu's study layer lands"
+thread: "Tsumugu"
 type: journal
 created: 2026-06-07
 updated: 2026-06-07

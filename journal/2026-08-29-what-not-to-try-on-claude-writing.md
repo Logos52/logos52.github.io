@@ -1,5 +1,6 @@
 ---
 title: "What not to try on Claude's writing"
+thread: "Models and agents"
 type: journal
 status: current
 created: 2026-08-29

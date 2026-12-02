@@ -1,5 +1,6 @@
 ---
 title: "Designing Grok Bot and Cursor self-hosted machines"
+thread: "Models and agents"
 type: journal
 status: parked
 created: 2026-09-04

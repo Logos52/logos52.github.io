@@ -1,5 +1,6 @@
 ---
 title: "A1 example sentences: the bakeoff that picked Opus, and a distinct-collocation recipe"
+thread: "Worldviews"
 type: journal
 created: 2026-06-19
 updated: 2026-06-19

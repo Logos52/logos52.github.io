@@ -1,5 +1,6 @@
 ---
 title: "Yuedu: Traditional only, Dcard first"
+thread: "Other"
 description: "Yuedu's reading queue is locked to 繁體 reports, Taiwan vernacular first (Dcard + filtered X), a thin CNA/iThome side, and an explicit ban on CCP organs and progressive Taiwan outlets. The 08-12 stub that mixed 澎湃, 紐時中文, and 關鍵評論網 is dead."
 type: journal
 status: published

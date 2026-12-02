@@ -1,5 +1,6 @@
 ---
 title: "X research: skills, AI writing, intros, knowledge bases"
+thread: "Writing"
 type: journal
 status: current
 created: 2026-08-20
