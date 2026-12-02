@@ -10,7 +10,7 @@ tags: [tsumugu, dictionary, seo, search-console, indexing, measurement]
 
 **Verdict:** the email is the expected result of clicking Validate Fix on a quality judgment. Nothing is blocking the crawl. Google last stored the canary pages in June, when canonicals still pointed at `.html` / `/index.html`; live pages are now extensionless, apex, 200, `robots ALLOWED`. Googlebot returned in mid-August and on 2026-08-17 spent 16 of 26 requests on `/assets/search/*.json`. tsumugu.cc `/` is **Submitted and indexed** (last crawl 2026-08-13) and its static HTML contains zero links to tsumugu-ed.com.
 
-Session: Grok (n1). Wedge pasted the Search Console notice that some pages are still affected by 'Crawled - currently not indexed' after a requested validation. Method: live curl of robots/sitemap/canonicals, GSC URL Inspection + 90-day Search Analytics via `~/.gsc/gsc_pull.py`, Cloudflare GraphQL `httpRequestsAdaptiveGroups` on zone `e536abb48b97d6e188d63c598bf8c743`. Continues [[journal/2026-07-22-tsumugu-ed-analytics-and-monetization-review|the July 22 review]] and the July 29 Grok handoff.
+Session: Grok (n1). Wedge pasted the Search Console notice that some pages are still affected by 'Crawled - currently not indexed' after a requested validation. Method: live curl of robots/sitemap/canonicals, GSC URL Inspection + 90-day Search Analytics via, Cloudflare GraphQL `httpRequestsAdaptiveGroups` on zone `e536abb48b97d6e188d63c598bf8c743`. Continues [[journal/2026-07-22-tsumugu-ed-analytics-and-monetization-review|the July 22 review]] and the July 29 Grok handoff.
 
 ## What Google still has on file
 
@@ -75,7 +75,7 @@ The binding remaining lever is a crawlable link from `https://tsumugu.cc/` (inde
 
 ## Addendum — validation export 2026-08-18
 
-Wedge dropped `/Users/n1/Downloads/tsumugu-ed.com-Coverage-Validation-2026-08-18/`. Issue: `Crawled - currently not indexed`. **1,034 URLs: 1,000 Pending, 34 Failed.**
+Wedge dropped. Issue: `Crawled - currently not indexed`. **1,034 URLs: 1,000 Pending, 34 Failed.**
 
 Last-crawl dates: 997 in 2026-06-23–06-30, 3 on 07-02, **34 on 08-13–08-15**. The 34 Failed are exactly the August recrawls. Google finished those, they are still not indexed, and that is what tripped the email. The other 1,000 have not been recrawled for this validation yet.
 
@@ -85,7 +85,7 @@ Failed set, live-checked 2026-08-18: 26 extensionless apex pages 200; 7 `.html` 
 
 ## Addendum — simplified-first discovery (2026-08-18)
 
-Wedge named the remaining worry: simplified-first discovery, no simplified URL. Not the validation failures. Decision draft: `/Users/n1/Projects/tsumugu-ed/PRD-Simplified-URL-Discovery.md` (unsigned).
+Wedge named the remaining worry: simplified-first discovery, no simplified URL. Not the validation failures. Decision draft: (unsigned).
 
 Recommendation in that file: 301 aliases for unambiguous `/c/询` → `/c/詢` (and words/grammar), dual-glyph titles, no second HTML corpus. 982 chars and 4,119 words differ; 61 char and 49 word simp-keys collide (后, 发, 手表). Site search already matches `hs`; `/c/询` is a 404.
 

@@ -64,8 +64,6 @@ Component-first approach is attractive: many components repeat. Store canonical 
 
 The ingestion harness has already been duplicated from the GSM pattern into:
 
-- `~/Projects/tsumugu/personal/sources/outlier-cursive-crash-course/`
-- `~/Projects/tsumugu/personal/sources/outlier-handwriting-penmanship-workshop/`
 
 (download_course.py + pageparts.py + skeleton ready; awaiting fresh cookies.txt and the real course slugs + course.json for the specific Outlier/Thinkific courses.)
 
@@ -89,7 +87,7 @@ This feels like a high-leverage addition that turns the dictionary from "excelle
 **Update (same day):** Added the full "Outlier Chinese Character Masterclass v2.0" (video-based) to the private sources tree using the identical harness. This is the natural companion to the two new cursive/handwriting courses and will be the richest source for the new sections. Enrollments page opened in Brave; cookies to be exported from there. See the new source dir at `tsumugu/personal/sources/outlier-chinese-character-masterclass-v2/`.
 
 **Integration progress (same day, later):** 
-- KB pointers created/enhanced in `llm-knowledge-base/raw/private/` for all three courses (v2 masterclass detailed README + the two workshops with cross-refs).
+- KB pointers created/enhanced in for all three courses (v2 masterclass detailed README + the two workshops with cross-refs).
 - `transcripts/` subdirs + 00-INDEX-AND-EXTRACTION.md (pure stdlib Python HTML stripper + fallback for item.json html_text; ready to run once files/ populated) added to each pointer.
 - Source Index.md Private Course Sources table + top updated date refreshed with precise status (harness ready; download pending user action on cookies/course.json/SLUG; 0 lessons; KB artifacts noted).
 - Journal and pointers cross-link the tsumugu sources, production line, and handwriting plan.
@@ -104,11 +102,11 @@ All changes follow Projects/ writing standards (verdict early where applicable, 
 Downloads completed for all three courses:
 - Fresh cookies exported from Brave (user logged-in authenticated session on outlier-linguistics courses domain).
 - user-provided JSON bodies: course.json (and enrollment_full.json for v2) manually supplied by pasting/copying the full response bodies from browser DevTools (Network tab on the relevant /api/course_player/v2/courses/... or enrollments fetches while the player page was active).
-- For each course dir under `~/Projects/tsumugu/personal/sources/`:
+- For each course dir under:
   - download_course.py run against the provided course.json + cookies.txt.
   - Result: files/ subdirs populated (160 lesson cXX-YY-* folders for cursive crash course and handwriting workshop; 50 for masterclass-v2, mostly duplicates around the core walkthrough item); item.json (and/or transcript.html where present) + attachments + videos (for masterclass: explicit video.mp4 + page_transcript.txt + lesson_full.json).
 - Raw downloaded material (HTML bodies, item JSONs, videos, zips/attachments) remains in the tsumugu/personal/sources/<course>/ (gitignored).
-- KB pointers (llm-knowledge-base/raw/private/<course>/README.md and transcripts/) updated with download summaries, extracted files inventory, and link to tsumugu source.
+- KB pointers ( and transcripts/) updated with download summaries, extracted files inventory, and link to tsumugu source.
 - Source Index entries updated to status "downloaded with fresh cookies and user-provided JSON bodies 2026-06-16"; topics derived from course names; all target the handwriting sections plan in this journal.
 - Extraction to .md transcripts (via stdlib script in each source dir) partially complete (masterclass-v2) or ready-to-run for the workshops (populates the KB transcripts/ for grepping/crib research).
 

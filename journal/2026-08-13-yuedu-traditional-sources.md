@@ -22,4 +22,4 @@ The rejected option is "any decent 中文, convert to 繁體 in the report." Tha
 
 Price: the packet will look more like 閒聊／面試／租屋 than a world briefing. Brief already owns exception signal. Mixing them is how Yuedu becomes a second morning digest in harder characters.
 
-Files: `/Users/n1/Research/grok-bot/yuedu-sources.md`, `/Users/n1/Research/grok-bot/YUEDU.md`.
+Files:,.

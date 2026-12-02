@@ -15,4 +15,4 @@ Post-Book-5 they work on AI. He does not want that story on the box now. Tutor a
 
 CAST-CLOCK.md and `clock.py` stay drafts. No Bot was created.
 
-Plan: `/Users/n1/Research/grok-bot/PLAN-XINGYE-NEWS-PING-2026-08-26.md`
+Plan:

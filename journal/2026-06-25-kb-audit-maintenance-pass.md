@@ -90,5 +90,5 @@ Five condensed pages exist and work: Learning, Chinese Characters, Agentic Engin
 
 - `journal/index.md` shows ≤12 recent entries; older entries reachable via calendar.
 - ⌘K opens search on every page after build.
-- Published wiki pages have zero new broken internal links vs pre-pass baseline (raw/private/template targets excluded from site render by design).
+- Published wiki pages have zero new broken internal links vs pre-pass baseline ( targets excluded from site render by design).
 - `npm run prebuild` regenerates Full Catalog tables without changing `notes.astro` layout.

@@ -28,7 +28,7 @@ Picked up the LLM-Knowledge-Base redesign thread to push it to GitHub. The redes
 
 ## Constraints discovered (ops — these will recur)
 
-**Pushes can't originate from the Cowork sandbox.** `git push` to the HTTPS remote fails `could not read Username for 'https://github.com'` — the sandbox has no GitHub credentials and can't prompt. This is why the prior session's pushes/merges were done host-side too. **Standing rule: Cowork commits; Wedge pushes** from `/Users/n1/Projects/llm-knowledge-base` where his git auth lives.
+**Pushes can't originate from the Cowork sandbox.** `git push` to the HTTPS remote fails `could not read Username for 'https://github.com'` — the sandbox has no GitHub credentials and can't prompt. This is why the prior session's pushes/merges were done host-side too. **Standing rule: Cowork commits; Wedge pushes** from where his git auth lives.
 
 **The sandbox mount forbids `unlink` inside `.git`.** Every git command that touches the index leaves an `index.lock` it can't delete, which then blocks the next command (`File exists`). Workaround that works: `mv` the lock out of the way (rename is permitted where unlink isn't), then run the target git op as the *only* git call in that shell invocation — no preceding `git status`, or it re-poisons the lock. Commit succeeded this way. Cosmetic residue left behind in `.git/`: `index.lock.stale`, `index.lock.old2`, `HEAD.lock.old` (0-byte; Wedge to `rm` host-side).
 

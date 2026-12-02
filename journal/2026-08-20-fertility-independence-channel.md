@@ -15,9 +15,9 @@ tags:
 
 **Shipped.** A Worldviews page testing the argument that liberalism, via female independence and delayed pairing, is collapsing fertility. Bank first, then the page. Named sources (Whatever, Triggernometry, Walsh, Myron, Asmongold, Kirk, Musk) are in the bank's claim graph, not in the page body.
 
-Page: `/Users/n1/Projects/llm-knowledge-base/wiki/Worldviews & the Political Order/Fertility Collapse - The Independence Channel.md`
+Page:
 
-Bank: `/Users/n1/Projects/llm-knowledge-base/01 - Workbench/Fertility Collapse - Research Bank.md`
+Bank:
 
 **Verdict the page will defend.** The independence script is a real delay channel. It is not the force currently moving world fertility. Liberalism-as-the-American-cultural-left fails East Asia and the poor-country crash. Liberalism-as-expressive-individualism still stands. "Destroys civilization" is a further inference about aging and succession, not a synonym for TFR < 2.1.
 

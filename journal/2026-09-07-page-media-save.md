@@ -9,7 +9,7 @@ thread: "Wiki and site"
 
 # Page Media Save instead of FastSave / VDH wait
 
-Built a local unpacked Brave extension at `/Users/n1/Projects/private/page-media-save`. It saves media the current tab already loaded. No 2-hour wait. Unpublished local tools live under `/Users/n1/Projects/private/`, not at the `~/Projects` root.
+Built a local unpacked Brave extension. It saves media the current tab already loaded. No 2-hour wait.
 
 FastSave (`pnlphjjfielecalmmjjdhjjninkbjdod` 3.8.8) is the wrong tool to repair. Story save walks old `__reactFiber` / `hdSrc` paths, GraphQL `query_hash` values from the GET era, and the popup often opens `tryfastsave.com` (Spector) which does not have the Instagram session. Last store update was 2026-04-15.
 

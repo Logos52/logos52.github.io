@@ -20,4 +20,4 @@ Price: if she stops hosting, the masthead changes. Midnight ping + morning paste
 
 Not 閱讀. Not Brief. Weekly tsumugu.cc is still a later public-band cut with no games.
 
-Color: white, not gold. No new GOLD file — paste is `/Users/n1/Research/grok-bot/duoen-kan.md`. Build: `/Users/n1/Projects/tan/handoffs/HANDOFF-DUOEN-KAN.md`. Product: `/Users/n1/Projects/tan/docs/PROPOSAL-zh-edition.md`.
+Color: white, not gold. No new GOLD file. The paste, the build handoff, and the edition proposal are the three notes for this.

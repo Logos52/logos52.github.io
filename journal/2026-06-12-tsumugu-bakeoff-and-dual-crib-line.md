@@ -35,4 +35,4 @@ The 敵 misquote produced the day's best idea: Grok and Cursor crib the same cha
 
 ## State and queue
 
-Corpus 469 entries, validation green. Prompts staged for the full line: `PROMPT-GROK-RESEARCH-RUN1` (30 cribs), `PROMPT-CURSOR-RESEARCH-RUN1` (same set, cross-check), `PROMPT-AUTHOR-CHARS` (Claude Code: merge → adjudicate → author). Outstanding: run the three in sequence; Sonnet word-lane audit; TOCFL list swap; sentence-pass PRD later. Memory mirror of this state written to `~/Projects/memory/tsumugu-production-line.md` (+ new root CLAUDE.md pointer) so future sessions start warm.
+Corpus 469 entries, validation green. Prompts staged for the full line: `PROMPT-GROK-RESEARCH-RUN1` (30 cribs), `PROMPT-CURSOR-RESEARCH-RUN1` (same set, cross-check), `PROMPT-AUTHOR-CHARS` (Claude Code: merge → adjudicate → author). Outstanding: run the three in sequence; Sonnet word-lane audit; TOCFL list swap; sentence-pass PRD later. Memory mirror of this state written to (+ new root CLAUDE.md pointer) so future sessions start warm.

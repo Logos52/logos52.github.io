@@ -18,4 +18,4 @@ Verdict: the format is not “a character hosts the news.” It is a think-aloud
 
 Asmongold is how you *write* a minute (pause, restate, if/then, back to the thing). He is not the saint and not the later pundit. Classroom think-aloud is the clean name.
 
-Wiki: [[wiki/Concepts/The Four Things People Stay For|The Four Things People Stay For]]. Instrument: `/Users/n1/Projects/tan/docs/THINK-ALOUD-BRIEF.md`.
+Wiki: [[wiki/Concepts/The Four Things People Stay For|The Four Things People Stay For]]. Instrument: the think-aloud brief.

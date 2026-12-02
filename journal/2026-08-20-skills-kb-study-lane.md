@@ -19,19 +19,13 @@ This is the work list for the lane that opened today. You already have a working
 
 Walk it in order. Each stage is study, then a ruling, then a build only if you said yes. Do not build during study.
 
-Two Grok windows cannot talk. They share this file and `/Users/n1/Projects/llm-knowledge-base/journal/2026-08-21-two-window-board.md`. Orchestrator updates Current + Rulings. Pieces window writes Findings only. You carry messages between windows.
+Two Grok windows cannot talk. They share this file and. Orchestrator updates Current + Rulings. Pieces window writes Findings only. You carry messages between windows.
 
 Source pack for the day (read these, not the internet again):
 
 - This file
-- `/Users/n1/Projects/llm-knowledge-base/journal/2026-08-20-skills-writing-x-research.md`
-- `/Users/n1/Projects/llm-knowledge-base/journal/2026-08-20-writing-normally.md`
-- `/Users/n1/Projects/llm-knowledge-base/journal/2026-08-20-report-intro-paragraph.md`
-- `/Users/n1/Projects/llm-knowledge-base/wiki/Research/Report Intro Paragraph Bank.md`
-- `/Users/n1/.grok/docs/user-guide/08-skills.md`
-- `/Users/n1/Projects/llm-knowledge-base/wiki/Systems/AI & Agentic Systems/LLM Knowledge Systems.md`
 - Karpathy gist (unchanged idea file): https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
-- `/Users/n1/Projects/llm-knowledge-base/wiki/Writing Craft/Opening Doors.md` (the inventory fault)
+- (the inventory fault)
 
 ---
 
@@ -72,7 +66,7 @@ Source pack for the day (read these, not the internet again):
 | Memory | Across sessions | Facts, not craft |
 | Hooks / plugins / MCP | Events and integrations | Later, not this lane |
 
-Locations, in priority: `./.grok/skills/` → repo `.grok/skills/` → `~/.grok/skills/` → Claude/Cursor skill folders. Docs: `/Users/n1/.grok/docs/user-guide/08-skills.md`. Make a new one with `/create-skill`.
+Locations, in priority: a project `.grok/skills/`, then the repo `.grok/skills/`, then the user skill folder, then Claude and Cursor skill folders. The skills chapter of the user guide covers them. Make a new one with `/create-skill`.
 
 **Rule**
 
@@ -84,7 +78,7 @@ Locations, in priority: `./.grok/skills/` → repo `.grok/skills/` → `~/.grok/
 **Do, after the rulings**
 
 - [ ] `grok inspect` and keep a one-page list of what is live
-- [ ] Disable or ignore noise if Claude/Cursor skills are flooding the list (`[compat.claude]` / `[skills] disabled` in `~/.grok/config.toml`)
+- [ ] Disable or ignore noise if Claude/Cursor skills are flooding the list (`[compat.claude]` / `[skills] disabled` in )
 
 ---
 
@@ -101,11 +95,11 @@ One skill, one job. The `description` is the switch. Keep `SKILL.md` lean. Put e
 - [ ] We follow “one job, loud description, lean body, examples on the side”
 - [ ] We do not paste Writing Standards into a skill
 
-### 2b. Candidate: `/how-i-write` (user skill, `~/.grok/skills/`)
+### 2b. Candidate: `/how-i-write` (user skill, )
 
 What people actually run (Hassid, Peter Yang): voice, banned constructions, a few of your own sentences as samples, “use this unless I say otherwise.”
 
-**Study.** `/Users/n1/Projects/llm-knowledge-base/journal/2026-08-20-writing-normally.md`
+**Study.**
 
 **Rule**
 
@@ -128,10 +122,8 @@ The job: first paragraph of a report, brief, or decision note answers the questi
 
 **Study**
 
-- `/Users/n1/Projects/llm-knowledge-base/journal/2026-08-20-report-intro-paragraph.md`
-- `/Users/n1/Projects/llm-knowledge-base/wiki/Research/Report Intro Paragraph Bank.md`
 - Opening Doors, “The inventory”
-- The current first paragraph of `/Users/n1/Projects/llm-knowledge-base/journal/2026-08-20-fable-opus-degradation.md` (the one that answers, then stops)
+- The current first paragraph of (the one that answers, then stops)
 
 **Rule**
 
@@ -224,7 +216,7 @@ This is the piece the second-brain posts have and we still drop.
 
 **Study.** A correction that lives only in yesterday’s chat is gone. Karpathy-shaped vaults keep a rulings file the next run reads first.
 
-You already write journal. The hole is: Grok/Claude starting a report tomorrow without being pointed at `/Users/n1/Projects/llm-knowledge-base/journal/2026-08-20-writing-normally.md` and the report-intro note.
+You already write journal. The hole is: Grok/Claude starting a report tomorrow without being pointed at and the report-intro note.
 
 **Rule**
 
@@ -265,9 +257,9 @@ Done for the day when: you have a written ruling on the writing skill, a written
 
 ## Companion files
 
-- X evidence: `/Users/n1/Projects/llm-knowledge-base/journal/2026-08-20-skills-writing-x-research.md`
-- Speakable prose: `/Users/n1/Projects/llm-knowledge-base/journal/2026-08-20-writing-normally.md`
-- Report intro write-act: `/Users/n1/Projects/llm-knowledge-base/journal/2026-08-20-report-intro-paragraph.md`
-- Report intro bank: `/Users/n1/Projects/llm-knowledge-base/wiki/Research/Report Intro Paragraph Bank.md`
-- Worked example: `/Users/n1/Projects/llm-knowledge-base/journal/2026-08-20-fable-opus-degradation.md`
-- Wiki schema page: `/Users/n1/Projects/llm-knowledge-base/wiki/Systems/AI & Agentic Systems/LLM Knowledge Systems.md`
+- X evidence:
+- Speakable prose:
+- Report intro write-act:
+- Report intro bank:
+- Worked example:
+- Wiki schema page:

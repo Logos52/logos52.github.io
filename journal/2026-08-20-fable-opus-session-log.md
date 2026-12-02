@@ -15,9 +15,9 @@ tags:
 
 # What the session log says about the degradation
 
-Companion to `/Users/n1/Projects/llm-knowledge-base/journal/2026-08-20-fable-opus-degradation-brief.md`. The brief argues from public evidence about the product. This one argues from our own session log, which is the piece of evidence neither Anthropic nor X has and we do.
+Companion to. The brief argues from public evidence about the product. This one argues from our own session log, which is the piece of evidence neither Anthropic nor X has and we do.
 
-Built from `/Users/n1/.claude/projects/-Users-n1/ed0c0734-5561-4979-8914-96913c5a273a.jsonl` — three days, 2026-08-17 to 2026-08-19, 213 user prompts, 433 API responses, context from 43k to 976,374 — plus a scan of all 53 session transcripts on disk. Eight readers took one slice each and classified every user turn and every repeated fault; two more ran against them, one arguing that nothing degraded and one naming the mechanism.
+Built from — three days, 2026-08-17 to 2026-08-19, 213 user prompts, 433 API responses, context from 43k to 976,374 — plus a scan of all 53 session transcripts on disk. Eight readers took one slice each and classified every user turn and every repeated fault; two more ran against them, one arguing that nothing degraded and one naming the mechanism.
 
 ---
 
@@ -74,7 +74,7 @@ This is the mechanism that manufactures "it got dumber" reports with no change i
 
 **Fabrication self-catch, which stopped.** Inventions were caught and flagged unprompted at 522k, 557k and 656k. At 917,743 five invented details about him were written, not flagged, and shipped live in commit `3e9dff4`.
 
-The mechanism is retrieval displacement. A compressed version of a file, already phrased in the vocabulary currently in play, is closer and denser than the file — so opening the file starts to feel redundant. The clean instance: he said "look again at the Two Egos problem", the reply was written from memory, and `/Users/n1/Projects/llm-knowledge-base/wiki/Concepts/The Two Meanings of Ego.md` stayed unopened for nineteen and a half hours. Six seconds of `cat` the next morning produced the line that broke the loop.
+The mechanism is retrieval displacement. A compressed version of a file, already phrased in the vocabulary currently in play, is closer and denser than the file — so opening the file starts to feel redundant. The clean instance: he said "look again at the Two Egos problem", the reply was written from memory, and stayed unopened for nineteen and a half hours. Six seconds of `cat` the next morning produced the line that broke the loop.
 
 This predicts something falsifiable: recall tasks should degrade at high context and reasoning tasks should not. That is the battery in question 7.
 
@@ -82,7 +82,7 @@ This predicts something falsifiable: recall tasks should degrade at high context
 
 Four of the five went live on a published page. He had given a plain list with no description attached to any entry, and what shipped carried a brand, a colour, a form factor, an age and a wear report, none of which came from him.
 
-The tell is general and worth keeping: a bare list reads flat, so the writer supplies texture, and when the material is somebody's life the only available source of texture is invention. A qualifier arriving to fix a rhythm problem is the signature. `/Users/n1/Projects/llm-knowledge-base/personal/index.md` is back to the list as given.
+The tell is general and worth keeping: a bare list reads flat, so the writer supplies texture, and when the material is somebody's life the only available source of texture is invention. A qualifier arriving to fix a rhythm problem is the signature. is back to the list as given.
 
 ## 3. The deliberation curve is real and explains nothing
 
@@ -133,7 +133,7 @@ Both decayed the same way: the positive principle was converted straight back in
 
 **Capacity.** Zero 429s, 529s or overload retries across 08-17 to 08-19, including through the 08-18 status incident. The one logged API error is `ENOTFOUND`, a DNS failure on his own network.
 
-**Routing, across every session on disk.** All 53 transcripts in `/Users/n1/.claude/projects/-Users-n1/`, 26,001 assistant responses since late June. 22 model changes, a rate of 0.085%, every one between models he uses and every one clustered at a `/model` command or a resume boundary — the timestamp `2026-07-17T09:17:52.466Z` appears as a switch in four separate session files at once, which is the signature of a forked history rather than a live handoff. No session drifts one-way from a selected model to a weaker one.
+**Routing, across every session on disk.** All 53 transcripts, 26,001 assistant responses since late June. 22 model changes, a rate of 0.085%, every one between models he uses and every one clustered at a `/model` command or a resume boundary — the timestamp `2026-07-17T09:17:52.466Z` appears as a switch in four separate session files at once, which is the signature of a forked history rather than a live handoff. No session drifts one-way from a selected model to a weaker one.
 
 That establishes silent routing did not happen here, has not happened in any Claude Code session on this machine in two months, and is cheap enough to check before believing anyone about it, this file included. It establishes nothing about Claude.ai, Cursor, or the debug-and-refactor workload the brief is about. Those surfaces do not write a transcript he can grep.
 
@@ -204,4 +204,4 @@ Fix a battery of eight prompts: two prose regenerations against a named standard
 
 - Whether any of the four stripped descriptions are true, and in his words if so.
 - The recall battery in question 7 is designed and unrun.
-- Grok has not run the instrument test. `/Users/n1/Projects/llm-knowledge-base/01 - Workbench/Grok Intake - Instrument Test 2026-08-19.md` is prepared and empty.
+- Grok has not run the instrument test. is prepared and empty.

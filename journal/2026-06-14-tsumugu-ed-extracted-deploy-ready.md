@@ -17,12 +17,12 @@ tags:
 
 ## The move
 
-Pulled the dictionary out of `tsumugu/personal/dictionary` into its own top-level project **`~/Projects/tsumugu-ed`** — aligning the filesystem with the name already used everywhere in the PRDs ("tsumugu-ed corpus"). It deserves separation as the standalone, soon-public thing it is.
+Pulled the dictionary out of `tsumugu/personal/dictionary` into its own top-level project **** — aligning the filesystem with the name already used everywhere in the PRDs ("tsumugu-ed corpus"). It deserves separation as the standalone, soon-public thing it is.
 
 - It was already its own git repo, so history travelled with a plain `mv`. The **big pending commit landed in the move** (Pre-move checkpoint) — everything from the gloss fixes through search + SEO is now committed; working tree clean.
 - **validate green from the new location**; prod scripts (`render_site`, `build_search_index`, `validate`, `gen_helpers`, the `.command`s) are all `__file__`-relative, so they survived untouched.
 - Fixed **15 files** with hardcoded old-path references (incl. `expand.py`'s `ROOT`); remaining references are historical logs (keep the record) and the regenerable `.venv-screens` virtualenv. Auto-memory was clean.
-- **Open:** whether the dictionary's PRDs (still scattered across `~/Projects/` and `~/Projects/tsumugu/`) should also move into `tsumugu-ed` for full self-containment. Their path refs were fixed; relocation is deferred.
+- **Open:** whether the dictionary's PRDs (still scattered across and ) should also move into `tsumugu-ed` for full self-containment. Their path refs were fixed; relocation is deferred.
 
 ## Deploy decisions (for context)
 

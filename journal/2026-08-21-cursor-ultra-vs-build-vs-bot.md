@@ -68,8 +68,8 @@ Hard no for Bot: do not let it ingest into `wiki/` unattended. Drop into `raw/in
 
 Do these in Cursor, Grok 4.6, Ultra meter:
 
-1. Open `/Users/n1/Projects/tsumugu-core`. Run the app’s typecheck/tests. Pick one real UI bug or the next reader feature. Stay in the editor for a week of that repo.
-2. Open `/Users/n1/Projects/tan/app`. Get `Tan.xcodeproj` building. Cursor for Swift; do not move the unsigned PRD into “the model decided.”
+1. Open. Run the app’s typecheck/tests. Pick one real UI bug or the next reader feature. Stay in the editor for a week of that repo.
+2. Open. Get `Tan.xcodeproj` building. Cursor for Swift; do not move the unsigned PRD into “the model decided.”
 3. If the dictionary site still has the frontend repair PRD, do that in Cursor against whatever repo serves the public site — not by regenerating 10k JSON.
 
 Leave Grok Build on: vault, tsumugu-ed authoring, tan *content* pipeline, this study lane.
