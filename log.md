@@ -1086,3 +1086,10 @@ Structural cleanup only — no new doctrine or condensed pages. Wedge deferred D
 - Wiki, journal, and the Lessons learned pages stay as they are on main. Cut pages stay cut. The Red Team row stays off the Notes index.
 - The Map page keeps the collapsible content map, drawn with the October tokens. Folder listings stay hub-first.
 - The replacement stylesheet, shell, and the marker list that blocked this design are deleted. `design-archive/old-design/` is unchanged and still unpublished.
+
+## [2026-12-02] maintenance | Retired site designs deleted
+
+- Wedge retired the earlier site designs on 2 December 2026: Lora and the Living Atlas, Hanken Grotesk and the October design, and the Source Serif stylesheet of 22 November. The record is `decisions/2026-12-02-site-looks-like-ia-writer-support.md`.
+- Deleted: `design-archive/`, `src/styles/ds/`, four style files in `src/styles/` that nothing loaded, the Living Atlas and May refresh decision notes, `PRDs/PRD-Site-Aesthetic-Refresh.md`, and `_archive/PRDs-atlas-quartz-handoff-2026-06/`. They stay in git history.
+- Two entries just above describe designs that are retired: "NDC visual system replaces the old site chrome" (22 November) and "Restore the October site design" (25 November). The site has been built from the NDC export since 28 November; that entry is near the top of this file, and the styles are in `src/styles/ndc/`.
+- The site is meant to look like iA Writer's support site. The typeface for it is Wedge's to decide and is open.

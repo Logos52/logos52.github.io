@@ -28,8 +28,6 @@ export const DOMAIN_LABELS: Record<Domain, string> = {
   gen: 'Generativity',
 };
 
-/** Light/dark hex per domain — kept in sync with src/styles/ds/domains.css (--d-*). Restored toward the
- *  original logos52 graph palette: learning purple · agentic brown · language seal-red · gen blue · focus rose · mind teal. */
 export const DOMAIN_COLORS: Record<Domain, { light: string; dark: string }> = {
   learning: { light: '#7d6097', dark: '#a993c1' },
   agentic: { light: '#926a46', dark: '#bf9d74' },
