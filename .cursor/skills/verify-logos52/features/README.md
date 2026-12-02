@@ -34,7 +34,7 @@ These routes are not their own features:
 - `/projects/digital-gardeners/` (`src/pages/projects/digital-gardeners/`).
 - The binder (`public/projects/tsumugu-story/binder/`) is a separate tool. The mapped board control is the Story Board feature. The student switcher stays on the Tsumugu Story feature.
 
-The linked graph (`src/components/LinkedGraph.astro`) is a section on Home (`svg#hmap`, a 44-page subset) and on Explainers (`svg#hmap` at laptop width, `svg#hmapn` under `45.98rem`). It is not a `/graph/` page. `FlatGraph.astro` is not on either page.
+The home Explainers figure is `src/components/HomeMap.astro` (`svg#hmap`, the dots stored in `src/data/home-hmap.json`). The linked graph (`src/components/LinkedGraph.astro`) is on Explainers (`svg#hmap` at laptop width, `svg#hmapn` under `45.98rem`). It is not a `/graph/` page. `FlatGraph.astro` is not on either page.
 
 `/organic-graph` is registered only when `ORGANIC_GRAPH` is `1` or `true` (`src/organic-graph/flag.ts`). A normal build does not serve it.
 

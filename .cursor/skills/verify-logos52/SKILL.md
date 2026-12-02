@@ -89,7 +89,7 @@ Home (`src/pages/index.astro`):
 
 - `div#page-home`. `a.wordmark` text `Logos52`. The lede is `#intro`.
 - `section#work` `h1` `Projects`, `section#journal` `h1` `Journal`, `section#explainers` `h1` `Explainers`, and `h1` `Top of mind`.
-- The Explainers column includes `figure.home-map` `svg#hmap.diagram` (`LinkedGraph`) and `div.pages` (`src/data/home-pages.html`). Nodes are `a.node` with `href` from `slugToUrl`. A click opens that note.
+- The Explainers column includes `figure.home-map` `svg#hmap.diagram` (`HomeMap`, the stored picture in `src/data/home-hmap.json`) and `div.pages` (`src/data/home-pages.html`). Nodes are `a.node` with `href` from `slugToUrl`. A click opens that note. The svg `aria-label` says `The N most linked of M wiki pages, as a graph coloured by section`. Hover shows `g#hmap-tip`. Explainers draws its own graph with `LinkedGraph`.
 
 Article (`src/pages/[...slug].astro` → `src/layouts/Note.astro`):
 
