@@ -1,5 +1,6 @@
 ---
-title: "Dictionary site: Paper & Ink reskin, analytics hooks, English-only lock, and a properly-built search facet"
+title: "Dictionary site: Paper & Ink reskin, analytics hooks, English-only lock"
+thread: "Wiki and site"
 type: journal
 created: 2026-06-19
 updated: 2026-06-19

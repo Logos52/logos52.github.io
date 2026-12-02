@@ -1,5 +1,6 @@
 ---
 title: "Usable intelligence — Sonnet 5 vs Opus 4.8"
+thread: "Models and agents"
 type: journal
 status: draft
 created: 2026-07-01

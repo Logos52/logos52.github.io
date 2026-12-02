@@ -1,5 +1,6 @@
 ---
 title: "Intro QA cut: five tests, a script, on-ramp off the battery"
+thread: "Other"
 description: "The nineteen-test intro battery is cut to five judgment tests plus a fail-closed script. Who-cares and transition stay. On-ramp is killed as a test because it fights who-cares. Costumes of the epigram fold into pillow. The owner's eye remains the quality gate."
 type: journal
 status: published

@@ -1,5 +1,6 @@
 ---
 title: "Xingye your turn always texts"
+thread: "Other"
 description: "Xingye texts as a friend from her day. A deck of files is not in the send path. Empty files cannot affect her because she does not open them."
 type: journal
 status: current
@@ -21,10 +22,10 @@ On 2026-08-28, 後台 sent `your turn` at 15:43 and again at 21:23 Taipei. Xingy
 
 The first rewrite deleted 「沒東西就安靜」 and still told her to read today.md on a wake, then fall back if the files were empty. That is still a deck. This pass takes the files out of the send path. She does not open them to decide whether or what to send. quiet / pause remains the only initiated silence.
 
-This Mac cannot write the Grok Bot description field. Paste `/Users/n1/Research/backup/grok-bot/xingye/PASTE-INSTRUCTIONS.txt` into 星野遙香 → Bot actions → Instructions.
+This Mac cannot write the Grok Bot description field. Paste into 星野遙香 → Bot actions → Instructions.
 
 Falsify: the next your turn after the paste produces no text to 沈文, and pause is not set.
 
-Paste: `/Users/n1/Research/backup/grok-bot/xingye/PASTE-INSTRUCTIONS.txt`
-Plan: `/Users/n1/Research/backup/grok-bot/xingye/PLAN-XINGYE.md`
-Catalog: `/Users/n1/Research/backup/grok-bot/xingye/ATTEMPT-CATALOG.md`
+Paste:
+Plan:
+Catalog:

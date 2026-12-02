@@ -1,5 +1,6 @@
 ---
 title: "SpaceX IPO — stock craze, 5-10 year vision, Moon base, robots, orbital AI"
+thread: "Other"
 type: journal
 created: 2026-06-12
 updated: 2026-06-12

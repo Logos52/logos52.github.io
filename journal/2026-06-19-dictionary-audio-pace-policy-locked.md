@@ -1,5 +1,6 @@
 ---
 title: "Dictionary audio pace: regenerate the fast clips, don't stretch them"
+thread: "Other"
 type: journal
 created: 2026-06-19
 updated: 2026-06-19

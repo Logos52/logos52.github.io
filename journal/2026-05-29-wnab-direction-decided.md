@@ -1,5 +1,6 @@
 ---
 title: "wnab — direction decided (session log)"
+thread: "Other"
 type: journal
 created: 2026-05-29
 updated: 2026-05-29
@@ -47,7 +48,7 @@ Follow `wnab/docs/BUILD-AND-CARVE.md`: build the fork, smoke-test envelope budge
 
 ## Build progress — 2026-05-29 (same session)
 
-Forked actualbudget/actual → `~/Projects/wnab-app` (branch `wnab`), running locally, serverless. Shipped & verified live (Claude drives the browser via Claude-in-Chrome — reload/DOM/console — so no manual screenshots):
+Forked actualbudget/actual → (branch `wnab`), running locally, serverless. Shipped & verified live (Claude drives the browser via Claude-in-Chrome — reload/DOM/console — so no manual screenshots):
 
 - **Warm theme v2** — palette-level shift (navy→cream/ink, purple→teal); green/red kept functional.
 - **Typography** — Source Serif 4 (text) + Fira Code (numbers) = full vault aesthetic.
@@ -90,7 +91,7 @@ Next (focused): surface auto-assign as a prominent YNAB-style button near Ready-
 
 ## End-of-day summary — 2026-05-29
 
-Started the day choosing a budgeting app; ended having **built one**: **wnab**, a custom YNAB-style app forked from Actual Budget (`~/Projects/wnab-app`, branch `wnab`, github.com/Logos52/wnab). Serverless, local-first, private.
+Started the day choosing a budgeting app; ended having **built one**: **wnab**, a custom YNAB-style app forked from Actual Budget (branch `wnab`, github.com/Logos52/wnab). Serverless, local-first, private.
 
 **Shipped & verified live (11 commits):** playful-but-cool theme (light/white + indigo + coral, Nunito rounded font, Fira Code numbers), YNAB Assigned/Activity/Available columns, green/grey Available pills, green/red Ready-to-Assign banner, white sidebar w/ indigo active nav, breathing room, state-aware coaching nudges, and **targets-based auto-assign enabled** (Actual's goal-templates engine).
 
@@ -101,7 +102,7 @@ Started the day choosing a budgeting app; ended having **built one**: **wnab**, 
 ## Session — 2026-05-29 (folder consolidation + launch model question)
 
 ### Done (Cowork)
-- **Folder consolidation.** The two-folder layout was an inconsistency: `wnab/docs/BUILD-AND-CARVE.md` told the build to `git clone … wnab-app`, contradicting SPIKE.md's "repo lives at ~/Projects/wnab." Resolved → **one folder `~/Projects/wnab`** (was `wnab-app`), matching the GitHub repo `Logos52/wnab`. The old recon/scaffold `wnab` folder (no git remote) was **deleted** after salvaging its two unique docs (SPIKE.md, BUILD-AND-CARVE.md) into `wnab/docs/`. GitHub repo name unchanged — it was always `wnab`.
+- **Folder consolidation.** The two-folder layout was an inconsistency: `wnab/docs/BUILD-AND-CARVE.md` told the build to `git clone … wnab-app`, contradicting SPIKE.md's "repo lives at " Resolved → **one folder ** (was `wnab-app`), matching the GitHub repo `Logos52/wnab`. The old recon/scaffold `wnab` folder (no git remote) was **deleted** after salvaging its two unique docs (SPIKE.md, BUILD-AND-CARVE.md) into `wnab/docs/`. GitHub repo name unchanged — it was always `wnab`.
 - **Defensive `.gitignore`** backstop added to the public repo (root-anchored `.env*`, `/*.qfx`, `/*.ofx`, `/finances*`, `/secrets*`).
 - **Claude Code ↔ Cowork handoff convention** written into `wnab/AGENTS.md` (read by both via CLAUDE.md): end sessions clean (commit+push, no stale `index.lock`), decisions → vault journal, code → repo; CC = in-repo execution, Cowork = PRD/review/coherence. Prompted by interrupted CC sessions leaving stale `.git/index.lock` in both wnab and the vault.
 - KB committed locally (42 files) and wnab consolidation committed locally — **both unpushed** (sandbox has no git creds; push from machine).

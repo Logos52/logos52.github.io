@@ -1,5 +1,6 @@
 ---
 title: "East Asian Exams - The Arms Race: the page"
+thread: "Worldviews"
 type: journal
 status: active
 created: 2026-09-16

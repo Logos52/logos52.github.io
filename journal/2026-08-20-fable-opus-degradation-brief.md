@@ -1,5 +1,6 @@
 ---
 title: "Fable 5 and Opus got dumber — brief for confronting Claude"
+thread: "Models and agents"
 type: decision
 status: current
 created: 2026-08-20

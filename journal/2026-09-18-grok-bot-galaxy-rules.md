@@ -1,5 +1,6 @@
 ---
 title: "Grok Bot Galaxy: the rules on one page"
+thread: "Models and agents"
 description: "Grok Bot Galaxy was the three-day livestream in September 2026 where the maker of Grok Bot built a company on camera with bots. Its advice comes down to a short set of rules: one job for each bot, a person approving what leaves the account, coding agents that write the code while a person merges, cheap clocks, and reports with a date and a source on every figure."
 type: journal
 status: active

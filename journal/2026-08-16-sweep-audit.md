@@ -1,5 +1,6 @@
 ---
 title: "Sweep audit — silence is not a veto"
+thread: "Other"
 type: journal
 status: active
 created: 2026-08-16
@@ -12,7 +13,7 @@ tags:
 
 # Sweep audit — silence is not a veto
 
-Grok audited Claude's 2026-08-16 divergence sweep (`HANDOFF-GROK-SWEEP-AUDIT.md`). Artifact: `/Users/n1/Projects/llm-knowledge-base/01 - Workbench/basic-logic-intake/AUDIT-SWEEP-FINDINGS.md`.
+Grok audited Claude's 2026-08-16 divergence sweep (`HANDOFF-GROK-SWEEP-AUDIT.md`). Artifact: the sweep findings.
 
 **Decided, in the audit.** The sweep is honest where a stated position meets a contradicting sentence. It manufactures findings where he was silent. Women's Suffrage graded "wrong page entirely" because the franchise answer that day was about immigrants is the confirmed specimen written down — he kept the page, dropped Women in Policing by name, and said most of these opinions are views he shares. The descent contradiction (`Indictment` ¶2 vs `White Guilt` "heirs who did nothing to earn it") holds and is what a real finding looks like. So does Disparity listing culture among the defeated defenses and closing "the question is open."
 

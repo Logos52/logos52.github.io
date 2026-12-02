@@ -1,5 +1,6 @@
 ---
 title: "Grok writes"
+thread: "Models and agents"
 type: journal
 status: current
 created: 2026-09-01

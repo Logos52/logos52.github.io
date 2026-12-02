@@ -1,5 +1,6 @@
 ---
 title: "Artifacts of Record"
+thread: "Other"
 description: "The compaction ruling on the Tsumugu Podcast (Gaming) voice work: ~1.5 GB of takes, caches, and audition banks deleted today, with this entry as the surviving record of the method those rounds bought — machine as ranker, ear as judge, diversity built by mechanism, selection applied identity-first — and a map of where every ruling lives."
 type: journal
 status: published

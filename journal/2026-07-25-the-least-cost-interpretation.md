@@ -1,5 +1,6 @@
 ---
 title: "The Least-Cost Interpretation"
+thread: "Other"
 description: "Why revision orders kept coming back as the same work in new words, and the three-lever protocol that breaks the spiral."
 aliases:
   - journal/following-directions
@@ -31,4 +32,4 @@ The tell that the spiral has started is the rewording itself: the second time th
 
 The gate charges a toll: every edit to an authoring file, including a one-character fix, now costs a gate note first. We accept the toll because the free alternative was tested and failed — advisory reminders habituated to zero within one session. The flip condition: if gate notes decay into boilerplate that passes the check while retrofits return, the mechanical lever has failed, and enforcement falls back to the two human levers, which do not decay because they read the work rather than the ritual.
 
-The goal is commands followed the first time. What changed today is that this stopped being a hope and became checkable: the deletion list is stated before the work, the gate note exists before the edit, and one question catches the failure before it costs a reading. The model-side rule is recorded in Claude's standing memory as `redo-means-dead-by-default`; the gate lives at `~/.claude/hooks/gate-authoring-direction.sh`; the law it enforces is the Direction Gate in the workspace operating instructions.
+The goal is commands followed the first time. What changed today is that this stopped being a hope and became checkable: the deletion list is stated before the work, the gate note exists before the edit, and one question catches the failure before it costs a reading. The model-side rule is recorded in Claude's standing memory as `redo-means-dead-by-default`; the gate lives at; the law it enforces is the Direction Gate in the workspace operating instructions.

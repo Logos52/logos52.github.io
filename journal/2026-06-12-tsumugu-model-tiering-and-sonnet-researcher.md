@@ -1,5 +1,6 @@
 ---
 title: "Tsumugu production: model tiering tested — Sonnet-as-researcher path logged"
+thread: "Tsumugu"
 type: journal
 created: 2026-06-12
 updated: 2026-06-12

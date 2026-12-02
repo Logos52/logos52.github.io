@@ -13,6 +13,7 @@ export type JournalEntry = {
   title: string;
   summary: string;
   href: string;
+  thread: string;
 };
 
 function isDatedJournalEntry(id: string): boolean {
@@ -28,12 +29,14 @@ export function journalEntriesFromNotes(
     .map((n) => {
       const m = n.id.match(DATED)!;
       const date = m[1];
+      const thread = typeof n.data.thread === 'string' ? n.data.thread : '';
       return {
         slug: n.id,
         date,
         title: deriveTitle(n.data, n.id, n.body),
         summary: deriveSummary(n.data, n.body ?? ''),
         href: slugToUrl(n.id),
+        thread,
       };
     })
     .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));

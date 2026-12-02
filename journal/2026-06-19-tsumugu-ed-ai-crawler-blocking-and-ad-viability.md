@@ -1,5 +1,6 @@
 ---
 title: "tsumugu-ed.com: traffic was ~99% bots, ads ruled out, AI training crawlers blocked"
+thread: "Tsumugu"
 type: journal
 created: 2026-06-19
 updated: 2026-06-19

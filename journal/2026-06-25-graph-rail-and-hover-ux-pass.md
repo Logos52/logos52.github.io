@@ -1,5 +1,6 @@
 ---
 title: "Graph rail, hover UX, and index graph polish"
+thread: "Other"
 type: journal
 created: 2026-06-25
 updated: 2026-06-25

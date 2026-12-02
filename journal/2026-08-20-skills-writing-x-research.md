@@ -1,5 +1,6 @@
 ---
 title: "X research: skills, AI writing, intros, knowledge bases"
+thread: "Writing"
 type: journal
 status: current
 created: 2026-08-20
@@ -23,13 +24,13 @@ The same advice shows up over and over, mostly from Claude users. Grok’s own d
 
 One skill, one job. The description is the switch that turns it on. Keep `SKILL.md` short. Put examples, templates, and long notes in other files the skill can open when it needs them. ([@monami_ai01](https://x.com/monami_ai01/status/2089986646448234831), 19 Aug; same pattern in Anthropic’s skill format.)
 
-How you run it: say the task in normal language and hope the description matches, or type `/name`. Grok does both. From `/Users/n1/.grok/docs/user-guide/08-skills.md`: it reads `description` and `when-to-use`, then loads the body. Set `disable-model-invocation: true` if you only want the slash command.
+How you run it: say the task in normal language and hope the description matches, or type `/name`. Grok does both. From: it reads `description` and `when-to-use`, then loads the body. Set `disable-model-invocation: true` if you only want the slash command.
 
 How many to keep: start with official plus three to five of your own. People who live in this say a working set of about 8–12. Add one when you hit a job the current set cannot do. ([@sdhilip](https://x.com/sdhilip/status/2072334422414876957): “My setup used to be 3 skills. Now it's 7. Each one earned its spot.”)
 
 Safety: treat a skill like code. Read `SKILL.md` and any scripts before you install a stranger’s pack. Community folders of “26 free skills” are marketing. Official Anthropic examples and the open Agent Skills spec are the clean starting point.
 
-Grok-specific: skills live in `~/.grok/skills/` (every project) or `<repo>/.grok/skills/` (this repo). Grok also reads Claude and Cursor skill folders. `/create-skill` walks you through a new one. `grok inspect` lists what it can see.
+Grok-specific: skills live in (every project) or `<repo>/.grok/skills/` (this repo). Grok also reads Claude and Cursor skill folders. `/create-skill` walks you through a new one. `grok inspect` lists what it can see.
 
 ## 2. How people use AI for writing
 
@@ -95,11 +96,11 @@ You do not need a pack of 26 downloaded skills.
 
 You already have, on this machine:
 
-- Always on: repo `AGENTS.md`, `~/.grok` rules, Writing Standards.
+- Always on: repo `AGENTS.md`, rules, Writing Standards.
 - On demand: skills (slash or auto), plan mode, subagents, workflows, memory, hooks, plugins, MCP. List them with `grok inspect`.
 - Build a new one with `/create-skill`.
 
-The X consensus that matches this morning: one thin skill for a job you keep repeating, description loud enough that it actually loads, examples in a side file, facts in the vault. For intros, the skill would be the write-act in `/Users/n1/Projects/llm-knowledge-base/journal/2026-08-20-report-intro-paragraph.md` — not another battery.
+The X consensus that matches this morning: one thin skill for a job you keep repeating, description loud enough that it actually loads, examples in a side file, facts in the vault. For intros, the skill would be the write-act in — not another battery.
 
 A `/How-I-write` skill with your voice and the “would I say this” test is what people like Hassid and Yang actually run. A 40-rule writing-standards skill is what people install and then ignore.
 
@@ -116,4 +117,3 @@ A `/How-I-write` skill with your voice and the “would I say this” test is wh
 - https://x.com/sharyph_/status/2088932531198640415
 - https://x.com/coreyganim/status/2040842449384276268
 - https://x.com/EXM7777/status/2089821662967636059
-- `/Users/n1/.grok/docs/user-guide/08-skills.md`

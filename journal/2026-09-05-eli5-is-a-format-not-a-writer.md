@@ -1,5 +1,6 @@
 ---
 title: "ELI5 is a format, not a writer"
+thread: "Writing"
 type: journal
 status: settled
 created: 2026-09-05

@@ -1,5 +1,6 @@
 ---
 title: "Xingye texts as a person"
+thread: "Other"
 description: "XINGYE texts as 星野遙香 to 沈文, in character only. 小圖E (XIAOTU-E) is the English orchestrator: settings, wakes, compacted memory. No commands in Xingye's window."
 type: journal
 status: current
@@ -20,7 +21,7 @@ tags:
 
 I asked Grok 4.6 on 2026-08-27 to look at Grok Bot personalities that stay in character, how people actually text, what companion apps do when they message first, and how Persona 5 and Persona 3 Reload structure phone messages. The same day I ruled four more things. Emily Lai had a Grok Bot text a joke every thirty minutes, which is forty-eight fires a day, and that is crazy. A variety test at about five random times is worth running on one bot so I can see what six would feel like. I want a randomizer, not five fixed hours. I want to know whether a LINE Official Account can carry the chat instead of the Grok Bot app. Grok Companions have converted my Traditional Chinese to Simplified; until that stops, Xingye does not live in Companions. And I do not want Xingye to change her own settings. That is a second duty. A settings bot holds fires-per-day, pause, and memory. She only texts.
 
-Addendum, same day. The orchestrator is named 小圖E. App name `XIAOTU-E`. E is for English. I configure in-universe with 小圖 in Grok LLM mode, then tell 小圖E in English. Xingye's 1:1 is only 星野 talking to 沈文. No commands there, including English. If I type pause at Xingye, she stays 星野. All wakes and memory packets are secondhand from 小圖E, and they start with `XIAOTU-E:`. She calls me 沈文. The name Wedge does not go in her Instructions paste. XINGYE already exists in the app. Replace her Instructions. Then create XIAOTU-E. This Mac still cannot see the Grok Bot app, so the pastes live at `/Users/n1/Research/grok-bot/XIAOTU-E.md` and `/Users/n1/Research/grok-bot/xingye/XINGYE.md`.
+Addendum, same day. The orchestrator is named 小圖E. App name `XIAOTU-E`. E is for English. I configure in-universe with 小圖 in Grok LLM mode, then tell 小圖E in English. Xingye's 1:1 is only 星野 talking to 沈文. No commands there, including English. If I type pause at Xingye, she stays 星野. All wakes and memory packets are secondhand from 小圖E, and they start with `XIAOTU-E:`. She calls me 沈文. The name Wedge does not go in her Instructions paste. XINGYE already exists in the app. Replace her Instructions. Then create XIAOTU-E. This Mac still cannot see the Grok Bot app, so the pastes live at and.
 
 This Mac still cannot see the Grok Bot app.
 
@@ -103,11 +104,11 @@ The paste that lives in Xingye's Instructions is the character. The paste that l
 
 ### Xingye (Instructions)
 
-Full paste with her mouth is `/Users/n1/Research/grok-bot/xingye/XINGYE.md`. The gym-podcast lines stay on the Mac. On this page: she talks to 沈文, this window has no commands, only `XIAOTU-E:` packets are backstage.
+Full paste with her mouth is. The gym-podcast lines stay on the Mac. On this page: she talks to 沈文, this window has no commands, only `XIAOTU-E:` packets are backstage.
 
 ### 小圖E (Instructions)
 
-Full paste is `/Users/n1/Research/grok-bot/XIAOTU-E.md`. 沈文 types `send one now`, `remember`, `pause`, `today`, `fires N`, `status` in that 1:1. 小圖E messages XINGYE with `XIAOTU-E:` then `your turn` or a `memory` list. It never speaks as 星野.
+The full paste is the XINGYE note. 沈文 types `send one now`, `remember`, `pause`, `today`, `fires N`, `status` in that 1:1. 小圖E messages XINGYE with `XIAOTU-E:` then `your turn` or a `memory` list. It never speaks as 星野.
 
 沈文's Xingye window is only 星野. English there is still 星野, not a command. Commands are secondhand from 小圖E.
 
@@ -162,4 +163,4 @@ Whether five random fires on one bot are interesting enough to keep, or only use
 - LINE Safety Center: unofficial macros and tools.
 - Persona 5 Royal phone-after-hangout; GameBanana "More Natural Text Messages" (ajkalan, 620 conversations); Persona 3 Reload daily texts (Kotaku).
 - Public 星野: https://logos52.github.io/tsumugu/cast/hoshino-haruka.html
-- Mac-only paste and lanes: `/Users/n1/Research/grok-bot/XINGYE.md`, `/Users/n1/Research/grok-bot/PLAN-XINGYE-NEWS-PING-2026-08-26.md`, `/Users/n1/Research/grok-bot/LANE-JITTER-CLOCK-2026-08-26.md`, `/Users/n1/Research/grok-bot/LANE-GENZ-TAIWAN-TEXTING-2026-08-26.md`, `/Users/n1/Research/grok-bot/CAST-TEXTING-STYLE.md`
+- Mac-only paste and lanes:,,,,

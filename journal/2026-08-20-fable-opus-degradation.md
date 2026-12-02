@@ -1,5 +1,6 @@
 ---
 title: "What is actually going on with Fable and Opus"
+thread: "Models and agents"
 type: decision
 status: current
 created: 2026-08-20
@@ -20,7 +21,7 @@ Fable shipped in June and for a few days it was excellent. Then Anthropic starte
 
 We did not find Anthropic swapping the model files for dumber copies. When Fable actually runs, the bench that re-tested it looked like launch. In your Claude Code transcripts, the model that answered was the one you picked, at maximum effort.
 
-That's 64 Claude Code sessions on this machine, 28,470 replies, every recorded effort setting at xhigh, plus 71,993 replies from helper models. We only have transcripts for Claude Code — not Claude.ai, Cursor, or Cowork. Earlier notes: `/Users/n1/Projects/llm-knowledge-base/journal/2026-08-20-fable-opus-degradation-brief.md` and `/Users/n1/Projects/llm-knowledge-base/journal/2026-08-20-fable-opus-session-log.md`.
+That's 64 Claude Code sessions on this machine, 28,470 replies, every recorded effort setting at xhigh, plus 71,993 replies from helper models. We only have transcripts for Claude Code — not Claude.ai, Cursor, or Cowork. Earlier notes: and.
 
 ## The comparison, named
 
@@ -189,4 +190,4 @@ The brief's questions for Anthropic still stand, with two updates from this audi
 - https://x.com/bcherny/status/2088021539883208958
 - https://x.com/aienginerd/status/2081344436177379662
 - https://status.claude.com/incidents/q7txxvbsftgq
-- Local: 64 parent jsonl under `/Users/n1/.claude/projects/`, session `ed0c0734-5561-4979-8914-96913c5a273a` (17–19 Aug), session `d425cb0a-ac7d-4edb-ad26-58be76035ccf` (Fable rate-limit then `/model` Opus 5, 17 Aug)
+- Local: 64 parent jsonl, session `ed0c0734-5561-4979-8914-96913c5a273a` (17–19 Aug), session `d425cb0a-ac7d-4edb-ad26-58be76035ccf` (Fable rate-limit then `/model` Opus 5, 17 Aug)

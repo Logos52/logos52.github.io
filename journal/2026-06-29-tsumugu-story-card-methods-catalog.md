@@ -1,4 +1,5 @@
 ---
+thread: "Tsumugu"
 date: 2026-06-29
 tags: [tsumugu, tsumugu-ed, story-cards, methods, method-of-loci, ics, outlier, decision]
 ---

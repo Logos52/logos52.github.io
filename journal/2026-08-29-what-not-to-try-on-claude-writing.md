@@ -1,5 +1,6 @@
 ---
 title: "What not to try on Claude's writing"
+thread: "Models and agents"
 type: journal
 status: current
 created: 2026-08-29
@@ -88,13 +89,13 @@ Three kinds of move held here, each once. A change of what Claude writes from: t
 
 ## Sources
 
-- The packet: `/Users/n1/Projects/llm-knowledge-base/01 - Workbench/PACKET-claude-writing-public-record-2026-08-29.md`
-- The local record, 218 instances: `/Users/n1/Projects/llm-knowledge-base/journal/2026-08-22-the-context-problem.md`
-- The attempt catalog for this fault: `/Users/n1/Projects/llm-knowledge-base/wiki/Research/ATTEMPT-CATALOG-context-problem.md`
-- The outside research on assumed knowledge: `/Users/n1/Projects/llm-knowledge-base/wiki/Research/Context Problem Research Bank.md`
-- Why a ban list loops: `/Users/n1/Projects/llm-knowledge-base/wiki/Systems/AI & Agentic Systems/The Prohibition Loop.md`
-- The blind board of 2026-08-22: `/Users/n1/Projects/llm-knowledge-base/01 - Workbench/label-abc-2026-08-22/board.html`
-- The long session and its recall decay: `/Users/n1/Projects/llm-knowledge-base/journal/2026-08-20-fable-opus-degradation.md`
+- The packet:
+- The local record, 218 instances:
+- The attempt catalog for this fault:
+- The outside research on assumed knowledge:
+- Why a ban list loops:
+- The blind board of 2026-08-22:
+- The long session and its recall decay:
 - GitHub issue 77136: `https://github.com/anthropics/claude-code/issues/77136`
 - Public output styles and their human-only mannerism list: `https://github.com/smixs/awesome-claude-output-styles/blob/main/docs/claudisms-2026.md`
 - Concise as a bandage, 2026-08-20: `https://x.com/bcherny/status/2090301263871463669`

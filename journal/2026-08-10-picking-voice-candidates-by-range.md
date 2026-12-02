@@ -1,5 +1,6 @@
 ---
 title: "Picking Voice Candidates by Range"
+thread: "Writing"
 description: "Wedge's methodology for selecting TTS reference-voice candidates: fresh model-direct generation, ear-picks that carry melodic range, fixed seed, accrete to ten seconds."
 type: journal
 status: settled

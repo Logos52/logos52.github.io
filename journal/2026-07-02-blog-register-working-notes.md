@@ -1,4 +1,5 @@
 ---
+thread: "Other"
 date: 2026-07-02
 tags: [writing, writing-standards, voice, blog, decision]
 ---

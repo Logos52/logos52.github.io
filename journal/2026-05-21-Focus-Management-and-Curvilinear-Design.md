@@ -1,4 +1,13 @@
-# 2026-05-21 — Focus Management and Curvilinear Design
+---
+title: "Focus Management and Curvilinear Design"
+type: journal
+status: current
+created: 2026-05-21
+updated: 2026-05-21
+thread: "Other"
+---
+
+# Focus Management and Curvilinear Design
 
 The two pages I finished today — *Focus Management: Training the Return Mechanism* and *Social Media - Curvilinear Design & the Theft of Time* — are more tightly connected than I initially realized.
 

@@ -32,6 +32,7 @@ const noteFrontmatter = z
     draft: z.boolean().optional(),
     aliases: looseStringList,
     description: z.string().optional(),
+    thread: z.string().optional(),
     domain: z
       .enum(['ai', 'learning', 'self', 'world', 'craft', 'agentic', 'language', 'focus', 'mind', 'gen'])
       .optional(),

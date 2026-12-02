@@ -1,5 +1,6 @@
 ---
 title: "Possible Paths: Self-Updating Wiki and LLM-Wiki Integration"
+thread: "Wiki and site"
 description: "Exploratory thinking on evolving the current synthesis pipeline and wiki toward more compounding, self-maintaining knowledge base patterns inspired by Karpathy's LLM Wiki and related agent skill implementations."
 type: journal-entry
 created: 2026-05-23

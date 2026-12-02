@@ -1,5 +1,6 @@
 ---
 title: "A/B/C writing test: Fable takes all three"
+thread: "Models and agents"
 type: journal
 created: 2026-08-13
 updated: 2026-08-13

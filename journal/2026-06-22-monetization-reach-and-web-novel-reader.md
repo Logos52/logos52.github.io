@@ -1,4 +1,5 @@
 ---
+thread: "Language study"
 date: 2026-06-22
 tags: [tsumugu, monetization, reach, reader, web-novels, han-viet, vietphrase, japanese, korean, copyright, decision, strategy]
 ---

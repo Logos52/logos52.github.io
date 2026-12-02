@@ -1,5 +1,6 @@
 ---
 title: "Tesla Deep Dive — Stock, Optimus robots, Robotaxi, AI and Future Vision"
+thread: "Other"
 type: journal
 created: 2026-06-17
 updated: 2026-06-17

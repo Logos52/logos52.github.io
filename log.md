@@ -10,6 +10,11 @@ tags:
 
 Append-only operational history. Entries should start with `## [YYYY-MM-DD] operation | Title`.
 
+## [2026-12-02] compile | Official designs, journal wired to the vault
+
+- The December design export is the spec. `design/ndc-export/DESIGN-LANGUAGE.md` is that export's design note. The root vault `CLAUDE.md` stays the writing instruction set; the export's `CLAUDE.md` and `tools/copy-lint.mjs` were already the same text.
+- Journal: twelve October and November entries written from the commit record, titles cut the way the journal page already showed them, and a `thread` tag on each dated entry. AI news rows link to the maker's announcement. The seven Worldviews group hubs are dated 11 November, the day they were added.
+
 ## [2026-11-28] compile | NDC redesign becomes the site
 
 - The NDC export is the page design. Wiki, journal, and project notes pour into its templates.
@@ -97,7 +102,7 @@ Append-only operational history. Entries should start with `## [YYYY-MM-DD] oper
 
 ## [2026-09-01] lint | Wiki health check after Grok Bot guides ingest
 
-- Report: `/Users/n1/Projects/llm-knowledge-base/01 - Workbench/GPT - 2026-09-01 Wiki Health Check.md` (gitignored workbench).
+- Report: (gitignored workbench).
 - 370 wiki pages. Grok Bot cluster has Sources. 29 pages elsewhere still lack a Sources heading (banks, some condensed, some hubs) — flagged, not repaired.
 - Cluster wikilink misses were table-pipe false positives. Killed per-helper-computer claim stays dead on operating pages; first-party playbook language is named as the contradiction.
 - Condensed stays `draft: true`. Home page not edited. Field not created in the product.
@@ -129,15 +134,15 @@ Append-only operational history. Entries should start with `## [YYYY-MM-DD] oper
 
 - Remaining Grok seat-pick terms: permission modes, MCP config, dashboard vs `/agents`, `/goal`, `/fork`, `/deep-research`, `/workflow` vs `/workflows`, MCP tunnels.
 - Collisions: Grok `/goal` vs Cursor `/goal`; `/agents` vs `/dashboard` vs `/resume` vs `/workflows`.
-- Claude-side skill: symlink `~/.claude/skills/agent-glossary` → `~/.grok/skills/agent-glossary`. Vault copies under `.claude/skills/` and `.grok/skills/`.
+- Claude-side skill: symlink →. Vault copies under `.claude/skills/` and `.grok/skills/`.
 - Audit reminder: Tasks.md 📅 2026-09-28. Still not a live Managed Agents seat.
 
 ## [2026-08-28] compile | glossary expansions
 
-- Grok Build grain from `~/.grok/docs/user-guide/`; Codex CLI vs cloud; Copilot cloud agent (rename); Devin surfaces; surface/harness/hands diagram; split rule; `next-audit: 2026-09-28`.
-- Wrong-door log: `/Users/n1/Projects/llm-knowledge-base/wiki/Systems/AI & Agentic Systems/Agent Wrong-Door Log.md`
-- Skill (pointer only): `/Users/n1/.grok/skills/agent-glossary/SKILL.md` — `/agent-glossary`
-- Session start: vault `AGENTS.md`; n1 `~/.grok/AGENTS.md`
+- Grok Build grain from; Codex CLI vs cloud; Copilot cloud agent (rename); Devin surfaces; surface/harness/hands diagram; split rule; `next-audit: 2026-09-28`.
+- Wrong-door log:
+- Skill (pointer only): `/agent-glossary`
+- Session start: vault `AGENTS.md`; n1
 - How to Use the Claude Tools: Agent SDK + Managed Agents as doors, not a live seat.
 - Did not split Managed Agents / Cloud Agents into own pages (desk does not run them). Did not add Active Questions (cap 5).
 
@@ -149,15 +154,15 @@ Append-only operational history. Entries should start with `## [YYYY-MM-DD] oper
 
 ## [2026-08-22] compile | Context Problem wiki page and Claude generator handoff
 
-- Wiki: `/Users/n1/Projects/llm-knowledge-base/wiki/Writing Craft/The Context Problem.md`
-- Handoff for Claude: `/Users/n1/Projects/llm-knowledge-base/01 - Workbench/HANDOFF-Claude-context-generator-2026-08-22.md`
+- Wiki:
+- Handoff for Claude:
 - Sister links on The Prohibition Loop and Opening Doors.
 - Attempt catalog updated. Generator file itself not written.
 
 ## [2026-08-22] research | Context problem — outside lane
 
-- Bank: `/Users/n1/Projects/llm-knowledge-base/wiki/Research/Context Problem Research Bank.md`
-- Attempt catalog: `/Users/n1/Projects/llm-knowledge-base/wiki/Research/ATTEMPT-CATALOG-context-problem.md`
+- Bank:
+- Attempt catalog:
 - Pointer added on the journal instruments list. Research Pipeline §5 updated.
 - Scope: X, papers, Wikipedia MOS, documentation style guides, LLM-wiki systems, tools. Not a rerun of the 218-instance audit.
 - Not a production change. The 2026-08-22 reader file / holdings / cold read stays the live instruments.
@@ -165,14 +170,14 @@ Append-only operational history. Entries should start with `## [YYYY-MM-DD] oper
 ## [2026-08-20] ingest | Liberalism as Liberation — Fable bank (fertility page unshipped)
 
 - Owner ruling: ask was liberalism, not fertility; title terrible; draft directed toward women. Wiki page deleted. Sister/hub links reverted.
-- Fable bank: `/Users/n1/Projects/llm-knowledge-base/01 - Workbench/regen-2026-08/banks/Liberalism as Liberation-bank.md`
+- Fable bank:
 - Superseded: Fertility Collapse S0 and research bank (numbers reusable; title and women-as-subject not).
 
 ## [2026-08-20] ingest | Fertility Collapse — independence channel
 
-- S0: `/Users/n1/Projects/llm-knowledge-base/01 - Workbench/Fertility Collapse - S0 Scope.md`
-- Bank: `/Users/n1/Projects/llm-knowledge-base/01 - Workbench/Fertility Collapse - Research Bank.md` — four-inference split, named-source claim graph (Musk, Kirk, Walsh, Whatever, Myron, Asmongold null, Wade/Triggernometry, Basic Logic), East Asia / class inversion as falsifiers of liberalism-as-US-left.
-- Wiki: `/Users/n1/Projects/llm-knowledge-base/wiki/Worldviews & the Political Order/Fertility Collapse - The Independence Channel.md`
+- S0:
+- Bank: four-inference split, named-source claim graph (Musk, Kirk, Walsh, Whatever, Myron, Asmongold null, Wade/Triggernometry, Basic Logic), East Asia / class inversion as falsifiers of liberalism-as-US-left.
+- Wiki:
 - Hub Sex and family cluster updated; sister links on Suffrage, Schooling, Mass Immigration, LGBT.
 - Not a positions update. Owner has no natalism stand on the positions note. Abortion remains not a page.
 
@@ -187,7 +192,7 @@ Append-only operational history. Entries should start with `## [YYYY-MM-DD] oper
 ## [2026-05-21] maintenance | Folder structure cleanup
 
 - Retired the old top-level clipping inbox and moved incoming source material to `raw/inbox/`.
-- Added `raw/processed/` as the processed-source lifecycle folder while keeping `raw/private/` and `raw/sessions/` for local-only source material and agent activity.
+- Added `raw/processed/` as the processed-source lifecycle folder while keeping and `raw/sessions/` for local-only source material and agent activity.
 
 ## [2026-05-29] compile | L3 synthesis from inbox (2 sources)
 
@@ -823,7 +828,7 @@ Append-only operational history. Entries should start with `## [YYYY-MM-DD] oper
 
 ## [2026-05-24] maintenance | cos dashboard design session
 
-- Named the personal workflow OS `cos` (root: `/Users/N1/Projects/cos`).
+- Named the personal workflow OS `cos` (root: ).
 - Decided main surface: Textual (Python TUI) — proper terminal app, not HTML skin.
 - Confirmed dashboard sections: Research brief, Tasks, Important dates, Production block, End of session wrap-up, Budget (graphs-only default), Quick capture, Active focus, Yesterday's focus, AI link.
 - Deferred: Skills & experiments, Weekly refinement, Wiki health pulse, Habit/health signals.
@@ -831,24 +836,24 @@ Append-only operational history. Entries should start with `## [YYYY-MM-DD] oper
 - Updated `journal/2026-05-24-Fresh-Start-Personal-Workflow-OS-Checklist.md` with all decisions.
 
 ## 2026-05-29 — ICS program map + gap-fill compile
-- Created [[wiki/ICS Program Map]] — stage-ordered MOC over the wiki (Kickstart → High-yield → Growth), links wiki notes only (no raw/private links, per Writing Standards Sources policy).
+- Created [[wiki/ICS Program Map]] — stage-ordered MOC over the wiki (Kickstart → High-yield → Growth), links wiki notes only (no links, per Writing Standards Sources policy).
 - Stage→wiki mappings confirmed against ICS stage pages; corrected Fundamentals (SIR + Marginal Gains), Briefing (Kolb + Skills Audit), Technique Training (inquiry-based / unlearning / memory).
-- Gap-filled 7 distilled wiki pages from raw/private/ICS: Camp I — [[wiki/Dimensions/Retrieval/Rote Learning and Memorisation|Method of Loci]], [[wiki/Dimensions/Retrieval/Rote Learning and Memorisation|Flashcards]], [[wiki/Dimensions/Retrieval/Rote Learning and Memorisation|Rote Learning and Memorisation]]; Fundamentals 2 — [[wiki/Dimensions/Deep Processing/Mindmaps|Non-Linear Note-Making]], [[wiki/Dimensions/Retrieval/Revision|Revision]], [[wiki/Self Management/Time Management, Attention & Scheduling|Study Scheduling]]; Summit — [[wiki/Dimensions/Retrieval/Multipass System|Cramming]].
+- Gap-filled 7 distilled wiki pages from Camp I — [[wiki/Dimensions/Retrieval/Rote Learning and Memorisation|Method of Loci]], [[wiki/Dimensions/Retrieval/Rote Learning and Memorisation|Flashcards]], [[wiki/Dimensions/Retrieval/Rote Learning and Memorisation|Rote Learning and Memorisation]]; Fundamentals 2 — [[wiki/Dimensions/Deep Processing/Mindmaps|Non-Linear Note-Making]], [[wiki/Dimensions/Retrieval/Revision|Revision]], [[wiki/Self Management/Time Management, Attention & Scheduling|Study Scheduling]]; Summit — [[wiki/Dimensions/Retrieval/Multipass System|Cramming]].
 - Remaining synthesis backlog flagged in the map (Exam technique, Live learning events, Cave theory, Order control, Survive-and-thrive, Loss aversion, Exam execution, Learning Support library).
 
 ## 2026-05-29 — Exam Execution wiki cluster (Summit)
 - Synthesized the Summit "Exam execution" gap into the wiki: [[wiki/Domains/Miscellaneous/Exam Execution|Exam Execution]] (hub) + [[wiki/Dimensions/Retrieval/Breaching Questions|Breaching Questions]], [[wiki/Dimensions/Deep Processing/ReCOVer System|ReCOVer System]], [[wiki/Dimensions/Self-Regulation/Silly Mistake Syndrome|Silly Mistake Syndrome]] (MR FIG).
-- Source: the Exam execution sublessons already in raw/private/ICS (Stress/application, Essay writing, Silly mistake, Sleep & diet, Back-to-back, Group study).
+- Source: the Exam execution sublessons already in (Stress/application, Essay writing, Silly mistake, Sleep & diet, Back-to-back, Group study).
 - Finding: 5 of 6 sublesson raw files already existed and were populated; "Stress and application adjustment - Exam execution.md" is a broken stub (frontmatter + stray line) — flagged, repair pending Wedge's ok. Group study sublesson not yet synthesized.
 - Updated [[wiki/ICS Program Map]] Summit section + coverage notes.
 
 ## 2026-05-29 — Exam Execution: stub repair + Group Study
-- Repaired broken raw clip `raw/private/ICS/Stress and application adjustment - Exam execution.md` (was frontmatter + stray line; refilled from Wedge's paste — permission given).
+- Repaired broken raw clip and application adjustment - Exam execution.md` (was frontmatter + stray line; refilled from Wedge's paste — permission given).
 - Synthesized [[wiki/Dimensions/Retrieval/Group Study|Group Study]] (role-based: leader/timekeeper/fact-checker); added to the [[wiki/Domains/Miscellaneous/Exam Execution|Exam Execution]] hub + ICS map. Exam Execution cluster now complete.
-- Found another blank clip: `raw/private/ICS/Live Clinic 44-.md` (0 bytes) — empty duplicate of the real "Live Clinic 44- Syntopical reading" file. Flagged for delete/recapture, pending Wedge.
+- Found another blank clip: Clinic 44-.md` (0 bytes) — empty duplicate of the real "Live Clinic 44- Syntopical reading" file. Flagged for delete/recapture, pending Wedge.
 
 ## 2026-05-29 — ICS gap-fill round 2 (Technique Training, Fundamentals 2, Briefing)
-- Deleted empty dup raw/private/ICS/Live Clinic 44-.md (0 bytes; real Syntopical Reading clip retained).
+- Deleted empty dup Clinic 44-.md (0 bytes; real Syntopical Reading clip retained).
 - Technique Training synthesized: [[wiki/Dimensions/Deep Processing/Inquiry-Based Learning|Inquiry-Based Learning]] (Traffic Light System), [[wiki/Dimensions/Deep Processing/Order Control|Order Control]], [[wiki/Dimensions/Deep Processing/Schema|Survive and Thrive]], [[wiki/Concepts/Cave Theory|Cave Theory]], [[wiki/Dimensions/Mindset/Loss Aversion|Loss Aversion]].
 - Fundamentals 2 remainder: [[wiki/Domains/Miscellaneous/Exam Technique|Exam Technique]], [[wiki/Dimensions/Deep Processing/Mindmaps|Live Learning Events]].
 - Briefing (mostly recap): [[wiki/Dimensions/Self-Regulation/Common Traps|Common Traps]], [[wiki/Self Management/Techniques in School|Techniques in School]] (time-boxing). Focus/Prestudy/Kolb/skills-audit already covered.
@@ -861,7 +866,7 @@ Append-only operational history. Entries should start with `## [YYYY-MM-DD] oper
 - Total ICS wiki pages created this session: 22.
 
 ## [2026-06-11] ingest | Outlier Character Masterclass → Chinese cluster + memorization meta page
-- Synthesized the 11 Outlier Masterclass lesson PDFs (source: `~/Projects/tsumugu/personal/references/outlier/pdfs/`, private) into a new cluster: [[wiki/Language/Chinese/How Chinese Characters Work|How Chinese Characters Work]] (hub) + 10 detail pages under `wiki/Language/Chinese/`, one page per usable piece (three attributes, surface/deep structure, form/meaning/sound/empty components, sound series, meaning trees, IME method, pipelining).
+- Synthesized the 11 Outlier Masterclass lesson PDFs (source:, private) into a new cluster: [[wiki/Language/Chinese/How Chinese Characters Work|How Chinese Characters Work]] (hub) + 10 detail pages under `wiki/Language/Chinese/`, one page per usable piece (three attributes, surface/deep structure, form/meaning/sound/empty components, sound series, meaning trees, IME method, pipelining).
 - Meta page: [[wiki/Learning Craft/Rules of Effective Memorization|Rules of Effective Memorization]] — the seven memory rules generalized beyond characters, linked into Memory Handling, Deep Processing, Retrieval, SIR.
 - Method: multi-agent build — full-PDF extraction with fidelity cross-check against the owner's condensed notes, page writers bound to Writing Standards, adversarial verify+fix per page (62 issues found and fixed), hub pass, cross-page coherence pass (12 fixes; [[wiki/Language/Character Primer|Character Primer]] terminology aligned + linked to hub).
 - Glossary: 12 character-system terms added. Bibliography: Outlier course + Higbee added. Source Index: new Private Course Sources section (Outlier PDFs, OUTLIER-CONDENSED, ICS course-text, ICS-CONDENSED).
@@ -869,7 +874,7 @@ Append-only operational history. Entries should start with `## [YYYY-MM-DD] oper
 - Known follow-ups: notes/index.md is missing ~50 pages from the 2026-05-29 ICS sessions (index rebuild pending); ICS course-text delta audit running.
 
 ## [2026-06-11] ingest | ICS course-text delta -> 29 new pages (one per usable piece)
-- Gap-map over all 19 course modules (218 units surveyed against the true on-disk inventory): 29 genuinely unowned topics -> new pages; 57 covered topics skipped with reasons; 69 enrichment updates planned but NOT applied (owner instruction: write-only pass) -> backlog at raw/private/ICS/UPDATE-BACKLOG-2026-06-11.md.
+- Gap-map over all 19 course modules (218 units surveyed against the true on-disk inventory): 29 genuinely unowned topics -> new pages; 57 covered topics skipped with reasons; 69 enrichment updates planned but NOT applied (owner instruction: write-only pass) -> backlog in the ICS update notes.
 - New pages: 5 Mindset (Locus of Control, Learning Zone & Reversion Response, Confidence Calibration, Compounding vs Additive Gains, Perfectionism and Overthinking), 4 concept owners (Knowledge Types, Four Stages of Competence, Accuracy Before Speed, Learning Styles Myth), 6 Self-Management (Performance Goals, Priority 0+1, Task Management, Building a Schedule That Survives, OFF-Rest Timing, Hyper-Focus), 4 Retrieval (Interleaving Session Design, Opportunistic Retrieval, Reconstruction, Reverse Explanation), 2 Deep Processing (Hipshot, Problem-First Learning), 3 Learning Craft (Theme-First Text Analysis, Microlearning System, Clinical Learning System), 2 Decision Making (Uncertainty-Opportunity Tradeoff, Expectancy in Wicked Environments), The 30-Day Plan (Syntheses), The Twitter Test (Red Team), Aim-Shoot-Skin for Language Learning (Language).
 - notes/index.md: rows added for all 29. The 82 legacy unindexed pages from the 2026-05-29 sessions remain a backlog item.
 - Method note: multi-agent writes landed in a session worktree due to background isolation; shipped to the main checkout in one pass. Two pages written directly (Clinical Learning System, Perfectionism and Overthinking).
@@ -904,14 +909,14 @@ Append-only operational history. Entries should start with `## [YYYY-MM-DD] oper
 - Still parked (untouched): raw/inbox cleanup (junk delete + moves to raw/processed/) and the "everything else is done" contradiction — separate from the workbench, awaiting Wedge.
 
 ## [2026-06-23] capture+compile | ICS Live Clinic 74 (Metacognition) → audio capture, raw page, wiki
-- Source: iCanStudy, "Live Clinic 74: Metacognition as a skill" (`supplementary-learning/.../ls-lc74/pg-lc74`). DRM video captured via the analog-hole pipeline (`~/.cache/ics_transcribe/`, BlackHole 2x → mlx-whisper, 10,594 words), folded into new raw page `raw/private/ICS/course-text/18 Live clinics/237 Live Clinic 74- ...` (seq 237) with the official timestamp index + Usable Takeaways. Raw stays gitignored.
+- Source: iCanStudy, "Live Clinic 74: Metacognition as a skill" (`supplementary-learning/.../ls-lc74/pg-lc74`). DRM video captured via the analog-hole pipeline (BlackHole 2x → mlx-whisper, 10,594 words), folded into new raw page Live clinics/237 Live Clinic 74-...` (seq 237) with the official timestamp index + Usable Takeaways. Raw stays gitignored.
 - L3 brief: `01 - Workbench/Opus - Metacognition as a Skill.md` (High-Signal Wiki kit inside the brief structure).
-- New wiki page: [[wiki/Dimensions/Self-Regulation/Metacognition - The Control Layer|Metacognition as a Skill]] — cue utilisation framework (cue→monitoring→response, Koriat 2006), prediction error as the engine, the guided Kolb's loop as the develop/track/calibrate surface; full honesty kit (case against, quit signals, checkable expectations). Synthetic only, no raw link (raw/private gitignored).
+- New wiki page: [[wiki/Dimensions/Self-Regulation/Metacognition - The Control Layer|Metacognition as a Skill]] — cue utilisation framework (cue→monitoring→response, Koriat 2006), prediction error as the engine, the guided Kolb's loop as the develop/track/calibrate surface; full honesty kit (case against, quit signals, checkable expectations). Synthetic only, no raw link ( gitignored).
 - Backlinks: Metacognition - The Control Layer, Building the Radar, The Technique Is Only as Good as the Thinking It Produces, Four Stages of Competence → all now link the new page. Source Index: row added under Private Course Sources.
 - Note (not fixed): Source Index "Public Raw Sources" rows still cite stale paths `wiki/Concepts/Metacognition - The Control Layer` and `wiki/Techniques/Building the Radar`; the live pages are under `wiki/Dimensions/Self-Regulation/`. Pre-existing, left untouched.
 
 ## [2026-06-30] ingest | The Design of Everyday Things (Don Norman) → new Design corpus
-- Source: Don Norman, *The Design of Everyday Things*, revised & expanded ed. (Basic Books, 2013), personal copy at `~/Documents/Library/Books/` — copyrighted, NOT copied into the repo. Deep-read via a verified fan-out workflow: 8 chapter extractions, each adversarially checked against the source text, plus a survey of the real tsumugu front-ends.
+- Source: Don Norman, *The Design of Everyday Things*, revised & expanded ed. (Basic Books, 2013), personal copy at — copyrighted, NOT copied into the repo. Deep-read via a verified fan-out workflow: 8 chapter extractions, each adversarially checked against the source text, plus a survey of the real tsumugu front-ends.
 - New folder `wiki/Design/`, registered as the `gen` domain in `src/lib/domain.ts`.
 - New page: [[wiki/Design/Design, Condensed|Design, Condensed]] — Norman's doctrine as one rule per line (Condensed genre). Leans on the enriched concept hub plus the applied page; future per-concept owner pages (Affordances, Signifiers, Forcing Functions, …) flagged in the omissions note, not yet written.
 - New page: [[wiki/Design/Front-End Web Design|Front-End Web Design]] — DOET mapped onto web UI and onto the real tsumugu-core (Silk-Seam reader) and tsumugu-ed (Paper & Ink dictionary) surfaces, with the full honesty kit (case against, price, quit signals, checkable expectations). Grounded in concrete files: `_shell.html`, `reader.html`, `site.css`, `search.js`, `DECISIONS.md`.
@@ -951,7 +956,7 @@ Structural cleanup only — no new doctrine or condensed pages. Wedge deferred D
 
 ## [2026-07-11] compile | Status, Vulnerability, and the Three Conversations (three-book synthesis)
 
-- Sources: Will Storr *The Status Game*, Mark Manson *Models*, Charles Duhigg *Supercommunicators* — personal copies at `~/Documents/Library/Books/`, copyrighted, NOT copied into the repo. Deep-read via fan-out (one scout per book, quotes verified against PDF pages) plus a vault-wide overlap check: zero prior mentions of any of the three books or their core frameworks.
+- Sources: Will Storr *The Status Game*, Mark Manson *Models*, Charles Duhigg *Supercommunicators* — personal copies of the three books. Deep-read via fan-out (one scout per book, quotes verified against PDF pages) plus a vault-wide overlap check: zero prior mentions of any of the three books or their core frameworks.
 - New page: [[wiki/Razors|Status, Vulnerability, and the Three Conversations]] — the three models converge on the same prescribed conduct (drop dominance, give status freely, genuine over performed); the escape-vs-play-well dispute survives only as a choice of framing.
 - Naming collision handled in-page: "status game" zero-sum sense (The Energize Test, Naval/Chamath briefs) vs the descriptive Storr sense, reconciled in a boundary section so neither set of notes goes stale.
 - Related-links added (one line each): [[wiki/Concepts/Charisma|Charisma]], [[wiki/Concepts/Good Faith|Anti-Marketing]], [[wiki/Concepts/Good Faith|Good Faith]]. [[wiki/Razors|How to Communicate Truth Into Someone Else's Frame]] left untouched — it has no Related Pages section; build backlinks cover it.
@@ -969,9 +974,9 @@ Structural cleanup only — no new doctrine or condensed pages. Wedge deferred D
 
 - **Compiled → `raw/processed/` (23):** the AI/economics set (AI Industrial Revolution, Riding AGI, SpaceX, Americans Richer, Chamath, Essential AI Skills, Social Media, Paper-vs-Screen, Learn So Fast, All-In June), the five *Kiki's Delivery Service* essays behind [[wiki/Story Craft/Story Craft|The Burnout Arc]], the six MCU essays behind [[wiki/Story Craft/Premise and Controlling Idea|The Moral Core]] and the `tsumugu-core` 金多恩/沈文 derivations, the Jack Sparrow essay behind `CHARACTER-INTRO-PRINCIPLES.md`, and Live Clinic 73.
 - **Uncompiled but in-domain → `raw/sources/` (14):** six Justin Sung learning-craft, seven agentic-engineering (Hermes ×2, Cowork, second brain, r0b0tlab, Obsidian research stack, Grok x_search), one Outlier chorusing. Each got a `queued` row in `raw/Source Index.md` with a likely compile target, so the backlog stays findable.
-- **Gaming → `~/Research/wow/raw/inbox/` (10):** six new-player WoW runs, two WoW histories, one lore primer, one Warcraft III playthrough. Per the standing rule that gaming research lives outside this vault; moved, not destroyed.
+- **Gaming → (10):** six new-player WoW runs, two WoW histories, one lore primer, one Warcraft III playthrough. Per the standing rule that gaming research lives outside this vault; moved, not destroyed.
 - **Left in the inbox (1):** *Give me 28 Minutes, And I'll Reprogram You To Learn Anything FASTER* — a broken clip. Justin Sung frontmatter, body is one line of an unrelated Wizard101 video. Needs re-clipping; not processed.
-- **Pointers repaired** so nothing dangles: `[[raw/inbox/...]]` → `raw/processed` in Software 3.0, Thinking Models, The Age Of Nonlinear Returns, The Burnout Arc and six Source Index rows; cross-repo in `tsumugu-core` (CHARACTER-INTRO-PRINCIPLES, B5-PHASE2-MINING, SHENWEN-DEEPENING, JINDUOEN-DEEPENING → `raw/processed`; WOW-GROUNDING, laneD-newplayer-insights → `~/Research/wow/raw/inbox/`).
+- **Pointers repaired** so nothing dangles: `[[raw/inbox/...]]` → `raw/processed` in Software 3.0, Thinking Models, The Age Of Nonlinear Returns, The Burnout Arc and six Source Index rows; cross-repo in `tsumugu-core` (CHARACTER-INTRO-PRINCIPLES, B5-PHASE2-MINING, SHENWEN-DEEPENING, JINDUOEN-DEEPENING → `raw/processed`; WOW-GROUNDING, laneD-newplayer-insights → ).
 - **Flagged, not silently fixed:** the All-In June row cited `01 - Workbench/Opus - All-In - Trillionaire, Fable Ban, Oligarchs, Iran.md`, which no longer exists anywhere and was never archived to `outputs/`. Row now says so; the two concept pages are the surviving record.
 
 ## [2026-08-06] wiki | Least-Cost Interpretation promoted to the agentic-AI wing
@@ -1024,7 +1029,7 @@ Structural cleanup only — no new doctrine or condensed pages. Wedge deferred D
 
 ## [2026-08-15] compile | Field paste + first packet
 
-- Pinned list dropped at `/Users/n1/Downloads/grok-guides-2026-08-15.md`. Filed as [[raw/sources/2026-08-15-grok-guides|raw/sources/2026-08-15-grok-guides]] — the paste [[journal/2026-08-13-a-field-tracker|A Field Tracker]] owed.
+- Pinned list dropped . Filed as [[raw/sources/2026-08-15-grok-guides|raw/sources/2026-08-15-grok-guides]] — the paste [[journal/2026-08-13-a-field-tracker|A Field Tracker]] owed.
 - Packet: [[wiki/Research/Grok Bot Field Packet 2026-08-15|Grok Bot Field Packet 2026-08-15]]. Absorbed into [[wiki/Research/Grok Bot Practitioner Bank|Practitioner Bank]] as lane `field-2026-08-15`.
 - New deposits: [[raw/sources/2026-08-11-mattyp-content-bot-overnight|Palmer overnight]], [[raw/sources/2026-08-11-zakariasson-100-use-cases|Zakariasson 100]].
 - Official re-fetch (get-started + FAQ, 2026-08-15): first-task template (outcome / sources / constraints / deliverable / review point); one computer per user restated; Linux/Android/iPad unsupported.

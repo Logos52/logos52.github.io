@@ -1,5 +1,6 @@
 ---
 title: "Epigrams never, in any writing"
+thread: "Writing"
 type: journal
 status: current
 created: 2026-08-25
@@ -19,4 +20,4 @@ What this does not retry. A list of "do not write epigrams" held in the writer's
 
 The repair on a flagged line is a plain sentence that keeps the fact and the reason in the same breath. It is not a better punch.
 
-Rows: `/Users/n1/Projects/llm-knowledge-base/01 - Workbench/ai-speak-audit-2026-08-24/grok-rows.md`
+Rows:

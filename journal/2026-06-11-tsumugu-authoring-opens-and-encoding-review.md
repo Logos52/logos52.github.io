@@ -1,5 +1,6 @@
 ---
 title: "Tsumugu: authoring opens (53 entries), encoding review reshapes the entry contract"
+thread: "Tsumugu"
 type: journal
 created: 2026-06-11
 updated: 2026-06-11

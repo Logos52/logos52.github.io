@@ -1,6 +1,7 @@
 ---
 date: 2026-07-07
 title: "The workspace a language model thinks in"
+thread: "Language study"
 description: "A language model does its slow, step-by-step thinking in a small internal workspace. Anthropic found it, learned to read it, and even to read what the model is privately weighing."
 tags: [ai, interpretability, alignment, global-workspace, cognition, language-learning, access-consciousness, deep-dive]
 ---

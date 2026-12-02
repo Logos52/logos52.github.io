@@ -1,5 +1,6 @@
 ---
 title: "East Asian Exams - The Arms Race: sources banked, title approved"
+thread: "Worldviews"
 type: journal
 status: active
 created: 2026-09-14
@@ -17,4 +18,4 @@ We read "agree" as agreement with the analysis's first step, which banks the rel
 
 The owner approved the title *East Asian Exams - The Arms Race* for a new page in Worldviews & the Political Order. The page is being written with Explain First, so the subject is explained to him in the chat before any page text exists.
 
-The analysis, with the list of numbers that disagree across the videos, is `/Users/n1/Research/east-asia-education/ANALYSIS.md`.
+The analysis, with the list of numbers that disagree across the videos, is.

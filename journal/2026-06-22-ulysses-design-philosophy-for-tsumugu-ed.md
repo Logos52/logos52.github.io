@@ -1,4 +1,5 @@
 ---
+thread: "Tsumugu"
 date: 2026-06-22
 tags: [tsumugu, design, ulysses, ux, reader, dictionary, agentic-engineering, decision]
 ---
@@ -7,7 +8,7 @@ tags: [tsumugu, design, ulysses, ux, reader, dictionary, agentic-engineering, de
 
 **Verdict:** tsumugu-ed already carries the spine of the Ulysses philosophy — a semantic single-source layer (`entry@1`, richer than Markdown XL), an `html[data-*]` toggle matrix that treats appearance as a swappable layer over one canonical source, and a content-first client search. The fault line is authoring versus reading: Ulysses protects an uninterrupted writer, while a learner's interruptions (lookup, grade, reread) are the product, and our visual encodings (role color, ruby, status ramp, Hán-Việt rail) carry meaning — stripping them strips the lesson. We keep Ulysses' recede-the-chrome and content/presentation-separation instincts and drop its strip-all-meaning minimalism. Six moves are actioned; print-as-export and a "why it's free" manifesto are out.
 
-Provenance: a 7-agent, ~408k-token grounded workflow — Ulysses' philosophy web-verified, the live repos read directly (`/Users/n1/Projects/tsumugu{,-ed,-wiki}`), four mapping lenses, one adversarial critique that filtered the cargo-cult.
+Provenance: a 7-agent, ~408k-token grounded workflow — Ulysses' philosophy web-verified, the live repos read directly, four mapping lenses, one adversarial critique that filtered the cargo-cult.
 
 ## The hinge
 

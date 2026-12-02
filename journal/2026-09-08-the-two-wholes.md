@@ -1,5 +1,6 @@
 ---
 title: "The two wholes"
+thread: "Other"
 type: journal
 status: current
 created: 2026-09-08

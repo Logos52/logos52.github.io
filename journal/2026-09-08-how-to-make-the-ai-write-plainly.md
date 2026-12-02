@@ -1,5 +1,6 @@
 ---
 title: "How to make the AI write plainly"
+thread: "Writing"
 type: journal
 status: current
 created: 2026-09-08
@@ -41,7 +42,7 @@ Three other options are written up beside that one: the Anthropic paragraph alon
 
 ## Files
 
-- `/Users/n1/Projects/llm-knowledge-base/01 - Workbench/plain-writing-2026-09-08/RESEARCH.md`, the findings with 19 sources.
-- `/Users/n1/Projects/llm-knowledge-base/01 - Workbench/plain-writing-2026-09-08/APPROACH.md`, the four options, the counter, the recommendation.
-- `/Users/n1/Projects/llm-knowledge-base/02 - System/Plain AI Writing Handoff for Grok.md`, the X lane on getting plain prose out of a model in files. A first draft about how human writers write was struck by the owner and deleted.
-- `/Users/n1/Projects/llm-knowledge-base/01 - Workbench/china-fakes-2026-09-06/side-by-side.html`, the two independent writers' outputs that opened this. Both copied the opening sentence the outline handed them.
+-, the findings with 19 sources.
+-, the four options, the counter, the recommendation.
+-, the X lane on getting plain prose out of a model in files. A first draft about how human writers write was struck by the owner and deleted.
+-, the two independent writers' outputs that opened this. Both copied the opening sentence the outline handed them.

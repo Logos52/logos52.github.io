@@ -4,7 +4,7 @@ description: "Chronological index of public journal entries."
 type: journal-calendar
 hideFolderListing: true
 created: 2026-05-09
-updated: 2026-11-28
+updated: 2026-12-02
 tags:
   - system
 ---
@@ -12,35 +12,35 @@ tags:
 
 Five most recent journal entries, newest first. Older entries stay in the vault; add a dated `journal/YYYY-MM-DD-*.md` file and this page updates on build.
 
-## 2026-09-18
+## 2026-11-23
 
-[[journal/2026-09-18-grok-bot-galaxy-rules|Grok Bot Galaxy: the rules on one page]]
+[[journal/2026-11-23-a-nested-content-map-on-the-map-page|A nested content map on the Map page]]
 
-Grok Bot Galaxy was the three-day livestream in September 2026 where the maker of Grok Bot built a company on camera with bots.
+The Map page got a nested content map, and 74 links left by the wiki cut were retargeted.
 
-## 2026-09-16
+## 2026-11-23
 
-[[journal/2026-09-16-argument-validation-hub|Argument Validation: a hub for the method pages]]
+[[journal/2026-11-23-lessons-learned-hub-and-four-pages|Lessons learned: hub and four pages]]
 
-The owner asked for a hub over the pages that teach how to check a claim, as against the pages that check one particular belief.
+The Lessons learned bundle shipped: a hub, four pages, and a clarity update the same day.
 
-## 2026-09-16
+## 2026-11-21
 
-[[journal/2026-09-16-east-asian-exams-page|East Asian Exams - The Arms Race: the page]]
+[[journal/2026-11-21-site-redesign-and-the-wiki-cut-to-about-100-pages|Site redesign, and the wiki cut to about 100 pages]]
 
-The page is written: wiki/Worldviews & the Political Order/East Asian Exams - The Arms Race.md. It is the first page taken through Explain First from end to end.
+The site was redesigned and the wiki was cut to about 100 pages, with old addresses redirected.
 
-## 2026-09-14
+## 2026-11-19
 
-[[journal/2026-09-14-east-asian-exams-banked|East Asian Exams - The Arms Race: sources banked, title approved]]
+[[journal/2026-11-19-breaching-questions-and-15-worldviews-pages|Breaching Questions and 15 Worldviews pages]]
 
-On 2026-09-14 the owner read an analysis of the YouTube video Why Education is Destroying East Asia, by the economics channel The Invisible Hand
+Batch k23 added Breaching Questions and 15 Worldviews pages, and index links now point at the folder pages.
 
-## 2026-09-08
+## 2026-11-12
 
-[[journal/2026-09-08-how-to-make-the-ai-write-plainly|How to make the AI write plainly]]
+[[journal/2026-11-12-cleanup-on-10-published-pages|Cleanup on 10 published pages]]
 
-The owner's ask for a new approach to plain writing in files, the research pass that answered it, the four options, and the one recommended.
+Batch j20 cleaned up ten published pages.
 
 
 [[journal/index|← Back to Journal]]

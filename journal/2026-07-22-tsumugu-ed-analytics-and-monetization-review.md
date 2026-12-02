@@ -1,6 +1,7 @@
 ---
 date: 2026-07-22
-title: "tsumugu-ed.com at six weeks: the corpus is built, the audience is not, and Bing has been locked out since July 1"
+title: "tsumugu-ed.com at six weeks: the corpus is built, the audience is not"
+thread: "Tsumugu"
 description: "Cloudflare Web Analytics puts real human traffic at 4.3 pageloads a day across six pages and zero external referrers, against a 10,277-page corpus; the Bing block was root-caused and fixed the same day, and the $500/month ad target needs roughly 900x the current traffic."
 tags: [tsumugu, dictionary, analytics, cloudflare, monetization, ads, seo, bing, decision, measurement]
 ---

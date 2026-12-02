@@ -1,5 +1,6 @@
 ---
 title: "Argument Validation: a hub for the method pages"
+thread: "Worldviews"
 type: journal
 status: active
 created: 2026-09-16

@@ -1,5 +1,6 @@
 ---
 title: "The Margin and the Corpus"
+thread: "Other"
 description: "An All-In episode on the open-weights ban fight and the $1.5B piracy settlement, and the two tests it hands you for telling a pricing argument from a safety one."
 type: journal
 status: published

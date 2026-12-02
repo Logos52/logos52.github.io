@@ -1,5 +1,6 @@
 ---
 title: "Writing normally"
+thread: "Writing"
 type: journal
 status: current
 created: 2026-08-20
@@ -30,6 +31,6 @@ The stop is the read-aloud, done for real, before the reader sees it. If you wou
 
 Do not put "you" in a scene the evidence is not about. "You ask for Fable and get Opus 4.8" assumes a request we didn't watch. If the finding is other people's, say other people. If it's this machine, say this machine.
 
-A report intro is one paragraph that answers the question. The next sentence continues the last one. Dates, mechanisms, and quotes wait for the body. How: `/Users/n1/Projects/llm-knowledge-base/journal/2026-08-20-report-intro-paragraph.md`.
+A report intro is one paragraph that answers the question. The next sentence continues the last one. Dates, mechanisms, and quotes wait for the body. How: the report-intro entry from the same day.
 
-This already lives as L6 in `/Users/n1/Projects/llm-knowledge-base/02 - System/Writing Standards.md` ("one continuous explanation to a real person, in the voice you would use talking them through it"). Today it got run backward: the verdict-first / no-hedge / distinguish-the-claims filter was used as the generator. The filter is still a filter. It does not get to write sentence one.
+This already lives as L6 in ("one continuous explanation to a real person, in the voice you would use talking them through it"). Today it got run backward: the verdict-first / no-hedge / distinguish-the-claims filter was used as the generator. The filter is still a filter. It does not get to write sentence one.

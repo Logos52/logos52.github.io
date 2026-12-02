@@ -1,5 +1,6 @@
 ---
 title: "A Field Tracker"
+thread: "Other"
 description: "The ruling that how people are actually using agents is its own research lane, not a third X roundup: a Field tracker bot, packet only, public posts only, feeding a use-case bank. The evidence is the people talking — Palmer, JoePro, Baumann, Gonzalez, Pinto — and the seat exists because Brief and Intake are already doing other jobs."
 type: journal
 status: published

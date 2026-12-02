@@ -1,5 +1,6 @@
 ---
 title: "Tsumugu dictionary: style pass shipped, corpus gets custody, display rules locked"
+thread: "Tsumugu"
 type: journal
 created: 2026-06-11
 updated: 2026-06-11

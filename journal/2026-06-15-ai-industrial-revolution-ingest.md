@@ -1,5 +1,6 @@
 ---
 title: "The AI Industrial Revolution ingest; the planning question; the n=1 about-line"
+thread: "Other"
 type: journal
 created: 2026-06-15
 updated: 2026-06-15

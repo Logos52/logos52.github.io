@@ -1,5 +1,6 @@
 ---
 title: "Tsumugu: YGSF / 以观书法 research for handwriting sections"
+thread: "Tsumugu"
 type: journal
 created: 2026-06-17
 updated: 2026-06-17
@@ -25,8 +26,8 @@ Building directly on the 2026-06-16 handwriting sections journal. This entry log
 - **Companion**: Masterclass v2 for pedagogy/method. All ingested via the same harness; video-heavy (audio extracted in source dirs; transcripts limited without ASR).
 
 Key local paths:
-- Sources: ~/Projects/tsumugu/personal/sources/outlier-handwriting-penmanship-workshop/ (and cursive)
-- KB pointers: llm-knowledge-base/raw/private/outlier-*/ (READMEs, transcripts/ with 00-INDEX)
+- Sources: (and cursive)
+- KB pointers: (READMEs, transcripts/ with 00-INDEX)
 - Previous journal: 2026-06-16-tsumugu-handwriting-sections.md (full motivation, placement ideas, production layer plan)
 
 Instructor notes (from workshop welcome/item.json and transcripts): Distinguishes Outlier deep/etymological structure from the book's surface/aesthetic focus. Practical goal: good everyday handwriting for Traditional chars.

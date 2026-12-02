@@ -1,5 +1,6 @@
 ---
 title: "Living Atlas redesign decided + High-Signal Decision Writing standard"
+thread: "Writing"
 type: journal
 created: 2026-06-11
 updated: 2026-06-11
@@ -20,7 +21,7 @@ A front-pages review escalated into three linked decisions: a full redesign conc
 
 **Design: the Living Atlas.** The generic-Quartz look is the *shape*, not the colors. New shape: the graph becomes the homepage (Map — six labeled hub landmarks, legend-as-filter, recent-update pulse), curated reading paths (Trails — v0 ships as cards linking to hubs), and the agent maintenance loop made public (Ledger — parsed from git log). Note pages go single-column with margin notes; one domain palette (`domains.ts`) replaces the two divergent graph palettes; dark-first; two-voice typography (Lora thinks, JetBrains Mono operates). PRD signed for phases 1–3; handoffs in `PRDs/atlas/` (H0–H6). Division of labor: design, content, and copy decided here; Composer executes code.
 
-**Writing: High-Signal Decision Writing, all projects.** New section in Writing Standards governing the decision genre (PRDs, proposals, decision notes, memos): verdict first, measure before asserting, steelman what you reject, price your own recommendation, define the comparison, weigh reversibility, falsifiable criteria, delete list. Pointers installed in root `~/Projects/AGENTS.md`, cos, tsumugu, and a new minimal `wnac/AGENTS.md`; GROK.md inherits automatically. Existing wiki-page standards untouched — this is a genre split, not a revision.
+**Writing: High-Signal Decision Writing, all projects.** New section in Writing Standards governing the decision genre (PRDs, proposals, decision notes, memos): verdict first, measure before asserting, steelman what you reject, price your own recommendation, define the comparison, weigh reversibility, falsifiable criteria, delete list. Pointers installed in root, cos, tsumugu, and a new minimal `wnac/AGENTS.md`; GROK.md inherits automatically. Existing wiki-page standards untouched — this is a genre split, not a revision.
 
 **Ledger demoted same day (H7).** Post-build review: the ledger strip serves visitors, but the primary audience is future-Wedge, who has `git log` — and the parser's actual output ("57 pages touched") counts activity, not thinking. Demoted to one footer line; its slot now runs an open-questions block (from journal frontmatter) and a daily retrieval rep (one wiki page, 30+ days untouched, deterministic by date) — the site practicing Opportunistic Retrieval on its owner. Cost accepted: the home page loses its machine-layer moment.
 

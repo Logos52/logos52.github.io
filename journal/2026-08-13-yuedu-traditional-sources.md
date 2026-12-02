@@ -1,5 +1,6 @@
 ---
 title: "Yuedu: Traditional only, Dcard first"
+thread: "Other"
 description: "Yuedu's reading queue is locked to 繁體 reports, Taiwan vernacular first (Dcard + filtered X), a thin CNA/iThome side, and an explicit ban on CCP organs and progressive Taiwan outlets. The 08-12 stub that mixed 澎湃, 紐時中文, and 關鍵評論網 is dead."
 type: journal
 status: published
@@ -21,4 +22,4 @@ The rejected option is "any decent 中文, convert to 繁體 in the report." Tha
 
 Price: the packet will look more like 閒聊／面試／租屋 than a world briefing. Brief already owns exception signal. Mixing them is how Yuedu becomes a second morning digest in harder characters.
 
-Files: `/Users/n1/Research/grok-bot/yuedu-sources.md`, `/Users/n1/Research/grok-bot/YUEDU.md`.
+Files:,.

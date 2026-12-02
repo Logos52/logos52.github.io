@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import JournalRow from '../components/JournalRow.astro';
 import { buildJournalBoard, daysInMonth, firstWeekday, monthParts } from '../lib/journal-board';
 const notes = await getCollection('notes');
 const board = buildJournalBoard(notes);
@@ -20,6 +21,10 @@ function cells(id: string) {
   return out;
 }
 const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+function threadTitle(thread: string, title: string) {
+  if (thread !== 'Tsumugu') return title;
+  return title.replace(/^Tsumugu\s*[:\u2014\u2013-]\s*/, '');
+}
 ---
 
 <Base title="Journal — Logos52" description="The lab notebook, week by week." section="journal" source="journal">
@@ -86,14 +91,7 @@ const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep
                       <h2 class="jr-wh"><span class="jr-wn">{week.label.slice(0, 2)}</span> · {week.label.replace(/^W\d · /, '')}</h2>
                       {week.syn && <p class="jr-syn">{week.syn}</p>}
                       <div class="jr-rows">
-                        {
-                          week.entries.map((entry) => (
-                            <a class="jr-row" href={entry.href}>
-                              <span class="jr-d">{entry.day}</span>
-                              <span>{entry.title}</span>
-                            </a>
-                          ))
-                        }
+                        {week.entries.map((entry) => <JournalRow day={entry.day} title={entry.title} href={entry.href} />)}
                       </div>
                       {
                         week.news.length > 0 && (
@@ -130,14 +128,7 @@ const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep
                       <h2 class="jr-wh">{week.label}</h2>
                       <div class="jt-cols">
                         <div>
-                          {
-                            week.entries.map((entry) => (
-                              <a class="jr-row" href={entry.href}>
-                                <span class="jr-d">{entry.day}</span>
-                                <span>{entry.title}</span>
-                              </a>
-                            ))
-                          }
+                          {week.entries.map((entry) => <JournalRow day={entry.day} title={entry.title} href={entry.href} />)}
                         </div>
                         <div class="jt-news">
                           {
@@ -181,14 +172,9 @@ const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep
             board.threads.map((thread) => (
               <section id={`thread-${thread.name.toLowerCase().replace(/\s+/g, '-')}`}>
                 <h2 class="sec-h">{thread.name}</h2>
-                {
-                  thread.entries.map((entry) => (
-                    <a class="jr-row" href={entry.href}>
-                      <span class="jr-d">{entry.day}</span>
-                      <span>{entry.title}</span>
-                    </a>
-                  ))
-                }
+                {thread.entries.map((entry) => (
+                  <JournalRow day={entry.day} title={threadTitle(thread.name, entry.title)} href={entry.href} />
+                ))}
               </section>
             ))
           }

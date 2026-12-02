@@ -1,5 +1,6 @@
 ---
 title: "What works: Grok 4.6 and Grok Bot"
+thread: "Models and agents"
 description: "Rank the jobs, not the brand. Fable writes. Grok 4.6 compiles and executes. Grok Bot stands watch on public material, packet only. The field catalog is not a roster."
 type: journal
 status: superseded

@@ -1,5 +1,6 @@
 ---
 title: "Pages Read as Posts"
+thread: "Wiki and site"
 description: "Ruling: the blog register's voice becomes the default for wiki and personal pages going forward; WPW everywhere; Condensed/MOC/decision/chrome keep their own registers; em-dash scope unruled."
 type: journal
 status: developing

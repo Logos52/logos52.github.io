@@ -1,5 +1,6 @@
 ---
 title: "Grok TTS is out for Mandarin"
+thread: "Language study"
 type: journal
 status: settled
 created: 2026-09-03
@@ -22,7 +23,7 @@ Wedge, 2026-09-03, verbatim: "no these voices are not that good for Mandarin. ma
 
 Episode 2 is a script titled 新手, draft 1. That script has 602 spoken lines and 4,571 Chinese characters. Speakers 阿迪, 星野, and 阮草 still needed a production voice. Speakers 金多恩, 白龍, and 沈文 already have locked Qwen identities he is happy with. Before Wedge opened the playground, 金多恩, 白龍, and 沈文 were going to stay on Qwen3-TTS. Grok TTS was only in the running for 阿迪, 星野, and 阮草.
 
-Grok TTS was tested as a different engine, not as another Qwen voice recipe. Official price is $15 per million characters, about $0.07 for one clean pass of episode 2. The xAI team on this Mac has no API credits. He listened in the playground with no key. The paste lines are at `/Users/n1/Projects/tan/library/voice-bakeoff/grok-tts-trial/EP2-PLAYGROUND-SAMPLE.txt`.
+Grok TTS was tested as a different engine, not as another Qwen voice recipe. Official price is $15 per million characters, about $0.07 for one clean pass of episode 2. The xAI team on this Mac has no API credits. He listened in the playground with no key. The paste lines are .
 
 Grok TTS ships five original stock voices: Eve, Ara, Rex, Sal, and Leo. Eve and Ara are women. Rex, Sal, and Leo are men. Those five voices are enough people for 阿迪, 星野, and 阮草 if the Mandarin had been good. The playground voice list also has twenty-one later flagship voices. The ruling killed Grok TTS before those later voices could matter.
 
@@ -40,7 +41,7 @@ Qwen3-TTS stays free and local. The identity locks already paid for 金多恩, �
 
 In July 2026 a podcast handoff banned metered APIs. Today's listen asked whether metered APIs should stay banned for Grok TTS. They should, for Mandarin.
 
-Today's listen is catalogued as A-43 in `/Users/n1/Projects/tan/library/voice-bakeoff/ATTEMPT-CATALOG.md`. Tag: ZERO-LIKE. He liked none of the Grok voices he heard. The catalog rule for that tag: do not retry Grok TTS for Mandarin.
+Today's listen is catalogued as A-43 in. Tag: ZERO-LIKE. He liked none of the Grok voices he heard. The catalog rule for that tag: do not retry Grok TTS for Mandarin.
 
 **Decided:** Mandarin speech on the Tsumugu gaming podcast stays on Chinese local models. Qwen3-TTS is the live engine. Grok TTS is out for Mandarin podcast voicing.
 

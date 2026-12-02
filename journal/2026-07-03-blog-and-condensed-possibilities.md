@@ -1,4 +1,5 @@
 ---
+thread: "Other"
 date: 2026-07-03
 draft: true
 tags: [writing, blog, backlog, condensed, tsumugu, learning]

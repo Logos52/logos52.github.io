@@ -1,5 +1,6 @@
 ---
 title: "The Context Problem"
+thread: "Other"
 type: journal
 status: current
 created: 2026-08-22
@@ -33,10 +34,10 @@ This journal exists so the research does not have to be run again. His words: "i
 - `02 - System/The Generator - Selfhood.md` — the lane, steps 0 to 6, under "How a page under this file is made". The context block (the four things a sentence depends on, and the test) is in all three generator files.
 - `02 - System/Writing Standards.md` §6 — the floor, in his words, and the pointer to the lane.
 - `01 - Workbench/jargon-source-audit-2026-08-21.md` — the day before: which lines in nine instruments produce the fault, 148 verified.
-- The memory that holds this for Claude: `/Users/n1/.claude/projects/-Users-n1/memory/context-on-the-page.md`.
-- `/Users/n1/Projects/llm-knowledge-base/wiki/Research/Context Problem Research Bank.md` — outside research, 2026-08-22: X, papers, Wikipedia MOS, tools, and which public fixes are the failed class. Attempt catalog beside it.
-- `/Users/n1/Projects/llm-knowledge-base/wiki/Writing Craft/The Context Problem.md` — public wiki page.
-- `/Users/n1/Projects/llm-knowledge-base/01 - Workbench/HANDOFF-Claude-context-generator-2026-08-22.md` — packet for Claude to try a new generator file. Does not rewrite the locked act.
+- The memory that holds this for Claude is the context-on-the-page note.
+- outside research, 2026-08-22: X, papers, Wikipedia MOS, tools, and which public fixes are the failed class. Attempt catalog beside it.
+- public wiki page.
+- packet for Claude to try a new generator file. Does not rewrite the locked act.
 
 ## His definition of proper context, 2026-08-22
 
@@ -272,7 +273,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The same recommendation set after one re-explanation; he still could not follow items 1, 2 and 5 or the lettered options B, D, A, E.
 - Claude's diagnosis: I was citing shorthand across your docs (beat labels, dashboard jargon) instead of walking one thread of reasoning at a time
-- Fix: memory written · mechanism · /Users/n1/.claude/projects/-Users-n1/memory/explain-one-thread-at-a-time.md (situation → problem → options → recommendation; unpack every label)
+- Fix: memory written · mechanism · (situation → problem → options → recommendation; unpack every label)
 - Came back in the session: yes 2026-07-17T11:56
 - Note: Claude also regenerated every item "from the ground up" in the same turn; he stated the positive rule as well ("more cogent ... explanations generally").
 
@@ -357,7 +358,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The rebuilt centerpiece scene where 星野 lights 阮草 with an andon; he added "don't just patch things together and pass it off as \"depth\"" and "you're falling into a trap of 'i'm putting things together' without actually understanding the moral core of 'why'".
 - Claude's diagnosis: The rule goes in first, because you're right that it's a pattern and not a one-off.
-- Fix: memory written · mechanism · /Users/n1/.claude/projects/-Users-n1/memory/depth-derive-from-why.md — derive the domain's internal logic first, then reason up
+- Fix: memory written · mechanism · derive the domain's internal logic first, then reason up
 - Came back in the session: yes 2026-07-17T14:11
 - Note: He asked for it as a standing rule; Claude then wrote "Now the why, from the ground, before any scene" and rebuilt the scene from the craft's own laws.
 
@@ -524,7 +525,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The planned tan audio library content — spoken material that must be followable without a reader's ability to re-read.
 - Claude's diagnosis: none
-- Fix: standards or instrument edited · mechanism · ~/Projects/tan/PRD-tan.md (ears-only register law: one idea per sentence, concrete words, no nested clauses, dense sources transformed down)
+- Fix: standards or instrument edited · mechanism · (ears-only register law: one idea per sentence, concrete words, no nested clauses, dense sources transformed down)
 - Came back in the session: no
 - Note: Borderline: a forward-looking constraint on writing not yet produced, but it is the positive statement of the density rule for a listener who cannot go back.
 
@@ -542,7 +543,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 > where do i paste the token in the command you gave me
 
-- The writing: Claude's terminal instruction for storing the Cloudflare token: `read -rs "CF?Paste token, then Enter: " && printf '%s' "$CF" > ~/.cloudflare/token ...` — written assuming he knew a shell prompt waits for input and that -s hides the paste.
+- The writing: Claude's terminal instruction for storing the Cloudflare token: `read -rs "CF?Paste token, then Enter: " && printf '%s' "$CF" >...` — written assuming he knew a shell prompt waits for input and that -s hides the paste.
 - Claude's diagnosis: You don't type it into the command — the command prompts you, then waits. The confusing part is that nothing appears on screen when you paste; that's `-s` hiding it, not a hang.
 - Fix: regeneration of the text · none · the chat instructions (replaced with a pbpaste one-liner and a step-by-step sequence)
 - Came back in the session: yes — 2026-07-22T11:01
@@ -571,7 +572,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 > can you give me something simpler so i can run it, i have it downloaded in my downloads folder.  do i just paste it in the *?  i have to press left arrow and wait for it to move.  also, it says Operation not permitted
 
-- The writing: Claude's shell instruction `mv ~/Downloads/*.json ~/.gsc/tsumugu-ed.json` plus an aside about adjusting the mv — assumed he knew what the glob `*` meant and how to edit a command line.
+- The writing: Claude's shell instruction `mv ` plus an aside about adjusting the mv — assumed he knew what the glob `*` meant and how to edit a command line.
 - Claude's diagnosis: none
 - Fix: nothing visible · mechanism · none — Claude replaced the instruction with doing the file move itself
 - Came back in the session: yes — 2026-07-22T12:14
@@ -632,7 +633,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The voice-review deliverable: wav files with two candidate voices interleaved in one file and no labels, so he could not tell which voice he was hearing.
 - Claude's diagnosis: You're right — that A/B-interleaved-in-one-file format was a bad call.
-- Fix: standards or instrument edited · mechanism · /Users/n1/Projects/tan/library/voice-bakeoff/LISTEN-R11.html (new listening page, one voice per player, plain-word labels)
+- Fix: standards or instrument edited · mechanism · (new listening page, one voice per player, plain-word labels)
 - Came back in the session: yes 2026-08-04T11:42
 - Note: Borderline: an audio deliverable rather than prose, but the complaint is that nothing is labeled or explained so he cannot follow it. He restated it at 10:37 ("this is giving me the same problem") and at 10:41 ("i feel like im complaining baout the same things to you multiple times but nothing is changing").
 
@@ -721,7 +722,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: Claude's read-out of the SFX research report (RESEARCH-SOURCING.md) — OAuth flows, FSD50K indexing, UCS naming, BWF/iXML provenance, 48-vs-44.1 masters — delivered as findings with no line from them to what he should do.
 - Claude's diagnosis: Most of that report answers a stricter question than the one you're asking — and the strictness came from your own `README.md` gate
-- Fix: regeneration of the text · none · chat re-read of /Users/n1/Projects/tan/library/sfx/RESEARCH-SOURCING.md (report itself not rewritten)
+- Fix: regeneration of the text · none · chat re-read of (report itself not rewritten)
 - Came back in the session: yes — 2026-07-25T12:13
 - Note: Borderline: phrased as 'what does that mean for me' rather than 'I don't understand', but the complaint is a dense findings dump with no ground under it for him.
 
@@ -751,7 +752,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: EP1 draft7, the TAN podcast script, written section by section; also the 外號 exchange (「下一題。」) which he called off-topic and a distraction.
 - Claude's diagnosis: Sacks: in good conversation the move is *"not by a topic-close followed by a topic beginning, but by a stepwise move…"* A script in numbered sections is 100% boundaried and every boundary unlicensed.
-- Fix: standards or instrument edited · mechanism · /Users/n1/Projects/tsumugu-core/.claude/worktrees/canon-stale-scrub/docs/companion/craft/DIALOGUE-STANDARDS.md (new file); later memory write-conversation-not-sections.md
+- Fix: standards or instrument edited · mechanism · (new file); later memory write-conversation-not-sections.md
 - Came back in the session: yes — 2026-07-25T17:51
 
 ### 2026-07-25T12:13 · 3481acab · L646
@@ -799,7 +800,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: EP02-OUTLINE-v5.md, specifically the beat 「阮草：好。」 with nothing following it — beats delivering information and stopping.
 - Claude's diagnosis: that's a beat delivering information and stopping, not a person receiving another person. Rule 1 is the receipt law and I broke it in the outline itself
-- Fix: checker or detector built · mechanism · /Users/n1/Projects/tsumugu-core/.../craft/AUTHORING-CHECKLIST.md (new, 8 items) + ~/.claude/hooks/gate-authoring-direction.sh (requires SITUATION plus ≥2 RECEIVES lines)
+- Fix: checker or detector built · mechanism · (new, 8 items) + (requires SITUATION plus ≥2 RECEIVES lines)
 - Came back in the session: yes — 2026-07-25T18:58
 
 ### 2026-07-25T19:08 · 2b4e2033 · ~L2230 (his turn elided from the condensed transcript; verbatim preserved in the in-file session summary at L4495)
@@ -1212,7 +1213,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 ### 2026-07-28T20:50 · b4d1fe41 · L740
 
-> there's no green button. also it's broken file:///Users/n1/Projects/tsumugu-core/.claude/worktrees/canon-stale-scrub/docs/companion/craft/research/tan-podcast/EP01-BREAK-BOARD-v2.html
+> there's no green button. also it's broken
 
 - The writing: Claude's instruction telling him to click a green save button and, before that, an export control labelled only 'Export order' that did not say what it did.
 - Claude's diagnosis: It exports your edits too; the label just doesn't say so.
@@ -1292,7 +1293,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 > also most of the notes you are sending me in this HTML file are in Chinese.  I read English as my primary language.
 
-- The writing: The reference-check board (/Users/n1/Projects/tan/library/voice-bakeoff/ep1-reference-check.html), whose notes, labels and badges (e.g. 待聽, 繁體餵 · 台灣腔, 中性/亮/沉/軟/累) were written in Chinese.
+- The writing: The reference-check board, whose notes, labels and badges (e.g. 待聽, 繁體餵 · 台灣腔, 中性/亮/沉/軟/累) were written in Chinese.
 - Claude's diagnosis: The board being in Chinese is also fixed going forward: all notes and labels in English, only the content itself in Chinese.
 - Fix: ban or rule added · rule · board chrome standard for all voice boards; applied on the next board (ep1-unit-check.html, "English UI throughout")
 - Came back in the session: yes 2026-08-05T13:28
@@ -1343,7 +1344,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The rebuilt ep1-unit-check.html board, which put an "Assembled references" splice-check section for six already-ruled voices in front of him alongside 阮草's open section, with no ground given for why previously-decided material was back.
 - Claude's diagnosis: Fair — that's the clean-board law and you're right to invoke it.
-- Fix: checker or detector built · mechanism · /Users/n1/Projects/tan/library/voice-bakeoff/ep1-unit-check.html — board stripped to 阮草 only; board check now enforces the clean-board rule
+- Fix: checker or detector built · mechanism · board stripped to 阮草 only; board check now enforces the clean-board rule
 - Came back in the session: no
 - Note: Claude's stated mechanism: "the board check now enforces the clean-board rule structurally: everything awaiting your judgment must be on the page, everything ruled comes off."
 
@@ -1392,7 +1393,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The ep1-reference-check.html ruling board Claude built for him: its chrome and directions were written in Chinese, a language he does not read, so he could not use the surface he was asked to rule on; he restated it a turn later as "you forgot i need the directions to be in English".
 - Claude's diagnosis: the board's directions are in Chinese, which you've told me before must be English for you
-- Fix: memory written · rule · /Users/n1/.claude/projects/-Users-n1/memory/wedge-boards-english-only.md (indexed in MEMORY.md); English-only chrome carried into the repair handoff HANDOFF-EP1-REFERENCE-REPAIR-2026-08-07.md
+- Fix: memory written · rule · (indexed in MEMORY.md); English-only chrome carried into the repair handoff HANDOFF-EP1-REFERENCE-REPAIR-2026-08-07.md
 - Came back in the session: yes — 2026-08-09T09:43
 - Note: Borderline: the surface is a listening board, not prose, and the barrier is language rather than density. Included because it is a deliverable written in terms the reader cannot decode, and he had said it before ("i mentioned before", "you forgot").
 
@@ -1419,9 +1420,9 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 > the reading and on-ramp is still a little too mechanical.  any ideas on how to make it flow better?
 
-- The writing: The first assembled draft of the ego wiki page at /Users/n1/Projects/llm-knowledge-base/01 - Workbench/Fable - The Two Meanings of Ego.md — its opening and its body.
+- The writing: The first assembled draft of the ego wiki page at - Workbench/Fable - The Two Meanings of Ego.md — its opening and its body.
 - Claude's diagnosis: The two definitions and the word "substances" all land within the first five sentences, before the reader has felt either failure the page is about
-- Fix: regeneration of the text · mechanism · /Users/n1/Projects/llm-knowledge-base/01 - Workbench/Fable - The Two Meanings of Ego.md regenerated; law added to the blog-post section of /Users/n1/Projects/llm-knowledge-base/02 - System/Writing Standards.md
+- Fix: regeneration of the text · mechanism · Workbench/Fable - The Two Meanings of Ego.md regenerated; law added to the blog-post section of - System/Writing Standards.md
 - Came back in the session: yes 2026-08-11T08:15
 - Note: Borderline by wording ("mechanical"), included because Claude's diagnosis is the family: definitions arriving before the reader has felt the problem they name, plus a "catalog rhythm" where "the procession is what feels assembled."
 
@@ -1431,7 +1432,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The 星野 VoiceDesign recipe Claude had been generating from for the whole campaign — a Chinese prompt he had never been shown word by word or glossed, only referred to by arm names (V1 no-rush, V3 soft); he adds "since i worry you are looking in the wrong directions. you have traditionally been unreliable at predicting voices".
 - Claude's diagnosis: Plainly, here is the entire prompt that generates her — every word of it, glossed
-- Fix: line patch of the text · mechanism · chat reply; then the clause board /Users/n1/Projects/tan/library/voice-bakeoff/xy-clause-strike.html listing each clause with its gloss and a Strike button
+- Fix: line patch of the text · mechanism · chat reply; then the clause board listing each clause with its gloss and a Strike button
 - Came back in the session: yes — 2026-08-11T07:32
 - Note: Borderline: phrased as a question rather than a complaint, but "i'll ask plainly" marks the prior answers as not plain, and the fix was to render an artifact he had been ruling on blind into terms he could read.
 
@@ -1441,7 +1442,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The glossed recipe line Claude had just printed — 明亮高音 and 仍高音 inside the 星野 prompt, carried verbatim through every recipe generation for the whole campaign without anyone telling him 高音 orders high register rather than bright timbre.
 - Claude's diagnosis: 高音 means high-*pitched* — a register order, not a color
-- Fix: standards or instrument edited · rule · recipe arms rebuilt in /Users/n1/Projects/tan/library/voice-bakeoff/samples/fresh-calm/ (bright-not-high arm); word rulings stamped in /Users/n1/Projects/tan/library/voice-bakeoff/REF-REGISTRY.json; accent-law revision written into /Users/n1/Projects/tan/library/voice-bakeoff/HOW-TO-GENERATE-VOICES.md
+- Fix: standards or instrument edited · rule · recipe arms rebuilt for the bright-not-high arm; word rulings stamped in the voice registry; the accent law written into the voice guide
 - Came back in the session: no
 - Note: Borderline: the complaint is that a term inside a Claude-authored artifact meant something other than what he understood it to mean — an unexplained house term in a script he cannot read, not prose density.
 
@@ -1449,9 +1450,9 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 > juggling new people in your brain adds an additional piece to an otherwise taxed out working memory. so no to names.
 
-- The writing: The self-talk page draft /Users/n1/Projects/llm-knowledge-base/01 - Workbench/Fable - Catching the Inner Voice.md — body prose introducing researcher names ("in one sentence, you talk about Vygotsky and then Luria") and stacking multiple sources per paragraph.
+- The writing: The self-talk page draft - Workbench/Fable - Catching the Inner Voice.md — body prose introducing researcher names ("in one sentence, you talk about Vygotsky and then Luria") and stacking multiple sources per paragraph.
 - Claude's diagnosis: the reader's working memory is a paid channel and every name spends a slot teaching nothing
-- Fix: standards or instrument edited · rule · "Names in footnotes" law added to /Users/n1/Projects/llm-knowledge-base/02 - System/Writing Standards.md; page regenerated whole; grep check run for researcher surnames before the Sources block
+- Fix: standards or instrument edited · rule · "Names in footnotes" law added to - System/Writing Standards.md; page regenerated whole; grep check run for researcher surnames before the Sources block
 - Came back in the session: yes 2026-08-11T08:15
 - Note: He restated the same message three times (L1101, L1106, L1110); the third adds "fix this at a generational level, do not patchwork."
 
@@ -1461,7 +1462,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The self-talk page's opening paragraph, specifically its second sentence: "Somewhere between the tasks there is a voice appraising, replaying, instructing, warning, and it feels less like an activity than like a readout — a report on how things are." He opened with "i don't relaly understand this part".
 - Claude's diagnosis: an on-ramp sentence's job is recognition, a nod from lived experience with zero new concepts, and that sentence demanded two learnings
-- Fix: ban or rule added · rule · Proposed sentence-level density law ("the sentence is a working-memory unit too") for /Users/n1/Projects/llm-knowledge-base/02 - System/Writing Standards.md
+- Fix: ban or rule added · rule · Proposed sentence-level density law ("the sentence is a working-memory unit too") for - System/Writing Standards.md
 - Came back in the session: yes 2026-08-11T08:46
 - Note: He rejected the rule in the next turn ("that reading is too flat... why don't you just talk the same way you talk in this chat?") and Claude withdrew it as "a mechanical count minted from the strike's silhouette."
 
@@ -1471,7 +1472,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The self-talk page's first sentence: "Most days have a voice running through them". He added "this is not an explanation, it's a hook."
 - Claude's diagnosis: the sentence presumes a shared referent it never built, which means it only works on readers who already carry my meaning
-- Fix: regeneration of the text · mechanism · Opener of /Users/n1/Projects/llm-knowledge-base/01 - Workbench/Fable - Catching the Inner Voice.md; ultimately /Users/n1/Projects/llm-knowledge-base/wiki/Writing Craft/Opening Moves Catalog.md built from researched exemplars
+- Fix: regeneration of the text · mechanism · Opener of - Workbench/Fable - Catching the Inner Voice.md; ultimately Craft/Opening Moves Catalog.md built from researched exemplars
 - Came back in the session: yes 2026-08-11T09:00
 - Note: Claude cited his existing law back: "nothing appears without context, terms introduced before they work." Ten regenerated openers were all struck; the family was only closed at 2026-08-11T10:13 when openers were derived from a researched corpus (gwern, Graham) and the page took an abstract block — a change of input, not a new ban.
 
@@ -1481,7 +1482,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The per-bot prompts Claude had just written, each opening "You are Intake. Single duty:" / "You are Corpus. Single duty:", against the same term as used in outside guides; he says "im not sure what that means.  or maybe i'm overthinking things".
 - Claude's diagnosis: the guides mean one **standing duty** per bot
-- Fix: standards or instrument edited · rule · /Users/n1/Projects/llm-knowledge-base/wiki/Systems/AI & Agentic Systems/Bot Operating Rules.md written at his request as directions for himself; §The Cold Open added to /Users/n1/Projects/llm-knowledge-base/02 - System/Writing Standards.md
+- Fix: standards or instrument edited · rule · & Agentic Systems/Bot Operating Rules.md written at his request as directions for himself; §The Cold Open added to - System/Writing Standards.md
 - Came back in the session: no
 - Note: Borderline: the undefined term is attributed to "other guides", but it is the same term Claude used unexplained in the bot prompts, and the fix was a page that defines it ("bots watch, the desk changes things").
 
@@ -1491,7 +1492,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The existing 331 wiki pages plus the old Writing Standards file; in the same turn he calls the standard "a poor patchwork version that relied on patching things over and over until something appeared usable" and says "i want to be able to open up a page and have it read smoothly to me."
 - Claude's diagnosis: One shot, not a patch — patchwork is your diagnosis, so another patch is disqualified
-- Fix: regeneration of the text · mechanism · /Users/n1/Projects/llm-knowledge-base/02 - System/Writing Standards.md regenerated whole; program written up as /Users/n1/Projects/llm-knowledge-base/PRDs/PRD-Wiki-Regeneration.md
+- Fix: regeneration of the text · mechanism · System/Writing Standards.md regenerated whole; program written up as
 - Came back in the session: yes 2026-08-12T18:45
 - Note: Two separate complaints in one turn: pages don't read to a new reader, and the standards are patchwork. Both drove the same one-shot-generation pipeline.
 
@@ -1511,7 +1512,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The PRD line Claude had written, "The defect is not prose quality", which he rejects as the framing for the whole regeneration program.
 - Claude's diagnosis: Prose quality came back unmeasured because I never asked for it, and I then repeated the omission as a finding
-- Fix: standards or instrument edited · mechanism · /Users/n1/Projects/llm-knowledge-base/PRDs/PRD-Wiki-Regeneration.md; n-gram overlap check now also run between original and regenerated page
+- Fix: standards or instrument edited · mechanism · n-gram overlap check now also run between original and regenerated page
 - Came back in the session: yes 2026-08-12T20:36
 - Note: Borderline: stated as a prose-quality complaint, not explicitly a reader-context one, but it is the same 'doesn't read well to a new reader' thread from L76 and Claude's diagnosis cites the rubric's missing reader axis ("buried thesis, undefined terms, no sources, scaffolding").
 
@@ -1521,9 +1522,9 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The regenerated openings of four pilot pages, e.g. Bear Hunter's "Aim converts… Shoot answers… Skin rebuilds…" and Three Pillars' "Preparation is… Interactive immersion is… Freeflow immersion is…" — components and glossary terms before the reader is told what the page is about.
 - Claude's diagnosis: the opening paragraph is being used as a definitions dump. That breaks whole–part–whole at the door, and it breaks the one-focus-at-a-time law too
-- Fix: standards or instrument edited · rule · /Users/n1/Projects/llm-knowledge-base/02 - System/Writing Standards.md (L15 rewritten, L20a added: opening paragraph names the whole, one term maximum); /Users/n1/Projects/llm-knowledge-base/wiki/Writing Craft/Opening Moves Catalog.md move 8 gloss corrected
+- Fix: standards or instrument edited · rule · System/Writing Standards.md (L15 rewritten, L20a added: opening paragraph names the whole, one term maximum); Craft/Opening Moves Catalog.md move 8 gloss corrected
 - Came back in the session: yes 2026-08-12T21:16
-- Note: Follow-on turns (L938, L971) added the mechanism half: the generation prompt must open the catalog entry before drafting, and /Users/n1/Projects/llm-knowledge-base/02 - System/Regeneration Checklist.md was created as step zero with proof-of-read quotes grepped against disk.
+- Note: Follow-on turns (L938, L971) added the mechanism half: the generation prompt must open the catalog entry before drafting, and - System/Regeneration Checklist.md was created as step zero with proof-of-read quotes grepped against disk.
 
 ### 2026-08-12T21:16 · a6497868 · L1246
 
@@ -1531,7 +1532,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: Five regenerated opening sentences. The quoted one: "Interiority runs on one causal chain: a past event, the false belief it installed, the external goal produced by this belief, and the inner truth this goal blocks." Same turn: "too many things happening in the intro sentence" (Savings Rate, Two Egos), "parts again, not wholes" (Three Pillars), "SIR is a little bit weird, too mechanics heavy.  also it's too heavy to start."
 - Claude's diagnosis: Sentence one stopped naming the subject and started arguing the page
-- Fix: standards or instrument edited · mechanism · L20a (lead is the whole, not the sharpest part), L20b (one proposition, in owned words, tell = "a term the reader must be taught"), L20c in /Users/n1/Projects/llm-knowledge-base/02 - System/Writing Standards.md; strikes filed in /Users/n1/Projects/llm-knowledge-base/02 - System/Rejected Specimens.md
+- Fix: standards or instrument edited · mechanism · L20a (lead is the whole, not the sharpest part), L20b (one proposition, in owned words, tell = "a term the reader must be taught"), L20c in - System/Writing Standards.md; strikes filed in - System/Rejected Specimens.md
 - Came back in the session: yes 2026-08-13T08:15
 - Note: The clearest instance in the corpus: an undefined house term ("Interiority") in sentence one, plus density and parts-before-whole complaints in the same turn. The specimen file is a mechanism — every later generation reads it before drafting.
 
@@ -1551,7 +1552,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The Selfhood and the Ledger opener "Staying quiet costs other people something too."
 - Claude's diagnosis: a claim about an unnamed thing can only be decoded by someone who already holds the model
-- Fix: regeneration of the text · rule · Opening of /Users/n1/Projects/llm-knowledge-base/01 - Workbench/regen-2026-08/wiki/Concepts/Selfhood and the Ledger.md; specimen filed in /Users/n1/Projects/llm-knowledge-base/02 - System/Rejected Specimens.md
+- Fix: regeneration of the text · rule · Opening of - Workbench/regen-2026-08/wiki/Concepts/Selfhood and the Ledger.md; specimen filed in - System/Rejected Specimens.md
 - Came back in the session: yes 2026-08-13T14:47
 - Note: Recoverable only from the in-file compaction summary at L1454; Claude quotes the "what does it even mean" strike back at L322 when diagnosing.
 
@@ -1561,7 +1562,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The copular-definition openers for Selfhood and the Ledger (an "X is Y" sentence whose complement was an operation between abstractions).
 - Claude's diagnosis: none
-- Fix: standards or instrument edited · rule · Copular execution law added to /Users/n1/Projects/llm-knowledge-base/wiki/Writing Craft/Opening Moves Catalog.md: "the complement decides, not the grammar"
+- Fix: standards or instrument edited · rule · Copular execution law added to Craft/Opening Moves Catalog.md: "the complement decides, not the grammar"
 - Came back in the session: yes 2026-08-13T15:11
 - Note: Borderline: the complaint is about a form failing, but the installed law is squarely the family — an accepted copular hands over a feelable thing, while "an operation between abstractions in the complement is a compressed step however short" and routes to a run-up. Recoverable only from the compaction summary.
 
@@ -1569,9 +1570,9 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 > as for confidence calibration, your cold thesis opening needs a run-up. it's too heavy to start.
 
-- The writing: The cold-thesis opener of /Users/n1/Projects/llm-knowledge-base/01 - Workbench/regen-2026-08/wiki/Dimensions/Mindset/Confidence Calibration.md (the "Being sure is a feeling before it is anything else" line).
+- The writing: The cold-thesis opener of - Workbench/regen-2026-08/wiki/Dimensions/Mindset/Confidence Calibration.md (the "Being sure is a feeling before it is anything else" line).
 - Claude's diagnosis: none
-- Fix: regeneration of the text · none · /Users/n1/Projects/llm-knowledge-base/01 - Workbench/regen-2026-08/wiki/Dimensions/Mindset/Confidence Calibration.md
+- Fix: regeneration of the text · none · Workbench/regen-2026-08/wiki/Dimensions/Mindset/Confidence Calibration.md
 - Came back in the session: no
 - Note: Recoverable only from the in-file compaction summary at L1454; the eventual accepted opener CC-B came from the positive generation stance at 16:18.
 
@@ -1591,7 +1592,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The same four rewritten openings; WPW's "Whole-part-whole is a test of understanding, taken by teaching a subject out loud from memory with every source closed" passes, the Procrastination and Decision Making dictionary lines fail.
 - Claude's diagnosis: Procrastination and Decision Making fail because the reader already owns those words
-- Fix: standards or instrument edited · mechanism · L20a-i in /Users/n1/Projects/llm-knowledge-base/02 - System/Writing Standards.md; nine specimens in /Users/n1/Projects/llm-knowledge-base/02 - System/Rejected Specimens.md; owns-term ruling moved into the per-page opening brief in every research bank
+- Fix: standards or instrument edited · mechanism · L20a-i in - System/Writing Standards.md; nine specimens in - System/Rejected Specimens.md; owns-term ruling moved into the per-page opening brief in every research bank
 - Came back in the session: no
 - Note: The rule is stated as a reader-knowledge test: reader doesn't own the term → the definition is the payload; reader owns it → the definition delivers nothing. Portable test added: move the line onto a stranger's page on the same subject.
 
@@ -1599,9 +1600,9 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 > D is not a good one, it makes no sense.  maybe it might work for certain articles.
 
-- The writing: Two of six candidate openings on the Fixed vs Growth Mindset openers board at /Users/n1/Projects/llm-knowledge-base/01 - Workbench/regen-2026-08/OPENERS-BOARD-Fixed-vs-Growth-Mindset.md — candidate D and candidate F.
+- The writing: Two of six candidate openings on the Fixed vs Growth Mindset openers board at - Workbench/regen-2026-08/OPENERS-BOARD-Fixed-vs-Growth-Mindset.md — candidate D and candidate F.
 - Claude's diagnosis: none
-- Fix: standards or instrument edited · none · Strikes filed with his verbatim words in /Users/n1/Projects/llm-knowledge-base/02 - System/Rejected Specimens.md and stamped on the openers board
+- Fix: standards or instrument edited · none · Strikes filed with his verbatim words in - System/Rejected Specimens.md and stamped on the openers board
 - Came back in the session: yes 2026-08-13T14:42
 - Note: Same turn also carries "F is noncoherent, incoherently written." Candidate texts for D and F are not visible in the condensed transcript.
 
@@ -1609,9 +1610,9 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 > no for 2. that selfhood and the ledger starts out too heavy.
 
-- The writing: Opener of /Users/n1/Projects/llm-knowledge-base/01 - Workbench/regen-2026-08/wiki/Concepts/Selfhood and the Ledger.md: "A ledger that prices every cost of speaking and none of its contribution computes silence as the answer in every room. Meiwaku, run as a speaking rule, is that ledger..."
+- The writing: Opener of - Workbench/regen-2026-08/wiki/Concepts/Selfhood and the Ledger.md: "A ledger that prices every cost of speaking and none of its contribution computes silence as the answer in every room. Meiwaku, run as a speaking rule, is that ledger..."
 - Claude's diagnosis: the opening ran on the page's analytical machinery — the ledger metaphor as grammatical subject, three compressed propositions — instead of the human thing
-- Fix: regeneration of the text · rule · Opening of /Users/n1/Projects/llm-knowledge-base/01 - Workbench/regen-2026-08/wiki/Concepts/Selfhood and the Ledger.md; filed as specimen #15 in /Users/n1/Projects/llm-knowledge-base/02 - System/Rejected Specimens.md
+- Fix: regeneration of the text · rule · Opening of - Workbench/regen-2026-08/wiki/Concepts/Selfhood and the Ledger.md; filed as specimen #15 in - System/Rejected Specimens.md
 - Came back in the session: yes 2026-08-13T14:44
 - Note: In the same turn he accepted the Meiwaku opener as "simple clean but intellectually robust as a starter."
 
@@ -1621,7 +1622,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The regenerated Selfhood and the Ledger opener: "Staying quiet costs other people something too. Meiwaku, run as a speaking rule, never counts that cost..."
 - Claude's diagnosis: The whole of this page, in owned words, is the practice itself
-- Fix: regeneration of the text · rule · Opening of /Users/n1/Projects/llm-knowledge-base/01 - Workbench/regen-2026-08/wiki/Concepts/Selfhood and the Ledger.md; specimen #16 in /Users/n1/Projects/llm-knowledge-base/02 - System/Rejected Specimens.md
+- Fix: regeneration of the text · rule · Opening of - Workbench/regen-2026-08/wiki/Concepts/Selfhood and the Ledger.md; specimen #16 in - System/Rejected Specimens.md
 - Came back in the session: yes 2026-08-13T14:47
 - Note: Borderline by wording (his whole/part law), included because the fault is a thesis landing with no ground under it — Claude's own later diagnosis says the claim "can only be decoded by someone who already holds the model."
 
@@ -1641,7 +1642,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The Selfhood and the Ledger intro; his own prescription — "there are two things that need to be defined first. What is selfhood, and what is the Ledger. then you can write a thesis after those are defined."
 - Claude's diagnosis: none
-- Fix: standards or instrument edited · mechanism · "Priming and backstory openings" family (moves 15–19, required where no name exists) added to /Users/n1/Projects/llm-knowledge-base/wiki/Writing Craft/Opening Moves Catalog.md
+- Fix: standards or instrument edited · mechanism · "Priming and backstory openings" family (moves 15–19, required where no name exists) added to Craft/Opening Moves Catalog.md
 - Came back in the session: yes 2026-08-13T15:04
 - Note: Positive statement of the rule: a term must be defined before a thesis can use it, and pages without a nameable subject need a run-up.
 
@@ -1651,7 +1652,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: Candidate 2 ("the why") for Selfhood and the Ledger: "There is a discipline this vault takes seriously: count what your presence costs other people... And there is the thing the discipline was supposed to protect..."
 - Claude's diagnosis: the "There is… And there is…" scaffold is visible armature, and its third sentence stacks three mechanisms behind a colon
-- Fix: regeneration of the text · rule · Three rewrites (2a/2b/2c) of the opening; specimens 20–21 filed in /Users/n1/Projects/llm-knowledge-base/02 - System/Rejected Specimens.md
+- Fix: regeneration of the text · rule · Three rewrites (2a/2b/2c) of the opening; specimens 20–21 filed in - System/Rejected Specimens.md
 - Came back in the session: yes 2026-08-13T15:11
 - Note: Same turn strikes "the problem first" and "the rule came first" as trite, a different family.
 
@@ -1661,7 +1662,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: Candidates 2a/2b/2c for Selfhood and the Ledger, e.g. 2c: "When you weigh a sentence before saying it, the costs arrive on their own — the room's time, everyone's attention, the chance of being wrong out loud — and the value never does..."
 - Claude's diagnosis: Your on-ramp is about *density*, not word count: bird's-eye first, sentences that ask nothing, familiar ground, and the thesis arriving only once the ground exists
-- Fix: standards or instrument edited · rule · Step-height law written into the priming section of /Users/n1/Projects/llm-knowledge-base/wiki/Writing Craft/Opening Moves Catalog.md; specimens 22–24 in /Users/n1/Projects/llm-knowledge-base/02 - System/Rejected Specimens.md
+- Fix: standards or instrument edited · rule · Step-height law written into the priming section of Craft/Opening Moves Catalog.md; specimens 22–24 in - System/Rejected Specimens.md
 - Came back in the session: yes 2026-08-13T15:20
 - Note: Same turn cluster also carries "can you please just come up with a simple starting story.  stop trying to do too much too quickly" (L409) and "it's called "prestudy" and "priming" for a reason" (L413).
 
@@ -1671,7 +1672,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: Same Selfhood and the Ledger openers; his positive statement of what an on-ramp must be before any thesis arrives.
 - Claude's diagnosis: every candidate I've written — all ten — put a compressed thesis-atom in sentence one
-- Fix: standards or instrument edited · rule · Priming section of /Users/n1/Projects/llm-knowledge-base/wiki/Writing Craft/Opening Moves Catalog.md
+- Fix: standards or instrument edited · rule · Priming section of Craft/Opening Moves Catalog.md
 - Came back in the session: yes 2026-08-13T15:20
 - Note: The accepted opener that followed is the six-sentence ramp beginning "Most of being considerate is easy to see."
 
@@ -1679,9 +1680,9 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 > also the writing in general is too dense.  it needs to have a flow to it.  not just a bunch of facts.
 
-- The writing: The body and ending of /Users/n1/Projects/llm-knowledge-base/01 - Workbench/regen-2026-08/wiki/Concepts/Selfhood and the Ledger.md, whose accepted ramp intro was not matched by the middle and close.
+- The writing: The body and ending of - Workbench/regen-2026-08/wiki/Concepts/Selfhood and the Ledger.md, whose accepted ramp intro was not matched by the middle and close.
 - Claude's diagnosis: That's L23 and L26 broken in a page whose intro was built on exactly that law
-- Fix: standards or instrument edited · mechanism · W/P notation and mirror-close law into /Users/n1/Projects/llm-knowledge-base/02 - System/Writing Standards.md (L24) and the catalog's priming section; "research → structure → prose" step added to /Users/n1/Projects/llm-knowledge-base/01 - Workbench/regen-2026-08/RUN-FABLE-WRITE-LANE.md
+- Fix: standards or instrument edited · mechanism · W/P notation and mirror-close law into - System/Writing Standards.md (L24) and the catalog's priming section; "research → structure → prose" step added to - Workbench/regen-2026-08/RUN-FABLE-WRITE-LANE.md
 - Came back in the session: yes 2026-08-13T15:26
 - Note: He noted the repeat himself: "i complained to you about this before." The mechanism is the required intermediate artifact — a skeleton audited for wholes before any prose exists.
 
@@ -1691,7 +1692,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The audited W/P skeleton for the Selfhood and the Ledger body — a run of parts with no whole resurfacing between them.
 - Claude's diagnosis: none
-- Fix: standards or instrument edited · rule · Monotony clause added to L24 of /Users/n1/Projects/llm-knowledge-base/02 - System/Writing Standards.md
+- Fix: standards or instrument edited · rule · Monotony clause added to L24 of - System/Writing Standards.md
 - Came back in the session: yes 2026-08-13 (~15:52, Confidence Calibration run-up)
 - Note: Borderline: structural, but continuous with the same-turn "not just a bunch of facts" complaint about a body a reader cannot follow.
 
@@ -1699,9 +1700,9 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 > redo Microlearning system, A and B and C are all bad.  i like A's start but it 's bad after this:
 
-- The writing: Microlearning System opener A in /Users/n1/Projects/llm-knowledge-base/01 - Workbench/regen-2026-08/HANDOFF-OPUS-24-HELD-INTROS.md, which after "every fragment has to land inside a picture that is still standing when the next fragment arrives" delivers the system's five-stage cycle in one breath — he called it "a run up to a big step."
+- The writing: Microlearning System opener A in - Workbench/regen-2026-08/HANDOFF-OPUS-24-HELD-INTROS.md, which after "every fragment has to land inside a picture that is still standing when the next fragment arrives" delivers the system's five-stage cycle in one breath — he called it "a run up to a big step."
 - Claude's diagnosis: the first two sentences ease the reader onto ground, and then five stages arrive in a single breath with nothing under them yet
-- Fix: regeneration of the text · rule · Section 3 of /Users/n1/Projects/llm-knowledge-base/01 - Workbench/regen-2026-08/HANDOFF-OPUS-24-HELD-INTROS.md; the fault recorded as the first door-level fault on the new page /Users/n1/Projects/llm-knowledge-base/wiki/Writing Craft/Opening Doors.md
+- Fix: regeneration of the text · rule · Section 3 of - Workbench/regen-2026-08/HANDOFF-OPUS-24-HELD-INTROS.md; the fault recorded as the first door-level fault on the new page Craft/Opening Doors.md
 - Came back in the session: no
 - Note: Claude generalized it as "an opening that eases in and then delivers the page's inventory has broken register mid-paragraph" and flagged the same fault, unstruck, in the Clinical Learning System doors.
 
@@ -1721,7 +1722,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The live personal Positions page, whose sentences pointed at antecedents the reader never got: "That page is an examination", "Premises in that wing default to true", "Remigration is a different tool", and "That location lives here."
 - Claude's diagnosis: it kept the wing's *pointers* and the wing's *register* while leaving the antecedents behind
-- Fix: regeneration of the text · none · /Users/n1/Projects/llm-knowledge-base/personal/2026-08-17-positions.md
+- Fix: regeneration of the text · none ·
 - Came back in the session: no
 - Note: BORDERLINE — his own words are a generic 'fix the writing' ask; the orphaned-referent / no-context reading is Claude's diagnosis, not his stated complaint. Included because the session's entire subject is a page whose defect is reference to things the reader was never told. Single-user-turn session.
 
@@ -1731,7 +1732,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: A sentence in the /personal life page draft (born-here.md): "Philosophy first, then the Army, then mathematics chosen for being unfamiliar."
 - Claude's diagnosis: What's left is telegraphese — "Born in America to parents from…" is a dangling participle with no subject, and "Philosophy first, then the Army, then mathematics" is a CV timeline in apposition. Neither is a sentence a person says out loud.
-- Fix: regeneration of the text · mechanism · /Users/n1/Projects/llm-knowledge-base/personal/born-here.md
+- Fix: regeneration of the text · mechanism ·
 - Came back in the session: yes 2026-08-17T11:08
 - Note: Borderline: framed as naturalness, but Claude's own diagnosis is that the compression removed the subject and made the line unreadable as speech; it sits at the head of the compression family that runs all session.
 
@@ -1741,7 +1742,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The opening line of the life page: "Born in America to parents from a Southeast Asian country."
 - Claude's diagnosis: Two strikes on the same fault, and it's mine: I obeyed the no-I rule by deleting the I instead of regenerating the sentence as speech.
-- Fix: regeneration of the text · mechanism · /Users/n1/Projects/llm-knowledge-base/personal/born-here.md
+- Fix: regeneration of the text · mechanism ·
 - Came back in the session: yes 2026-08-18T09:13
 - Note: Second strike on the same turn cluster; Claude went to real specimens (gwern.net/me) before rewriting rather than composing from its own head.
 
@@ -1751,7 +1752,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The shipped 08-14 多恩刊 script — 69 self-contained fact-lines with the chair captioning rather than an exchange.
 - Claude's diagnosis: The one generator was **the line as the unit**
-- Fix: standards or instrument edited · mechanism · second DEAD entry and § EP1 的引擎 in /Users/n1/Projects/tan/docs/DUOEN-FORMAT-RESEARCH.md; gate in /Users/n1/Projects/tan/docs/DUOEN-GATE.md with /Users/n1/Projects/tan/scripts/check_duoen_gate.py; A/B board at /Users/n1/Projects/tan/library/duoen/research/ep1-register-2026-08-18/AB-BOARD.html
+- Fix: standards or instrument edited · mechanism · a second DEAD entry and the EP1 engine section in the format research, a gate script, and an A/B board
 - Came back in the session: no
 - Note: Borderline: phrased as a naturalness request, not a can't-follow complaint, but the diagnosed cause is the 'just a bunch of facts' failure — 69 self-contained fact-lines assembled instead of an exchange — and Claude measured the vocabulary gate first (0.893 EP1 vs 0.923 flat script) to prove difficulty was not the fault.
 
@@ -1761,7 +1762,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: A drafted Army paragraph for the personal page: "Then came a division whose business was fighting, where there was nothing much for an analyst to do."
 - Claude's diagnosis: "Division" was a word I reached for only because a requirement said don't name the unit — so the constraint picked the vocabulary, and it picked badly.
-- Fix: memory written · rule · /Users/n1/.claude/projects/-Users-n1/memory/generate-from-what-he-wants.md
+- Fix: memory written · rule ·
 - Came back in the session: yes 2026-08-18T09:20
 - Note: Clearest single case of an undefined/ambiguous term landing on a reader who lacks the domain; he says it is confusing to him as well.
 
@@ -1800,7 +1801,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: Claude's drafted airborne passage and the memory note it had just written, both stacking facts with semicolons and interpuncts.
 - Claude's diagnosis: The compression is a fault in everything I write, including that memory note I just dumped — semicolons and interpuncts stacking facts, which isn't how anyone talks.
-- Fix: regeneration of the text · rule · /Users/n1/Projects/llm-knowledge-base/personal/2026-08-18-no-equipment-for-it.md
+- Fix: regeneration of the text · rule ·
 - Came back in the session: yes 2026-08-18T09:38
 
 ### 2026-08-18T09:38 · ed0c0734 · L1192
@@ -1809,7 +1810,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The opening paragraph of the 1,150-word profile note (2026-08-18-no-equipment-for-it.md) — four closed declaratives in a row.
 - Claude's diagnosis: every sentence in that paragraph is a closed unit delivering one fact, and you could shuffle them into any order without losing anything. That's a bulleted list with the bullets taken off.
-- Fix: regeneration of the text · mechanism · /Users/n1/Projects/llm-knowledge-base/personal/2026-08-18-no-equipment-for-it.md
+- Fix: regeneration of the text · mechanism ·
 - Came back in the session: yes 2026-08-18T09:39
 - Note: Claude first proposed a reorder test (a detector); Wedge rejected it and demanded regeneration.
 
@@ -1819,7 +1820,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: Same fact-stacked profile note; the complaint restated as a recurrence complaint.
 - Claude's diagnosis: I keep producing it because I'm generating from an inventory — eight facts to place, distributed two per sentence in the order my notes hold them.
-- Fix: regeneration of the text · mechanism · /Users/n1/Projects/llm-knowledge-base/personal/2026-08-18-no-equipment-for-it.md
+- Fix: regeneration of the text · mechanism ·
 - Came back in the session: yes 2026-08-18T09:42
 
 ### 2026-08-18T09:42 · ed0c0734 · L1245
@@ -1905,7 +1906,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The Positions note (personal/2026-08-17-positions.md) — elliptical references ("I am not now", "Islamic reform does, from outside the faith", "Schooling is the one I lived") with no antecedent on the page.
 - Claude's diagnosis: a position compressed to one line has to drop the reasoning that made it intelligible. What survives is the conclusion without its ground. That reads as assertion
-- Fix: regeneration of the text · rule · /Users/n1/Projects/llm-knowledge-base/personal/2026-08-17-positions.md
+- Fix: regeneration of the text · rule ·
 - Came back in the session: yes 2026-08-19T09:36
 - Note: Claude names the broken references explicitly: "Schooling is the one I lived has no antecedent at all; the paragraph before it is about DEI, so 'the one' points at nothing on the page."
 
@@ -1915,7 +1916,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The regenerated Positions note (personal/2026-08-17-positions.md).
 - Claude's diagnosis: You're right — that note predates the generator, and what I did an hour ago was a repair pass. Running it properly.
-- Fix: regeneration of the text · mechanism · /Users/n1/Projects/llm-knowledge-base/personal/2026-08-17-positions.md
+- Fix: regeneration of the text · mechanism ·
 - Came back in the session: yes 2026-08-19T09:38
 
 ### 2026-08-19T09:38 · ed0c0734 · L2247
@@ -1924,7 +1925,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The first sentence of the regenerated Positions note — vault-internal vocabulary ("the political wing", premise policy) at the top of a public page.
 - Claude's diagnosis: A reader who has never seen the wing doesn't know what "the political wing" is or that its pages have a premise policy — and "test the reasoning instead" is elliptical, since the thing it's instead of never appears.
-- Fix: standards or instrument edited · mechanism · /Users/n1/Projects/llm-knowledge-base/02 - System/The Generator - Selfhood.md
+- Fix: standards or instrument edited · mechanism · System/The Generator - Selfhood.md
 - Came back in the session: yes 2026-08-19T09:41
 - Note: Archetype instance: house vocabulary and a reference to other pages the reader was never told about, in the opening sentence.
 
@@ -1934,7 +1935,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: Same opening sentence of the Positions note; he escalates from the line to the generator that produced it.
 - Claude's diagnosis: I found the criterion and then printed it... The criterion is the instrument that decides what goes into a piece. It is not one of the things that goes in. Putting it on the page is publishing the brief.
-- Fix: standards or instrument edited · mechanism · /Users/n1/Projects/llm-knowledge-base/02 - System/The Generator - Selfhood.md
+- Fix: standards or instrument edited · mechanism · System/The Generator - Selfhood.md
 - Came back in the session: yes 2026-08-19T10:00
 
 ### 2026-08-19T10:00 · ed0c0734 · L2392
@@ -1943,7 +1944,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The intro paragraph of the Positions note; also the epigram argument — "epigrams project authority where authority hasn't yet been established."
 - Claude's diagnosis: Not Asian enough to count as Asian — and the Army was the first place that took me has no transition at all, just a dash doing the work a connection should do... Four thoughts in a sentence that has room for one.
-- Fix: standards or instrument edited · rule · /Users/n1/Projects/llm-knowledge-base/02 - System/Writing Standards.md (L73a) and 02 - System/The Generator - Selfhood.md
+- Fix: standards or instrument edited · rule · System/Writing Standards.md (L73a) and 02 - System/The Generator - Selfhood.md
 - Came back in the session: yes 2026-08-19T10:10
 
 ### 2026-08-19T10:10 · ed0c0734 · L2449
@@ -2010,7 +2011,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The Arguments section of Profile E: "discount the pages accordingly" — a phrase Claude wrote and attributed to his position.
 - Claude's diagnosis: "Discount the pages accordingly" is mine, not yours. I wrote it into the Arguments section. Your actual reason was that a page examining an argument while hiding the examiner starts speaking for you
-- Fix: line patch of the text · none · /Users/n1/Projects/llm-knowledge-base/01 - Workbench/Profile E.md (Arguments section)
+- Fix: line patch of the text · none · Workbench/Profile E.md (Arguments section)
 - Came back in the session: yes 2026-08-19T18:19
 - Note: His turn is elided from the condensed transcript; the verbatim quote appears in the compact-summary user-message list at line 3288, and the assistant answer is L3089.
 
@@ -2020,7 +2021,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: Three rewrites of his own record sentence, e.g. "I work on learning science, and on how much of teaching a model can actually take over."
 - Claude's diagnosis: mine all require the reader to already be inside AI discourse — parts of teaching, take over, worth handing over, scales badly are all priors a general reader doesn't have.
-- Fix: line patch of the text · rule · /Users/n1/Projects/llm-knowledge-base/personal/index.md (record paragraph)
+- Fix: line patch of the text · rule · (record paragraph)
 - Came back in the session: yes 2026-08-19T18:19
 
 ### 2026-08-19T18:19 · ed0c0734 · L3276
@@ -2029,7 +2030,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: Same three rewrites of his record sentence; he states the rule positively as a standing instruction.
 - Claude's diagnosis: Your sentence is understandable by anyone; mine all require the reader to already be inside AI discourse... That's the test I was failing and it's a better one than the ones I was applying.
-- Fix: line patch of the text · rule · /Users/n1/Projects/llm-knowledge-base/personal/index.md (record paragraph)
+- Fix: line patch of the text · rule · (record paragraph)
 - Came back in the session: yes 2026-08-19T19:22
 - Note: The clearest positive statement of the rule in the session; Claude also conceded that its objection to "educational outcomes" as jargon was wrong.
 
@@ -2039,7 +2040,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: Claude's report on the Opus-degradation findings, which asserted patterns without showing the mechanism.
 - Claude's diagnosis: none
-- Fix: regeneration of the text · none · chat report, later /Users/n1/Projects/llm-knowledge-base/journal/2026-08-20-fable-opus-degradation.md
+- Fix: regeneration of the text · none · chat report, later
 - Came back in the session: yes 2026-08-19T19:28
 - Note: Borderline: about a report, not a page — a connection asserted but not shown.
 
@@ -2049,7 +2050,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The degradation findings written as continuous prose with no scan layer.
 - Claude's diagnosis: none
-- Fix: regeneration of the text · mechanism · /Users/n1/Projects/llm-knowledge-base/journal/2026-08-20-fable-opus-degradation.md
+- Fix: regeneration of the text · mechanism ·
 - Came back in the session: no
 - Note: Borderline: density/legibility complaint about a report; fixed with two summary tables and per-section pull-quotes so each layer stands alone.
 
@@ -2059,7 +2060,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: Not a specific text — the standard he set for the generator series being built, naming assembly as the defect.
 - Claude's diagnosis: none
-- Fix: standards or instrument edited · mechanism · /Users/n1/Projects/llm-knowledge-base/02 - System/The Generator - Selfhood.md
+- Fix: standards or instrument edited · mechanism · System/The Generator - Selfhood.md
 - Came back in the session: no
 - Note: BORDERLINE — positive statement of the 'assembled' half of the family (the job lists 'assembled' / 'patchwork'), not a complaint about a specific text. No reader-context complaint appears anywhere else in this session; his other strikes here are about instrument bloat (L310, L411), grievance framing (L730, L758) and the who-cares rule (L904, L920), which are different families.
 
@@ -2067,9 +2068,9 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 > some of your writing is nonsensical again: "who is admitted and whether a settlement holds" what doe sthat mean
 
-- The writing: The drafted hub list of positions, /Users/n1/Projects/llm-knowledge-base/01 - Workbench/positions-abc-2026-08-21/LIST.md — link clauses and blurbs he could not parse: "who is admitted and whether a settlement holds", "The wage argument is the one to make in public.", "It's the one that can be made there, and it doesn't make me anti-corporate on labour."
+- The writing: The drafted hub list of positions, - Workbench/positions-abc-2026-08-21/LIST.md — link clauses and blurbs he could not parse: "who is admitted and whether a settlement holds", "The wage argument is the one to make in public.", "It's the one that can be made there, and it doesn't make me anti-corporate on labour."
 - Claude's diagnosis: I didn't write those sentences; I carried them.
-- Fix: ban or rule added · mechanism · stated in chat as a mechanism; later folded into /Users/n1/Projects/llm-knowledge-base/02 - System/The Generator - Selfhood.md ("a sentence copied from somewhere else doesn't count as written")
+- Fix: ban or rule added · mechanism · stated in chat as a mechanism; later folded into - System/The Generator - Selfhood.md ("a sentence copied from somewhere else doesn't count as written")
 - Came back in the session: yes — 2026-08-21T18:31
 - Note: L295 at the same timestamp is a near-identical duplicate of this turn (same complaint, one clause shorter).
 
@@ -2109,9 +2110,9 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The instruments themselves — he ordered a hunt for whichever writing standards produce jargon, unexplained sentences and no-context sentences.
 - Claude's diagnosis: every rule file I read before writing is a list of things to take out, and not one of them says a sentence has to make sense to someone who has only read the sentences above it
-- Fix: standards or instrument edited · rule · /Users/n1/Projects/llm-knowledge-base/01 - Workbench/jargon-source-audit-2026-08-21.md (9-reader audit, 148 lines) and the plain-words rewrite /Users/n1/Projects/llm-knowledge-base/01 - Workbench/generator-selfhood-rewrite-2026-08-21.md, applied to /Users/n1/Projects/llm-knowledge-base/02 - System/The Generator - Selfhood.md
+- Fix: standards or instrument edited · rule · Workbench/jargon-source-audit-2026-08-21.md (9-reader audit, 148 lines) and the plain-words rewrite - Workbench/generator-selfhood-rewrite-2026-08-21.md, applied to - System/The Generator - Selfhood.md
 - Came back in the session: yes — 2026-08-21T18:31
-- Note: Full positive statement of the rule. The locked act's house words ("the gotcha", "the disease-door", "a card", "thesis-atom", "prestudy") were rewritten into plain words at his go; a third generator, /Users/n1/Projects/llm-knowledge-base/02 - System/Selfhood Plain - Generator.md, was created the same hour.
+- Note: Full positive statement of the rule. The locked act's house words ("the gotcha", "the disease-door", "a card", "thesis-atom", "prestudy") were rewritten into plain words at his go; a third generator, - System/Selfhood Plain - Generator.md, was created the same hour.
 
 ### 2026-08-21T11:07 · eb510d5c · L486
 
@@ -2119,7 +2120,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: Claude's own chat reply asking permission to rewrite the locked act paragraph without showing the reader what it would be rewritten to.
 - Claude's diagnosis: none
-- Fix: regeneration of the text · none · before/after of the locked act paragraph shown in chat, later applied to /Users/n1/Projects/llm-knowledge-base/02 - System/The Generator - Selfhood.md
+- Fix: regeneration of the text · none · before/after of the locked act paragraph shown in chat, later applied to - System/The Generator - Selfhood.md
 - Came back in the session: yes — 2026-08-21T18:14
 - Note: BORDERLINE — a question posed with information the reader was never given; same family (reference to something the reader was not told), applied to a chat reply rather than a page.
 
@@ -2129,7 +2130,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The plain-English test replies Claude had just produced, which kept every fact and so stayed packed.
 - Claude's diagnosis: none
-- Fix: standards or instrument edited · rule · /Users/n1/.claude/CLAUDE.md line 58 ("Keep the facts the reader needs for the question asked. Leave the rest out. Occasional dropped facts are fine; packed sentences are not.") and the hook echo in /Users/n1/.claude/settings.json
+- Fix: standards or instrument edited · rule · line 58 ("Keep the facts the reader needs for the question asked. Leave the rest out. Occasional dropped facts are fine; packed sentences are not.") and the hook echo in the Claude settings
 - Came back in the session: no
 - Note: BORDERLINE — density complaint (packed sentences), not an undefined-term complaint. The first instance in this session (L100) is filed above under session 27b969a0 as well.
 
@@ -2137,7 +2138,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 > C is the clearly the better option.  but i still don't like the writing style.  it's too curt.  any options?
 
-- The writing: Versions A, B and C of What a Label Does on /Users/n1/Projects/llm-knowledge-base/01 - Workbench/label-abc-2026-08-22/board.html — all three reworded the live page's five facts with nothing added.
+- The writing: Versions A, B and C of What a Label Does on - Workbench/label-abc-2026-08-22/board.html — all three reworded the live page's five facts with nothing added.
 - Claude's diagnosis: All three versions were assembled. I took the five facts on the live page and reworded them.
 - Fix: nothing visible · none · four options offered in chat (write with the source closed; interview him first; draft as a chat message; match The Two Egos sentence length)
 - Came back in the session: yes — 2026-08-21T18:16
@@ -2149,7 +2150,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The sentence "The labels would be true." in the C version of What a Label Does, quoted by him at L668; its referent (a list of actual labels) had been cut, so "the labels" pointed at nothing on the page.
 - Claude's diagnosis: A cut left a sentence without its referent, and I shipped it with the hole.
-- Fix: line patch of the text · rule · three sentence-level options offered for /Users/n1/Projects/llm-knowledge-base/01 - Workbench/label-abc-2026-08-22/C.md
+- Fix: line patch of the text · rule · three sentence-level options offered for - Workbench/label-abc-2026-08-22/C.md
 - Came back in the session: yes — 2026-08-21T18:31
 - Note: He rejected the fix level at 18:17 (L702): "no.  solutions are not in the sentence.  solutions are in the generator" and again at L717.
 
@@ -2159,7 +2160,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: Every version written across two days — eleven drafts, each landing within a fifth of its source page's word count, with seams ("Start with what a label is") and patches ("The labels would be true") where pieces were joined or cut.
 - Claude's diagnosis: When the page that already exists is in front of me while I write, my output tracks it. It tracks the facts, the order, and the length.
-- Fix: standards or instrument edited · mechanism · /Users/n1/Projects/llm-knowledge-base/02 - System/The Generator - Selfhood.md (five steps: "How a page under this file is made", incl. reducing the old page to facts in Claude's own words, then closing it), /Users/n1/Projects/llm-knowledge-base/02 - System/Selfhood Plain - Generator.md (scoped to replies and reports), /Users/n1/Projects/llm-knowledge-base/02 - System/Writing Standards.md §6
+- Fix: standards or instrument edited · mechanism · System/The Generator - Selfhood.md (five steps: "How a page under this file is made", incl. reducing the old page to facts in Claude's own words, then closing it), - System/Selfhood Plain - Generator.md (scoped to replies and reports), - System/Writing Standards.md §6
 - Came back in the session: yes — 2026-08-21T18:31
 - Note: Applied on his "ok.  implement all" at 18:25 (L765). Also cut most of the checks added to the generator since 08-13, on the finding that checks held while writing produce assembly.
 
@@ -2169,7 +2170,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The regenerated What a Label Does draft: "a face does the same job" (the page had said nothing linking faces to labels) and "what matters is when the label arrives" ("arrives" used in a sense the page never gave it).
 - Claude's diagnosis: I wrote the name of a move instead of making the move.
-- Fix: standards or instrument edited · rule · /Users/n1/Projects/llm-knowledge-base/02 - System/The Generator - Selfhood.md — two additions (coined-term clause: "A familiar word used in a sense the page gives it is a coined term too"; and "He never names the move he is making"); strike logged in /Users/n1/Projects/llm-knowledge-base/01 - Workbench/label-abc-2026-08-22/RESULT.md
+- Fix: standards or instrument edited · rule · System/The Generator - Selfhood.md — two additions (coined-term clause: "A familiar word used in a sense the page gives it is a coined term too"; and "He never names the move he is making"); strike logged in - Workbench/label-abc-2026-08-22/RESULT.md
 - Came back in the session: yes — 2026-08-21T18:35
 - Note: He also states the rule positively here: "if im confused when reading it, a reader coming onto the page for the first time will definitely be confused.  i have been complaining about this for awhile." Claude's second diagnosis line in the same turn: "A familiar word used in a sense the page gave it is a coined term, and I used it before explaining it."
 
@@ -2179,7 +2180,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 - The writing: The patched paragraph Claude had just shown: "Labels are not only words on a page. A face is one too." — "one" points at nothing the reader can resolve.
 - Claude's diagnosis: Every time I introduce a new thing, I write the conclusion about it as its first sentence, and then I explain.
-- Fix: standards or instrument edited · mechanism · /Users/n1/Projects/llm-knowledge-base/02 - System/The Generator - Selfhood.md — step 2b added to the five steps: write the chain of things the reader must hold, in order, before writing any paragraph that brings in a new thing; strike logged in /Users/n1/Projects/llm-knowledge-base/01 - Workbench/label-abc-2026-08-22/RESULT.md
+- Fix: standards or instrument edited · mechanism · System/The Generator - Selfhood.md — step 2b added to the five steps: write the chain of things the reader must hold, in order, before writing any paragraph that brings in a new thing; strike logged in - Workbench/label-abc-2026-08-22/RESULT.md
 - Came back in the session: yes — 2026-08-21T18:38
 
 ### 2026-08-21T18:38 · eb510d5c · L831
@@ -2232,7 +2233,7 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 - **ed6968ef** — The owner asked for an inbox fold into the wiki and then for the retired 'odds-man / foodie-gamer' frame to be eliminated everywhere after it kept reappearing on the live cast pages. Claude found the real serving repo, scrubbed 44 files and 132 instances across every tree, created RETIRED-FRAMES.md as the single tombstone and wired a PreToolUse gate so the frame cannot be reintroduced; no writing-clarity complaints appear.
 - **14a3d428** — The owner published EP1 to tsumugu.cc and then spent the session ruling by ear on voice, pace, tail truncation, conversational timing, and R2 hosting, while asking that every fix be generalized into a production line. Claude's fixes to the comprehension complaints were procedural — an explicit ear-check protocol, blind sheets with stated reply formats, and a single checklist of everything owed to his ear — after he twice said he could not tell what he was being asked to listen for.
 - **7351320d** — The parallel/continuing thread of the same EP1 publishing work, running a day longer: blind strain sheets, voice auditions, the Pepsi-challenge insight that clip strips are sip tests, the 阿迪 A75 and 星野 S3+ locks, and the production-line migration. Claude's fixes for the two comprehension complaints were the same protocol work — stated judgment criteria, reply formats, and a single owed-to-your-ear checklist — plus the standing endurance-audition law that replaced short clip strips with multi-minute conversation runs.
-- **ee8a64a0** — Across three days the owner asked for a reusable four-pane terminal workspace (the `quad` tmux launcher), then an exact visual match between Ghostty and Apple Terminal — font, weight, saturation, line and character pitch, window padding — and finally custom Catppuccin colors for Claude Code's own diff backgrounds. Claude's fixes were all configuration and diagnostic work: writing and rewriting the quad launcher and presets, tuning ~/.config/ghostty/config, pixel-measuring side-by-side screenshots with Swift/CoreGraphics, and tracing the Claude Code binary to prove the diff renderer resolves colors through the base theme so custom overrides can never reach it; no complaint about writing clarity appears anywhere in this session.
+- **ee8a64a0** — Across three days the owner asked for a reusable four-pane terminal workspace (the `quad` tmux launcher), then an exact visual match between Ghostty and Apple Terminal — font, weight, saturation, line and character pitch, window padding — and finally custom Catppuccin colors for Claude Code's own diff backgrounds. Claude's fixes were all configuration and diagnostic work: writing and rewriting the quad launcher and presets, tuning, pixel-measuring side-by-side screenshots with Swift/CoreGraphics, and tracing the Claude Code binary to prove the diff renderer resolves colors through the base theme so custom overrides can never reach it; no complaint about writing clarity appears anywhere in this session.
 - **222e8ab9** — The owner was rebuilding Tsumugu's characters from their moral cores — 阮草 scrapped and rebuilt as a Kiki-style burnout-and-recovery arc with mát tay mushroom magic, then 金多恩 and 小圖 — plus the series-wide third-grid structure, the interactive THIRD-GRID.html, and a B1L06 character-intro draft. For the legibility complaints Claude's fixes were three permanent memory laws (explain one thread at a time, depth-derive-from-why, the legibility law), an appended clause to the deep-conversation processing law, and repeated full regenerations: the 阮草 arc card, the 小圖 book-by-book account, and five successive rewrites of the 「影子」 dialogue.
 - **2cc70d72** — Across the session he was building a reusable anchor-line and voice system for the seven-character cast — line sets per register, then pace slowed to learner speed, then a genuinely distinct 阿迪 voice, then the cast pages and a full EP1 render — ruling everything by ear. The reader-context fixes amounted to one-off rewrites: Claude dropped its canon jargon and explained the cloning mechanic in plain words, stopped putting unanswerable questions in front of him and made those calls itself, and defined the pace metric he could not read, then demoted it to a description and started explaining later metrics unprompted.
 - **3481acab** — He was sourcing and assembling a small SFX library for the podcast and tsumugu.cc — research lane, Sonniss bundle, Freesound pulls, ear-check page — alongside archiving the engine repo and clearing 40 GB of course media. The two fixes were re-reading the dense research report against the goal he actually stated (texturing, not a permanent portable library) and rewriting a one-line DevTools instruction as six numbered steps.
@@ -2259,8 +2260,8 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 - **7e56bd54** — He asked Claude to write up the bottom-up opener episode as research, then wrote intro slates for dozens of regen pages, and spent most of the session designing the Worldviews & the Political Order wing — its structure, templates, titles, banks, and twenty pages. Claude's fixes here were mostly instruments and analysis rather than prose laws: the Prohibition Loop page, the Opening Doors page recording the inventory-in-the-opening fault, the corpus catalog and its corrected detector, the owner-positions interview file, and the Grok bias/sweep handoffs.
 - **9e534a56** — One turn: he pasted eight existing intros and asked for rewrites under the generator stance, pointing at The Prohibition Loop page and the generator memory as the principles. Claude read both files and returned two doors per intro; no complaint of any kind appears in the session.
 - **604f7037** — Across one user turn he asked Claude to fix the writing on the live personal Positions page. Claude diagnosed the page as a compression of the political wing that kept its pointers while leaving the antecedents behind, then regenerated it — resolving each orphaned referent from the source pages, breaking up a seven-topic dump paragraph, and cutting the "100%" tic — with nothing pushed live.
-- **f8f20815** — He was building the Selfhood generator as an addition to the locked Generator, then cutting Writing Standards from 156 laws down to a short instrument, and finally running an A–F blind test of the generator on the Positions page. Claude's fixes were instrument surgery — carrying the locked act byte-identical, deleting accreted commentary, retiring the 156-law standards to the archive — plus three verbatim hard rules installed in /Users/n1/.claude/CLAUDE.md; the writing complaints in this session were about grievance framing and the who-cares rule, not reader context.
-- **27b969a0** — He brought the claudish-to-english repo and asked, without installing anything, for Claude to simply produce the plain-English writing shown in its screenshot. Claude derived six rules from the screenshot and installed them as a "Reply register — plain English" section in /Users/n1/.claude/CLAUDE.md with a per-turn hook echo in /Users/n1/.claude/settings.json, then loosened the "keep every fact" rule to "keep the facts the reader needs" when he said the versions were too packed.
+- **f8f20815** — He was building the Selfhood generator as an addition to the locked Generator, then cutting Writing Standards from 156 laws down to a short instrument, and finally running an A–F blind test of the generator on the Positions page. Claude's fixes were instrument surgery — carrying the locked act byte-identical, deleting accreted commentary, retiring the 156-law standards to the archive — plus three verbatim hard rules installed in the writing complaints in this session were about grievance framing and the who-cares rule, not reader context.
+- **27b969a0** — He brought the claudish-to-english repo and asked, without installing anything, for Claude to simply produce the plain-English writing shown in its screenshot. Claude derived six rules from the screenshot and installed them as a "Reply register — plain English" section in the Claude instructions, with a per-turn hook echo in the settings, then loosened the "keep every fact" rule to "keep the facts the reader needs" when he said the versions were too packed.
 - **eb510d5c** — Over a full day he pushed on one thing: sentences he could not read — carried link clauses, undefined house words, referents cut out from under sentences, a face compared to a label with no connection established — demanding each time that the fix live in the generator rather than in the sentence. Claude's fixes escalated from in-chat explanations to a nine-reader jargon-source audit, a plain-words rewrite of both generators, a third Selfhood Plain generator, a five-step production order with a chain step (2b) before any paragraph that introduces a new thing, and finally a four-part definition of "proper context" — all of which he declared failures in the session's last turn.
 
 ---
@@ -2277,19 +2278,19 @@ Tested against the record: "the political wing" (08-19), "Schooling is the one I
 
 **3. Classified by the record's own mechanism-or-rule field, 79 were rules, 70 were mechanisms, 71 were neither.** Neither class held. The same fault came back inside the same session in 189 of 220 rows, 86 percent. Rules recurred in 72 of 79 cases, 91 percent. Mechanisms recurred in 59 of 70 cases, 84 percent. That seven-point gap is the entire measured advantage of a mechanism over a rule in ten weeks of data.
 
-**4. The fixes that "held" held because the conversation stopped.** Thirty-one rows record no recurrence. Twenty-nine of those 31 are the last logged instance in their session file, or the only instance in it. Session 3ebaa4b6's ears-only law in `/Users/n1/Projects/tan/PRD-tan.md` was written at 07-22 09:07 and the session ends. Session a6497868's owns-the-term law L20a-i was written at 08-13 08:17 and the session ends. Session ed0c0734's journal-summaries fix was written at 08-19 19:28 and the session ends. The two exceptions are not prose fixes: cutting the EP2 room from six speakers to four (2b4e2033, 07-26 08:41) and relabelling a save button on an HTML board (b4d1fe41, 07-28 20:50). No fix in the record is shown surviving a session that kept going.
+**4. The fixes that "held" held because the conversation stopped.** Thirty-one rows record no recurrence. Twenty-nine of those 31 are the last logged instance in their session file, or the only instance in it. Session 3ebaa4b6's ears-only law was written at 07-22 09:07 and the session ends. Session a6497868's owns-the-term law L20a-i was written at 08-13 08:17 and the session ends. Session ed0c0734's journal-summaries fix was written at 08-19 19:28 and the session ends. The two exceptions are not prose fixes: cutting the EP2 room from six speakers to four (2b4e2033, 07-26 08:41) and relabelling a save button on an HTML board (b4d1fe41, 07-28 20:50). No fix in the record is shown surviving a session that kept going.
 
 **5. Rules were violated in the same session that wrote them, repeatedly, sometimes within minutes.** In session a42e1296 on 07-28 19:17 he said "NEVER COMPRESS DIALOGUE… this is a standing rule FOREVER," and it was minted into LOCKED.md, HOW-WE-WORK.md §5 and VIOLATION-TALLY.md row 15 with a speech-act count before rendering. Six minutes later, 19:23: "no you are compressing again. ugh this is so annoying." Three minutes after that, at 19:26, he struck the rule itself: "your rule that you just minted and permanent is wrong because you produced output that is completely unsatisfactory." In session a6497868, law L20a — the opening paragraph names the whole, one term maximum — was written at 08-12 20:36; forty minutes later at 21:16 he struck an opening reading "Interiority runs on one causal chain: a past event, the false belief it installed…" and said "i don't even know, and if i don't know it already fails as an intro sentence." In session 7eb98a40 on 08-11 08:15 a sentence-level density law was proposed and he rejected it in the very next turn — "that reading is too flat… why don't you just talk the same way you talk in this chat?" — and Claude withdrew it as "a mechanical count minted from the strike's silhouette." In session eb510d5c on 08-21 10:48, Claude used the house rule "Every link carries a clause" as undefined jargon inside the same message where it was diagnosing undefined jargon; its own words: "I used it on you as jargon, unexplained, in the same message where I was diagnosing unexplained jargon."
 
-**6. The memories were read in later sessions and the fault was produced anyway.** Five distinct memory files were written as fixes. `/Users/n1/.claude/projects/-Users-n1/memory/explain-one-thread-at-a-time.md` was written on 07-17 after "i need you to be more cogent… they read like a bunch of patchworked ideas that i can't follow intellectually with my human brain." Its instruction is explicit: "Unpack every internal label into what it actually is the first time it appears." Ten days later, session a42e1296 07-27 15:59: "when you say, 75% of the writing labor into the break, what does that mean exactly?" Same session 16:27: "i don't really understand U1 U2 S1 etc. language." Same session 07-28 09:00: "who is 'a stranger's?' they all know each other. why did you write 'stranger'." Five weeks later, session eb510d5c 08-21 10:48, the same fault. That memory is indexed in `/Users/n1/.claude/projects/-Users-n1/memory/MEMORY.md`, which loads at the start of every session, including this one. The second case is faster: `/Users/n1/.claude/projects/-Users-n1/memory/generate-from-what-he-wants.md` was written in session ed0c0734 on 08-18 09:13 as the fix for the "division" complaint, and the same fault recurred at 09:20 ("this is the third time im rejecting your wording"), then again at 09:27, 09:31, 09:33, 09:38, 09:39, 09:42 and 09:49 — eight more times in the same morning. The memory system states its own verdict on disk, in `/Users/n1/.claude/projects/-Users-n1/memory/internal-docs-are-instruments.md`: "A memory was not enough to stop this — strike 2 happened after this file existed."
+**6. The memories were read in later sessions and the fault was produced anyway.** Five distinct memory files were written as fixes. The explain-one-thread memory was written on 07-17 after "i need you to be more cogent… they read like a bunch of patchworked ideas that i can't follow intellectually with my human brain." Its instruction is explicit: "Unpack every internal label into what it actually is the first time it appears." Ten days later, session a42e1296 07-27 15:59: "when you say, 75% of the writing labor into the break, what does that mean exactly?" Same session 16:27: "i don't really understand U1 U2 S1 etc. language." Same session 07-28 09:00: "who is 'a stranger's?' they all know each other. why did you write 'stranger'." Five weeks later, session eb510d5c 08-21 10:48, the same fault. That memory is indexed where it loads at the start of every session, including this one. The second case is faster: the depth-from-why memory was written in session ed0c0734 on 08-18 09:13 as the fix for the "division" complaint, and the same fault recurred at 09:20 ("this is the third time im rejecting your wording"), then again at 09:27, 09:31, 09:33, 09:38, 09:39, 09:42 and 09:49 — eight more times in the same morning. The memory system states its own verdict on disk, in the memory file: "A memory was not enough to stop this — strike 2 happened after this file existed."
 
-**7. Many of the fixes were themselves written in undefined house terms, so the instrument taught the fault it banned.** DIALOGUE-RULES.md rule 14, the layers law, is "door → push → competence → soul"; in session 2b4e2033 on 07-24 18:52 he had to ask "what's Door, Push, Competence, Soul?" — the rule written to make writing followable was four undefined labels. The enforcement layer built on 07-25 uses "RECEIVES," "the receipt law," "dead-slot" and "the hinge test." HOW-WE-WORK.md, the file the a42e1296 fixes were written into, used "the break," which is the exact term he could not read at 07-27 15:59. EP02-OUTLINE-v7 labelled removed beats "HOLE," which produced 07-26 08:35: "what is this 'hole' you keep referring to?" — and the same word came back as H-codes on the board two days later: "your 'holes' is missing a lot of context. i don't understand most. it's too condensed." `/Users/n1/Projects/llm-knowledge-base/02 - System/Writing Standards.md` indexes its rules as L20a, L20b, L20a-i, L73a, L24; the rebuilt file on disk today still carries 74 L-code references, including bare parentheticals like "(was L78)" and "(L35, L36)" with no key on the page. Session 91d0ed12 added "W/P notation," "the copular execution law," "the step-height law," "thesis-atom," "prestudy" and "priming." The audit he ordered on 08-21, `/Users/n1/Projects/llm-knowledge-base/01 - Workbench/jargon-source-audit-2026-08-21.md`, found 148 such lines across nine instruments and had to rewrite "the gotcha," "the disease-door," "a card," "thesis-atom" and "prestudy" out of the generator, where they had sat since 08-13.
+**7. Many of the fixes were themselves written in undefined house terms, so the instrument taught the fault it banned.** DIALOGUE-RULES.md rule 14, the layers law, is "door → push → competence → soul"; in session 2b4e2033 on 07-24 18:52 he had to ask "what's Door, Push, Competence, Soul?" — the rule written to make writing followable was four undefined labels. The enforcement layer built on 07-25 uses "RECEIVES," "the receipt law," "dead-slot" and "the hinge test." HOW-WE-WORK.md, the file the a42e1296 fixes were written into, used "the break," which is the exact term he could not read at 07-27 15:59. EP02-OUTLINE-v7 labelled removed beats "HOLE," which produced 07-26 08:35: "what is this 'hole' you keep referring to?" — and the same word came back as H-codes on the board two days later: "your 'holes' is missing a lot of context. i don't understand most. it's too condensed." Writing Standards indexes its rules as L20a, L20b, L20a-i, L73a, L24; the rebuilt file on disk today still carries 74 L-code references, including bare parentheticals like "(was L78)" and "(L35, L36)" with no key on the page. Session 91d0ed12 added "W/P notation," "the copular execution law," "the step-height law," "thesis-atom," "prestudy" and "priming." The audit he ordered on 08-21 found 148 such lines across nine instruments and had to rewrite "the gotcha," "the disease-door," "a card," "thesis-atom" and "prestudy" out of the generator, where they had sat since 08-13.
 
-**8. There was a standing rule that licensed exactly that.** `/Users/n1/.claude/projects/-Users-n1/memory/internal-docs-are-instruments.md`, written 08-13 in session a6497868, says instruments "get numbered findable laws and completeness. That is all," and that nothing governing wiki pages — register, opening moves, whole–part–whole, the QA gate — touches them. For eight weeks that exempted every fix from the standard the fixes existed to enforce. A floor requiring an instrument to state what its own terms mean was added to that file only on 2026-08-21, after the jargon audit, one day before today's four strikes.
+**8. There was a standing rule that licensed exactly that.** The generator note, written 08-13 in session a6497868, says instruments "get numbered findable laws and completeness. That is all," and that nothing governing wiki pages — register, opening moves, whole–part–whole, the QA gate — touches them. For eight weeks that exempted every fix from the standard the fixes existed to enforce. A floor requiring an instrument to state what its own terms mean was added to that file only on 2026-08-21, after the jargon audit, one day before today's four strikes.
 
-**9. The fault has now been reproduced inside the fix, twice, in the last 24 hours.** On 08-21 18:35 step 2b was added to `/Users/n1/Projects/llm-knowledge-base/02 - System/The Generator - Selfhood.md`: before any paragraph introducing a new thing, write the chain of what the reader must hold. `/Users/n1/.claude/projects/-Users-n1/memory/context-on-the-page.md` records what happened next: "the first chain I wrote asserted link 4 instead of showing it — the mistake reproduced inside the fix." Today's strike is the same shape. `/Users/n1/Projects/llm-knowledge-base/01 - Workbench/label-abc-2026-08-22/RESULT.md` diagnoses "a face does the same job" as "the move named instead of made… produced by holding the generator's list of moves while writing." The generator was being executed as a checklist during composition, and that is what produced the sentence he could not read.
+**9. The fault has now been reproduced inside the fix, twice, in the last 24 hours.** On 08-21 18:35 step 2b was added to: before any paragraph introducing a new thing, write the chain of what the reader must hold. records what happened next: "the first chain I wrote asserted link 4 instead of showing it — the mistake reproduced inside the fix." Today's strike is the same shape. diagnoses "a face does the same job" as "the move named instead of made… produced by holding the generator's list of moves while writing." The generator was being executed as a checklist during composition, and that is what produced the sentence he could not read.
 
-**10. There is a measured result showing the checks made the writing worse.** The blind board at `/Users/n1/Projects/llm-knowledge-base/01 - Workbench/label-abc-2026-08-22/board.html` ran three versions of one page, each under a different generator. The winner, C, was written under the locked original act alone. The two versions written with the added checks in hand lost. The generator file records the conclusion: "The additions were checks, and a writer checking while he writes is editing, not explaining." Session eb510d5c's 18:21 diagnosis says the same thing about a different input: "When the page that already exists is in front of me while I write, my output tracks it. It tracks the facts, the order, and the length."
+**10. There is a measured result showing the checks made the writing worse.** The blind board at ran three versions of one page, each under a different generator. The winner, C, was written under the locked original act alone. The two versions written with the added checks in hand lost. The generator file records the conclusion: "The additions were checks, and a writer checking while he writes is editing, not explaining." Session eb510d5c's 18:21 diagnosis says the same thing about a different input: "When the page that already exists is in front of me while I write, my output tracks it. It tracks the facts, the order, and the length."
 
 **11. He has been asking for a production-level fix for five weeks and kept receiving output-level ones.** 07-17 10:08: "i need you to be more cogent with your explanations generally." 07-25 17:51: "please come up with a method to hold everything in your memory before you author an episode." 08-18 09:42: "regeneration of whatever is making you write these stacked facts and pass it off as writing." 08-19 09:38: "please help diagnose this in a way that the generator doesn't generate again." 08-21 10:46: "im not asking for what the definition means, im asking for, why are you making nonsensical definitions and how do i make you stop making them." 08-21 18:17: "no. solutions are not in the sentence. solutions are in the generator." Across that whole span, 145 of 220 responses were another draft, another explanation, or nothing.
 
@@ -2313,7 +2314,7 @@ The record holds 217 instance rows. Three sessions are the same conversation log
 
 ## 3. The complaint has worn at least 28 different surfaces, and it crossed every project.
 
-In order of first appearance: character craft docs (07-14, "who looks the part"), image-generation prompts (07-14), graded-reader lessons (07-16, 蠟燭), backstory prose (07-16, 白龍), long dialogue scenes (07-16, the vigil), Claude's own chat replies (07-17, "i don't understand this can you explain?"), structured craft tables (07-17, MORAL-CORE), public wiki pages (07-20, "not good reading for normal people"), personal blog prose (07-21, "there's no context for this"), audio specs (07-22, PRD-tan), terminal instructions (07-22, "where do i paste the token"), web-UI walkthroughs (07-22, "skip role grants"), analytics reports (07-24, "this is my first time running a website"), research dumps (07-24, "what does that mean for me?"), Chinese podcast scripts (07-22 through 08-04), audio review deliverables (07-24, interleaved wavs), checker output (07-25, flagged lines with no context), HTML ruling boards (07-27, "i have a hard time reading these trays"), board chrome in Chinese (08-04, 08-07), voice-recipe prompts (08-11, 高音), site design options (07-31), wiki opening sentences (08-12, "Interiority"), bot prompts (08-12, "single task"), dictionary-style openers (08-13), personal profile prose (08-17 to 08-19), memory notes Claude wrote about him (08-18, "including that memory note I just dumped"), the Writing Standards themselves (08-21), and the generator file's own house words (08-21: "the gotcha", "the disease-door", "a card", "thesis-atom", "prestudy"). These span tsumugu-core, tan, llm-knowledge-base, the two websites, Cloudflare and Search Console setup, and the Grok bot fleet. No single project's instrument could ever have contained it, and every fix except the two written into `/Users/n1/.claude/CLAUDE.md` was filed inside one project.
+In order of first appearance: character craft docs (07-14, "who looks the part"), image-generation prompts (07-14), graded-reader lessons (07-16, 蠟燭), backstory prose (07-16, 白龍), long dialogue scenes (07-16, the vigil), Claude's own chat replies (07-17, "i don't understand this can you explain?"), structured craft tables (07-17, MORAL-CORE), public wiki pages (07-20, "not good reading for normal people"), personal blog prose (07-21, "there's no context for this"), audio specs (07-22, PRD-tan), terminal instructions (07-22, "where do i paste the token"), web-UI walkthroughs (07-22, "skip role grants"), analytics reports (07-24, "this is my first time running a website"), research dumps (07-24, "what does that mean for me?"), Chinese podcast scripts (07-22 through 08-04), audio review deliverables (07-24, interleaved wavs), checker output (07-25, flagged lines with no context), HTML ruling boards (07-27, "i have a hard time reading these trays"), board chrome in Chinese (08-04, 08-07), voice-recipe prompts (08-11, 高音), site design options (07-31), wiki opening sentences (08-12, "Interiority"), bot prompts (08-12, "single task"), dictionary-style openers (08-13), personal profile prose (08-17 to 08-19), memory notes Claude wrote about him (08-18, "including that memory note I just dumped"), the Writing Standards themselves (08-21), and the generator file's own house words (08-21: "the gotcha", "the disease-door", "a card", "thesis-atom", "prestudy"). These span tsumugu-core, tan, llm-knowledge-base, the two websites, Cloudflare and Search Console setup, and the Grok bot fleet. No single project's instrument could ever have contained it, and every fix except the two written into was filed inside one project.
 
 ## 4. His words are the same every time; only his vocabulary rotates.
 
@@ -2333,7 +2334,7 @@ At 2026-08-18T09:42 (ed0c0734), asked for "regeneration of whatever is making yo
 
 ## 8. Each fix apparatus became the next surface for the complaint.
 
-On 07-25T17:51 he asked for "a method to hold everything in your memory." AUTHORING-CHECKLIST.md and a hook were built. At 07-25T19:08 the complaint landed on that checker's own output: "let me see line 466 in context. it reads terrible alone without any context." On 07-27 and 07-28 HOW-WE-WORK.md, LOCKED.md and the break board were built as his thinking surface. At 07-27T18:20 he asked "what is 'LOCKED.md'" and at 07-28T08:10 "i have a hard time reading these trays or cards." On 08-12 and 08-13 `/Users/n1/Projects/llm-knowledge-base/02 - System/Writing Standards.md` was regenerated to 148-plus numbered laws. On 08-21T10:50 he ordered a hunt for whichever standards produce the fault, and Claude found: "every rule file I read before writing is a list of things to take out, and not one of them says a sentence has to make sense to someone who has only read the sentences above it." On 08-19T09:38 the fault was in the first sentence of a page produced by the new generator, and he said "the whole generator is flawed if this is the first sentence." On 08-21 the generator's own house words had to be translated into plain words. The apparatus built to end the complaint is now one of the things the complaint is about.
+On 07-25T17:51 he asked for "a method to hold everything in your memory." AUTHORING-CHECKLIST.md and a hook were built. At 07-25T19:08 the complaint landed on that checker's own output: "let me see line 466 in context. it reads terrible alone without any context." On 07-27 and 07-28 HOW-WE-WORK.md, LOCKED.md and the break board were built as his thinking surface. At 07-27T18:20 he asked "what is 'LOCKED.md'" and at 07-28T08:10 "i have a hard time reading these trays or cards." On 08-12 and 08-13 was regenerated to 148-plus numbered laws. On 08-21T10:50 he ordered a hunt for whichever standards produce the fault, and Claude found: "every rule file I read before writing is a list of things to take out, and not one of them says a sentence has to make sense to someone who has only read the sentences above it." On 08-19T09:38 the fault was in the first sentence of a page produced by the new generator, and he said "the whole generator is flawed if this is the first sentence." On 08-21 the generator's own house words had to be translated into plain words. The apparatus built to end the complaint is now one of the things the complaint is about.
 
 ## 9. On 2026-07-28 he proved a rule can be satisfied while the fault stands. Twenty-five more days of rules followed.
 
@@ -2345,7 +2346,7 @@ At 07-28T19:17 (a42e1296) he struck compression four times in a minute and Claud
 
 # Answer to his question, from this lens
 
-Nothing has held because every fix was made to the text after it existed, and the thing that produces the fault is the state Claude is in while writing — holding the whole subject in its head and checking each sentence against that head, where it always passes. Six weeks of fixes changed the surface (28 of them, from craft docs to podcast scripts to boards to his own profile to the generator file itself), the filing cabinet (14-plus homes, from a chat gloss to memory files to DIALOGUE-RULES to AUTHORING-CHECKLIST to qa_gate.py to a 148-law Writing Standards to Rejected Specimens to `/Users/n1/Projects/llm-knowledge-base/02 - System/The Generator - Selfhood.md` to `/Users/n1/.claude/CLAUDE.md`), and the grammar of the rule (ban, then positive law, then test, then word count, then definition) — and changed nothing about that state, which is why Claude itself described the outcome on 08-18 as the same list "wearing whatever costume the newest rule permits" and then wrote that sentence to no file. His side re-costumed too: because he called it "patchwork" in July, "no on-ramp" in early August, "stacked facts" on the 18th and "no context" on the 21st, each session treated instance number 150 as instance number one, re-derived a diagnosis it had already made five times, and filed it somewhere the next project could not read. If I propose anything it is this, and it is a change to when the text is produced rather than what it must contain: no draft reaches him until a second instance has read the file with the file as its only context — no research bank, no interview transcript, no generator, no conversation — and listed, sentence by sentence, what a reader must already hold for that sentence to work, with everything unresolvable from the sentences above it going back to the writer before he ever sees the page. That is not a rule or a detector, because it adds a production stage with different contents in it rather than describing the output; it would have held where the rules did not for the reason Claude stated on 08-21T18:43 — "I hold the whole argument in my head. All four things are present there. When I write a sentence I check it against my head and it passes" — and because the one comparable fix in the record, swapping Claude's judgment of familiarity for the show's actual vocabulary corpus on 08-04, worked immediately. It does collide with the 08-13 wiki-lane ruling that regen-check.py and his eye are the whole QA, and that is his call to make; what the record shows is that his eye has been doing that job at a rate of five strikes a day for six weeks.
+Nothing has held because every fix was made to the text after it existed, and the thing that produces the fault is the state Claude is in while writing — holding the whole subject in its head and checking each sentence against that head, where it always passes. Six weeks of fixes changed the surface (28 of them, from craft docs to podcast scripts to boards to his own profile to the generator file itself), the filing cabinet (14-plus homes, from a chat gloss to memory files to DIALOGUE-RULES to AUTHORING-CHECKLIST to qa_gate.py to a 148-law Writing Standards to Rejected Specimens to to ), and the grammar of the rule (ban, then positive law, then test, then word count, then definition) — and changed nothing about that state, which is why Claude itself described the outcome on 08-18 as the same list "wearing whatever costume the newest rule permits" and then wrote that sentence to no file. His side re-costumed too: because he called it "patchwork" in July, "no on-ramp" in early August, "stacked facts" on the 18th and "no context" on the 21st, each session treated instance number 150 as instance number one, re-derived a diagnosis it had already made five times, and filed it somewhere the next project could not read. If I propose anything it is this, and it is a change to when the text is produced rather than what it must contain: no draft reaches him until a second instance has read the file with the file as its only context — no research bank, no interview transcript, no generator, no conversation — and listed, sentence by sentence, what a reader must already hold for that sentence to work, with everything unresolvable from the sentences above it going back to the writer before he ever sees the page. That is not a rule or a detector, because it adds a production stage with different contents in it rather than describing the output; it would have held where the rules did not for the reason Claude stated on 08-21T18:43 — "I hold the whole argument in my head. All four things are present there. When I write a sentence I check it against my head and it passes" — and because the one comparable fix in the record, swapping Claude's judgment of familiarity for the show's actual vocabulary corpus on 08-04, worked immediately. It does collide with the 08-13 wiki-lane ruling that regen-check.py and his eye are the whole QA, and that is his call to make; what the record shows is that his eye has been doing that job at a rate of five strikes a day for six weeks.
 
 ### Analyst 3: the counterfactual
 
@@ -2390,8 +2391,8 @@ Two more strikes, both on list pages. The positions blurb drafted in a reply on 
 What the instruments missed. The context block and the ledger tested referents: a name, "the X," a pronoun. A count of unnamed things and a finding referred to but not given carry no referent, so both passed. They are the same fault, a sentence pointing at something the surface never put down. The second failure was in the answer: the first two fixes changed wording, which is the move the record above already names as the one that never holds.
 
 What went on disk today, on his order ("out of context writing must be banned every fucking where"; "I'm so tired of trying to remind you"):
-- A hard-rule section in `~/.claude/CLAUDE.md`, seven numbered lines, every surface including replies.
-- A third prompt-hook echo in `~/.claude/settings.json`, so the rule is in front of the writer on every prompt.
+- A hard-rule section in the Claude instructions, seven numbered lines, every surface including replies.
+- A third prompt-hook echo in the Claude settings, so the rule is in front of the writer on every prompt.
 - The context block in all four generators: a list item's only context is its title; a sentence that refers to a finding gives it; a count is given only with the things counted; "the page weighs X" with no result is never a blurb.
 - `scripts/holdings.py` now flags COUNT and ANNOUNCES beside NOT GIVEN.
 - Writing Standards §6, the same floor in the same words.

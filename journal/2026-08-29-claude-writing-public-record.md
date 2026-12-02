@@ -1,5 +1,6 @@
 ---
 title: "Claude writing, public record"
+thread: "Models and agents"
 type: journal
 status: current
 created: 2026-08-29
@@ -14,7 +15,7 @@ in-reply-to: "journal/2026-08-22-the-context-problem.md"
 
 # Claude writing, public record
 
-Packet for Claude: `/Users/n1/Projects/llm-knowledge-base/01 - Workbench/PACKET-claude-writing-public-record-2026-08-29.md`
+Packet for Claude:
 
 Wedge asked for a research packet on X about Claude's writing, not only the word Claudish, so a Cowork session can discuss how to stop it. The packet splits the public complaint into four faults that get mixed: generic AI copy, Claude's metaphor dialect, sentences that assume the reader sat through the session, and a smug conversational register. Opus is the worst offender in the public record. Fable does the same dialect, often denser.
 

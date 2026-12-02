@@ -1,4 +1,5 @@
 ---
+thread: "Tsumugu"
 date: 2026-06-20
 tags: [tsumugu, vietnamese, localization, agentic-engineering]
 ---

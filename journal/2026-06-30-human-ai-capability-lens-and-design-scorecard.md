@@ -1,4 +1,5 @@
 ---
+thread: "Wiki and site"
 date: 2026-06-30
 tags: [design, human-ai, ai-durability, naval, taste, judgment, scorecard, agentic-engineering, decision]
 ---

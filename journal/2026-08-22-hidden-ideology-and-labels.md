@@ -1,5 +1,6 @@
 ---
 title: "Hidden ideology and labels"
+thread: "Other"
 type: journal
 status: open
 created: 2026-08-22

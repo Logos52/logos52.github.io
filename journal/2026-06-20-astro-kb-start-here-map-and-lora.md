@@ -1,5 +1,6 @@
 ---
-title: "LLM knowledge base (Astro): Start-here intent doors, the domain Map, the ICS→Learning rename, and a switch to Lora"
+title: "LLM knowledge base (Astro): Start-here intent doors, the domain Map"
+thread: "Wiki and site"
 type: journal
 created: 2026-06-20
 updated: 2026-06-20
