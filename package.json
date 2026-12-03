@@ -11,7 +11,7 @@
     "copy-notes": "node scripts/copy-public-notes.mjs",
     "copy-assets": "node scripts/copy-assets.mjs",
     "sync:tsumugu": "node scripts/sync-tsumugu-status.mjs",
-    "predev": "node scripts/update-notes-count.mjs && node scripts/update-notes-catalog.mjs && node scripts/update-journal-surfaces.mjs && node scripts/ensure-pagefind.mjs && npm run copy-notes && npm run copy-assets && npm run sync:tsumugu",
+    "predev": "node scripts/update-notes-count.mjs && node scripts/update-notes-catalog.mjs && node scripts/update-journal-surfaces.mjs && npm run copy-notes && npm run copy-assets && npm run sync:tsumugu",
     "dev": "astro dev",
     "prebuild": "node scripts/lint-frontmatter.mjs && node scripts/update-notes-count.mjs && node scripts/update-notes-catalog.mjs && node scripts/update-journal-surfaces.mjs && npm run copy-notes && npm run copy-assets && npm run sync:tsumugu",
     "build": "astro build",
@@ -23,18 +23,16 @@
     "lint:fm": "node scripts/lint-frontmatter.mjs",
     "lint:front": "node tools/scripts/lint-front-facing.mjs",
     "test": "node --experimental-strip-types --import ./tools/scripts/register-ts.mjs --test tools/scripts/leak.test.mjs tools/scripts/domain.test.ts tools/scripts/folder-order.test.ts tools/scripts/page-source.test.ts tools/scripts/organic-graph.test.ts tools/scripts/linked-graph.test.ts tools/scripts/row-summary.test.ts tools/scripts/home-hmap.test.ts",
-    "verify": "npm run lint:fm && npm run guard:source && npm run build && npm run guard:design && npm run guard && npm test"
+    "verify": "npm run lint:fm && npm run guard:source && npm run build && npm run guard:design && npm run guard && npm test",
+    "bench:speed": "node tools/scripts/speed-bench.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.18",
     "@astrojs/sitemap": "^3.7.3",
-    "@tabler/icons-webfont": "^3.44.0",
     "astro": "^6.4.7",
-    "astro-pagefind": "^2.0.0",
     "d3-force": "^3.0.0",
     "d3-selection": "^3.0.0",
-    "d3-zoom": "^3.0.0",
-    "pagefind": "^1.5.2"
+    "d3-zoom": "^3.0.0"
   },
   "devDependencies": {
     "@types/d3-force": "^3.0.10",

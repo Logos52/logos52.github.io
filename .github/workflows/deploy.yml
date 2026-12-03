@@ -19,6 +19,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-22.04
+    outputs:
+      changed: ${{ steps.compare.outputs.changed }}
     permissions:
       contents: read
       pages: write
@@ -55,14 +57,31 @@ jobs:
       - name: Test
         run: npm test
 
+      # Every deploy gives every file a new ETag and Last-Modified, so returning readers download all of them
+      # again. A push whose built site is byte-identical to the live one is therefore not deployed. The hash
+      # of dist/ is published at /site/build-hash.txt; a manual run always deploys.
+      - name: Compare with the live site
+        id: compare
+        run: |
+          hash=$(cd dist && find . -type f -print0 | LC_ALL=C sort -z | xargs -0 sha256sum | sha256sum | cut -d' ' -f1)
+          live=$(curl -fsS "https://logos52.github.io/site/build-hash.txt?run=${GITHUB_RUN_ID}" 2>/dev/null || true)
+          echo "$hash" > dist/site/build-hash.txt
+          if [ "$hash" = "$live" ] && [ "$GITHUB_EVENT_NAME" != "workflow_dispatch" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "The built site is identical to the live site ($hash); not deploying." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "Built site $hash differs from live ${live:-none}; deploying." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
       - name: Upload artifact
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && steps.compare.outputs.changed == 'true'
         uses: actions/upload-pages-artifact@v5
         with:
           path: dist
 
   deploy:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && needs.build.outputs.changed == 'true'
     needs: build
     environment:
       name: github-pages
