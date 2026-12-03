@@ -43,7 +43,7 @@ function unfilterRow(img, out, y) {
   }
 }
 
-export function decodePng(buf) {
+function decodePng(buf) {
   const parsed = chunks(buf);
   const bpp = parsed.type === 6 ? 4 : 3;
   const img = { ...parsed, bpp, stride: parsed.width * bpp };
