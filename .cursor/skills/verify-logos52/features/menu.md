@@ -36,5 +36,6 @@ Preconditions:
 ## Gotchas
 
 - `.mx-nav` (Home and the four section links) is `display: none` above `45.98rem`. It appears only when `nav.meta-links` is hidden.
+- A direct visit writes this page into `logos52-recent` at once. `public/site/menu.js` calls `visit(HERE)` when `document.prerendering` is false. A prerendered document waits for `prerenderingchange`, so a page that was only prepared in the background is not stored until it is shown. The stored current page is left out of the visible Recently read list.
 - A fresh profile has `logos52-notes` unset, and the script treats that as `on`. A later drive of Bear Hunter must turn Side comments back on if this drive left them off.
 - Random page does nothing useful until `/site/pages.json` returns. The menu fetches it when `details.menu` opens.

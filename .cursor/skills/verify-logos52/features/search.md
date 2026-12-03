@@ -24,7 +24,7 @@ Preconditions:
 
 - **Focus the field.** On `/`, click `input#site-search` (or `input[aria-label="Search this page"]`).
 - **Query.** Type `Tsumugu`.
-- **Read the filter.** The URL stays `/`. `section#work .works a[href="/projects/tsumugu/"]` does not have `data-search-hide`. A `.journal a` whose text does not contain `Tsumugu` has `data-search-hide`.
+- **Read the filter.** The URL stays `/`. `section#work .works a[href="/projects/tsumugu/"]` does not have `data-search-hide`. A `.journal > a` whose text does not contain `Tsumugu` has `data-search-hide`. Nested links under `.journal` are not search rows.
 - **Clear.** Press Escape. The input value is empty and that journal row no longer has `data-search-hide`.
 
 The field filters DOM rows. It does not load a search index. `src/islands/search-inline.ts` is not imported.
@@ -33,5 +33,5 @@ The field filters DOM rows. It does not load a search index. `src/islands/search
 
 - There is no `input[aria-label="Search notes"]`, no `[data-search-results]`, no `a.kb-ac-row`, and no `button#kb-search-btn`. Control/Meta+K does not focus this field. `/` does.
 - Journal board rows are `a.jr-row`. They are not in `searchRows()`, so `/journal/` has nothing to filter. Enter there navigates to `/?q=`.
-- The Projects whiteboard uses `a.wb-card`, which is not in `searchRows()`. The List view's `.pl-list > a` is. Drive the filter on `/`, where `.works a` and `.journal a` exist on load.
+- The Projects whiteboard uses `a.wb-card`, which is not in `searchRows()`. The List view's `.pl-list > a` is. Drive the filter on `/`, where `.works > a` and `.journal > a` exist on load.
 - The field stays in the bar at phone width. It is not behind a magnifier.

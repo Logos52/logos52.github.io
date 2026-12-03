@@ -125,6 +125,8 @@ WNAC dashboard (`/projects/wnac/dashboard/`, `public/projects/wnac/dashboard/ind
 
 The menu's Settings and Tools, including Random page (`/site/pages.json`), are `features/menu.md`. Side comments Off hides article side notes. That interaction is in `features/wiki-page.md`.
 
+`public/site/speed.js` is not its own feature. The map says what it leaves out. On this `http://127.0.0.1:4321` instance the script does not register `/sw.js`: registration runs only when `location.protocol` is `https:`. Doctor reads pages with curl, which does not go through a service worker. A drive of this instance should see `navigator.serviceWorker.getRegistrations()` empty. Do not add a cache bypass to these helpers for the http dev server.
+
 Search: type into `input#site-search` (or focus with `/`). Rows that do not contain the query get `data-search-hide`. There is no results dropdown. Enter opens `/?q=` only on a page with no search rows.
 
 Read `features/` before driving. A pass that claims the map is current drives every feature in one session. A task about one surface drives that feature.
