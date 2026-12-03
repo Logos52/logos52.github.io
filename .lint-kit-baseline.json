@@ -84,11 +84,6 @@
     {
       "rule": "R1",
       "file": "astro.config.ts",
-      "fingerprint": "2daaf11d"
-    },
-    {
-      "rule": "R1",
-      "file": "astro.config.ts",
       "fingerprint": "9a477928"
     },
     {
@@ -525,11 +520,6 @@
       "rule": "R1",
       "file": "scripts/diagramlib.py",
       "fingerprint": "d962447e"
-    },
-    {
-      "rule": "R1",
-      "file": "scripts/ensure-pagefind.mjs",
-      "fingerprint": "c03f8f82"
     },
     {
       "rule": "R1",
@@ -4185,16 +4175,6 @@
       "rule": "R4",
       "file": "scripts/diagramlib.py",
       "fingerprint": "9520cb5"
-    },
-    {
-      "rule": "R4",
-      "file": "scripts/ensure-pagefind.mjs",
-      "fingerprint": "113482e1"
-    },
-    {
-      "rule": "R4",
-      "file": "scripts/ensure-pagefind.mjs",
-      "fingerprint": "73890ffd"
     },
     {
       "rule": "R4",
