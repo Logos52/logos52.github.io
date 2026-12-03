@@ -4,6 +4,7 @@ import { remarkWikilinks } from './src/lib/wikilinks';
 import { remarkArticleExtras } from './src/lib/article-extras';
 import { rehypeFoldRelated } from './src/lib/fold-related';
 import { loadAllRedirects } from './src/redirects/load-redirects.mjs';
+import { redirectLinks } from './src/redirects/redirect-links.mjs';
 import { includeInSitemap, organicGraphIntegration } from './src/organic-graph/integration';
 
 // Logos52 knowledge base — re-platformed from Quartz to Astro.
@@ -20,7 +21,7 @@ export default defineConfig({
     '/graph': '/explainers/',
     '/archive': '/projects/',
   },
-  integrations: [sitemap({ filter: includeInSitemap, customPages: designedProjectPages() }), organicGraphIntegration()],
+  integrations: [sitemap({ filter: includeInSitemap, customPages: designedProjectPages() }), organicGraphIntegration(), redirectLinks()],
   markdown: {
     remarkPlugins: [remarkWikilinks, remarkArticleExtras],
     rehypePlugins: [rehypeFoldRelated],

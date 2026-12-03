@@ -22,7 +22,7 @@
     "guard:design": "node tools/scripts/design-guard.mjs",
     "lint:fm": "node scripts/lint-frontmatter.mjs",
     "lint:front": "node tools/scripts/lint-front-facing.mjs",
-    "test": "node --experimental-strip-types --import ./tools/scripts/register-ts.mjs --test tools/scripts/leak.test.mjs tools/scripts/domain.test.ts tools/scripts/folder-order.test.ts tools/scripts/page-source.test.ts tools/scripts/organic-graph.test.ts tools/scripts/linked-graph.test.ts tools/scripts/row-summary.test.ts tools/scripts/home-hmap.test.ts",
+    "test": "node --experimental-strip-types --import ./tools/scripts/register-ts.mjs --test tools/scripts/leak.test.mjs tools/scripts/domain.test.ts tools/scripts/folder-order.test.ts tools/scripts/page-source.test.ts tools/scripts/organic-graph.test.ts tools/scripts/linked-graph.test.ts tools/scripts/row-summary.test.ts tools/scripts/home-hmap.test.ts tools/scripts/redirect-links.test.mjs",
     "verify": "npm run lint:fm && npm run guard:source && npm run build && npm run guard:design && npm run guard && npm test",
     "bench:speed": "node tools/scripts/speed-bench.mjs"
   },
