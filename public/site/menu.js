@@ -17,7 +17,7 @@ ul.appendChild(li);});});
 var n=menu.querySelector('[data-count="saved"]');if(n)n.textContent=saved.length?String(saved.length):'';
 var on=saved.some(function(p){return same(p,HERE);});saveBtn.setAttribute('aria-pressed',String(on));saveBtn.textContent=on?'Saved. Remove this page':'Save this page';}
 function visit(p){var r=read('recent').filter(function(q){return !same(q,p);});r.unshift(p);write('recent',r.slice(0,6));}
-visit(HERE);
+if(document.prerendering)document.addEventListener('prerenderingchange',function(){visit(HERE);draw();},{once:true});else visit(HERE);
 saveBtn.addEventListener('click',function(){var s=read('saved'),on=s.some(function(p){return same(p,HERE);});
 write('saved',on?s.filter(function(p){return !same(p,HERE);}):[HERE].concat(s));draw();if(!on){var b=menu.querySelector('[data-box="saved"]');b.open=true;}});
 function pick(){var pool=PAGES.filter(function(p){return p.u!==HERE.u;});return pool.length?pool[Math.floor(Math.random()*pool.length)]:null;}

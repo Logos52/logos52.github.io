@@ -135,6 +135,11 @@ function revealGlyph(glyphs: Element[], index: number) {
   glyphs[index]?.setAttribute('class', 'on');
 }
 
+function whenShown(start: () => void) {
+  if (Reflect.get(document, 'prerendering') === true) document.addEventListener('prerenderingchange', start, { once: true });
+  else start();
+}
+
 function clearWrite(el: SVGElement, glyphs: Element[], step: () => void) {
   el.setAttribute('class', 'tw clear');
   window.setTimeout(() => {
@@ -163,5 +168,5 @@ export function bindWrite() {
     index = 0;
     window.setTimeout(() => clearWrite(el, glyphs, step), 3200);
   };
-  window.setTimeout(step, 500);
+  whenShown(() => window.setTimeout(step, 500));
 }
