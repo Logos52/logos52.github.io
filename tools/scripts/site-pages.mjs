@@ -1,4 +1,4 @@
-export const isRedirect = (html) => /http-equiv=["']?refresh/i.test(html);
+const isRedirect = (html) => /http-equiv=["']?refresh/i.test(html);
 
 async function text(url) {
   const res = await fetch(url);
