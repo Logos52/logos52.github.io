@@ -49,7 +49,7 @@ VERIFY_REPO=${REPO_ROOT}
 EOF
 
 echo "launch: started pid=${VERIFY_PID} pgid=${VERIFY_PGID} log=${LOG_FILE}"
-echo "launch: waiting for ${BASE_URL}/ (first boot runs predev; missing dist/pagefind triggers a full build)"
+echo "launch: waiting for ${BASE_URL}/ (first boot runs predev before the dev server binds)"
 
 ready=0
 for ((i = 1; i <= 360; i++)); do
