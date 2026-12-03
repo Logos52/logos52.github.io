@@ -27,7 +27,7 @@ Ready means the home page is usable:
 
 - HTTP 200 on `/` and the home markup includes `id="page-home"` (`div#page-home` in `src/pages/index.astro`).
 - The Astro log at `/tmp/verify-logos52/astro.log` mentions port 4321
-- First boot runs `predev` (note copy, catalog, journal surfaces, `ensure-pagefind`). When `dist/pagefind/pagefind.js` is missing, `predev` runs a full `astro build` before the dev server binds. The header search does not query Pagefind. Wait for HTTP, not just the process.
+- First boot runs `predev` before the dev server binds: notes count, catalog, journal surfaces, `copy-notes`, `copy-assets`, and `sync:tsumugu` (`package.json` `scripts.predev`). That script does not build a search index. Wait for HTTP, not just the process.
 
 Production-like alternative, still on 4321, still this run's process:
 
@@ -149,7 +149,7 @@ Capture the visitor action and the resulting state:
 - Side effect: the next route, a view panel, a theme attribute, an open profile, or a 404 you left as a 404
 - Artifacts: before and after screenshots, doctor stdout, the launch log tail. A screen recording of the clicks belongs with those files.
 
-This site has no authenticated API. Do not stub Pagefind, `/graph.json`, or the static project HTML. The header search filters DOM rows. It does not load `/pagefind/pagefind.js`. When `#site-search` is missing on a `Base` page, record that and stop.
+This site has no authenticated API. Do not stub `/graph.json` or the static project HTML. The header search filters DOM rows on the page. The build does not emit a Pagefind bundle. When `#site-search` is missing on a `Base` page, record that and stop.
 
 ## Cleanup
 
