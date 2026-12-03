@@ -15,7 +15,7 @@ Utility scripts for indexing, source processing, and wiki maintenance.
 
 ## Pixel check
 
-`node tools/scripts/pixel-check.mjs --before <dist> --after <dist> --changed` serves two built sites the way GitHub Pages does and compares full-page screenshots in headless Brave. It exits with 1 if any capture differs.
+`npm run compare:pixels -- --before <dist> --after <dist> --changed` serves two built sites the way GitHub Pages does and compares full-page screenshots in headless Brave. It exits with 1 if any capture differs.
 
 - **Pages:** home, Journal, Explainers, Projects, About, a wiki page and the Tsumugu story page, plus with `--changed` every page whose HTML differs between the two builds. `--pages /,/about/` sets the list.
 - **Variants:** desktop 1440 × 900 and phone 390 × 844, each in light and dark, with reduced motion on.
