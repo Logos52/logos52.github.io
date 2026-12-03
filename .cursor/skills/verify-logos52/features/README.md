@@ -36,7 +36,9 @@ These routes are not their own features:
 
 The home Explainers figure is `src/components/HomeMap.astro` (`svg#hmap`, the dots stored in `src/data/home-hmap.json`). The linked graph (`src/components/LinkedGraph.astro`) is on Explainers (`svg#hmap` at laptop width, `svg#hmapn` under `45.98rem`). It is not a `/graph/` page. `FlatGraph.astro` is not on either page.
 
-`/organic-graph` is registered only when `ORGANIC_GRAPH` is `1` or `true` (`src/organic-graph/flag.ts`). A normal build does not serve it.
+`/organic-graph` is registered only when `ORGANIC_GRAPH` is `1` or `true` (`src/organic-graph/flag.ts`). A normal build does not serve it. `src/organic-graph/page.astro` still loads `/site/speed.js`.
+
+`public/site/speed.js` gets the next page ready before the click. It is not its own feature. `src/layouts/Shell.astro` loads it, and the static pages that copy the bar load it too, including `public/about/index.html`. In Chromium it prerenders a same-origin trailing-slash link when the pointer rests on it, except `/about/`, `/projects/tsumugu-story/`, and `/projects/tsumugu-core/`, which are only fetched once the press begins. Elsewhere it prefetches the HTML. Nothing is fetched ahead when the connection asks to save data. While a document is prerendered, its CSS animations stay paused until the reader arrives. The writing-card loop and the recent-list write use that same moment. Those checks stay on Projects and Menu. `/sw.js` is registered only when `location.protocol` is `https:`. The instance `launch.sh` starts is `http://127.0.0.1:4321`, so a drive here does not install the worker and does not serve a saved page. The WNAC dashboard does not load the script.
 
 ## Driving conventions
 
