@@ -39,6 +39,6 @@ Preconditions:
 
 ## Gotchas
 
-- This file loads `/site/settings.js`, `/site/speed.js`, and `/site/menu.js`. It does not load `src/scripts/ndc-ui.ts`. Search stays an inline script in this file. `speed.js` does not change the mast, the lightbox, or the Dark button. Appearance, text size, side comments, contrast, and the tool links are the Menu feature. The Dark button above is the one this page's drive owns.
+- This file loads `/site/settings.js` and `/site/menu.js`. It does not load `src/scripts/ndc-ui.ts`. `menu.js` appends `/site/speed.js` after the load event, so the HTML has no speed tag. Search stays an inline script in this file. `speed.js` does not change the mast, the lightbox, or the Dark button. Appearance, text size, side comments, contrast, and the tool links are the Menu feature. The Dark button above is the one this page's drive owns.
 - `about.md` is a different document (a short bio). Do not assert its title `About` on this URL.
 - There is no `button#theme-toggle` and no `a.kb-nav__link`.

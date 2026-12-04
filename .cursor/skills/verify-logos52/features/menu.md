@@ -2,7 +2,7 @@
 
 The menu is the panel behind `summary[aria-label="Menu"]`. It holds Settings and Tools. The four header links stay in `nav.meta-links` at laptop width. This panel is not how you reach Explainers, Projects, Journal, or About on a wide window.
 
-Source: `src/layouts/Shell.astro` (the `details.menu` markup). `Base.astro` wraps Shell and passes `source` through. `public/site/settings.js`, `public/site/menu.js`, `src/styles/ndc/settings.css`, `src/styles/ndc/chrome.css`, `src/pages/site/pages.json.ts`. Static pages copy a panel and load the same two scripts.
+Source: `src/layouts/Shell.astro` (the `details.menu` markup). `Base.astro` wraps Shell and passes `source` through. `public/site/settings.js`, `public/site/menu.js`, `src/styles/ndc/settings.css`, `src/styles/ndc/chrome.css`, `src/pages/site/pages.json.ts`. Static pages copy a panel and load the same two scripts. `menu.js` appends `/site/speed.js` on `window` `load`. While `document.prerendering` is true it pauses CSS animations, and on `prerenderingchange` it removes that pause and reapplies the stored theme, text, notes, and contrast. A normal visit has `document.prerendering` false, so those waits do not run.
 
 ## Sub-features
 
