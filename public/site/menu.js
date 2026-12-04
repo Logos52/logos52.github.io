@@ -1,4 +1,8 @@
-/* The menu's tools: random page, saved pages, recently read. Settings are wired by settings.js in the head. */
+/* The menu's tools: random page, saved pages, recently read. Settings are wired by settings.js in the head.
+   First: a page drawn before the reader arrives holds its animations until shown; speed.js is fetched after load. */
+(function(){if(document.prerendering){var h=document.createElement('style');h.textContent='*,*::before,*::after{animation-play-state:paused!important}';document.head.appendChild(h);
+document.addEventListener('prerenderingchange',function(){h.remove();var L=window.L52;if(!L)return;['theme','text','notes','contrast'].forEach(function(k){L.prefs[k]=L.get(k,L.prefs[k]);});L.apply();},{once:true});}
+addEventListener('load',function(){var s=document.createElement('script');s.src='/site/speed.js';document.head.appendChild(s);});})();
 (function(){var L=window.L52;if(!L)return;var menu=document.querySelector('.menu .mx');if(!menu)return;
 var HERE={t:(document.title||'').replace(/\s+\u2014\s+Logos52$/,''),u:location.pathname},PAGES=[],asked=null;
 function pages(){if(!asked)asked=fetch('/site/pages.json').then(function(r){return r.ok?r.json():[];}).then(function(d){PAGES=d||[];}).catch(function(){});return asked;}

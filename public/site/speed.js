@@ -1,10 +1,8 @@
-/* Speed: get the next page ready before the click, and keep fixed files on the device for the next visit.
-   Loaded with defer on every page, after settings.js.
+/* Speed: get the next page ready before the click.
+   menu.js loads this file once the page has finished loading, so it never delays the page itself.
    A page is made ready when the pointer rests on its link: drawn in the background where the browser can do that,
    fetched where it cannot. HEAVY lists the pages that carry audio or a very large file: those are only fetched,
    and only once the press begins, so resting on their link costs the reader nothing.
-   While a page is drawn in the background, its animations are held at their start and released when the reader
-   arrives, so they play as on a normal visit.
    Nothing is fetched ahead on a connection that asks to save data. */
 (function () {
   var HEAVY = ['/about/', '/projects/tsumugu-story/', '/projects/tsumugu-core/'];
@@ -60,25 +58,6 @@
         var a = linkOf(event);
         if (a) fetchAhead(a);
       }, { passive: true });
-    });
-  }
-
-  if (document.prerendering) {
-    var hold = document.createElement('style');
-    hold.textContent = '*,*::before,*::after{animation-play-state:paused!important}';
-    document.head.appendChild(hold);
-    document.addEventListener('prerenderingchange', function () {
-      hold.remove();
-      var L = window.L52;
-      if (!L) return;
-      ['theme', 'text', 'notes', 'contrast'].forEach(function (k) { L.prefs[k] = L.get(k, L.prefs[k]); });
-      L.apply();
-    }, { once: true });
-  }
-
-  if ('serviceWorker' in navigator && location.protocol === 'https:') {
-    window.addEventListener('load', function () {
-      navigator.serviceWorker.register('/sw.js').catch(function () {});
     });
   }
 })();
