@@ -1,15 +1,3 @@
-/**
- * dead-links.test.mjs — every link on the built site goes somewhere (node:test).
- *
- * Runs AFTER a build, against `dist/`. Two failures, both seen many times in git history
- * (#38, #54, #75 and the June link-fix commits):
- *   1. an unresolved `[[wikilink]]`, which src/lib/wikilinks.ts renders as `<span class="missing">`;
- *   2. an `<a href>` on this site whose path has no built file.
- * Fix the link in the source note or page: point it at the page that survives, or drop the
- * link syntax and keep the text.
- *
- * Local use:  npm run build && npm test
- */
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
@@ -17,8 +5,7 @@ import { join, posix, relative } from 'node:path';
 
 const DIST = process.env.DEAD_LINKS_DIST ?? 'dist';
 
-// Other GitHub Pages sites served under logos52.github.io, built from their own repos.
-const OTHER_SITES = ['/tsumugu-wiki/'];
+const OTHER_LOGOS52_SITES = ['/tsumugu-wiki/'];
 
 function distHtml(dir = DIST, acc = []) {
   for (const e of readdirSync(dir, { withFileTypes: true })) {
@@ -49,7 +36,6 @@ function built(path) {
   return isFile(abs) || isFile(join(abs, 'index.html')) || isFile(`${abs}.html`);
 }
 
-/** The site path an href points at, or null when it leaves the site or stays on the page. */
 function sitePath(href, pageDir) {
   let h = decode(href);
   if (/^(https?:)?\/\//i.test(h)) {
@@ -86,7 +72,7 @@ test('every link on this site points at a built page or file', () => {
     const pageDir = `/${posix.dirname(page)}/`.replace(/^\/\.\//, '/');
     for (const m of readFileSync(abs, 'utf8').matchAll(/<a\b[^>]*?\shref="([^"]+)"/g)) {
       const path = sitePath(m[1], pageDir);
-      if (!path || OTHER_SITES.some((site) => path.startsWith(site)) || built(path)) continue;
+      if (!path || OTHER_LOGOS52_SITES.some((site) => path.startsWith(site)) || built(path)) continue;
       if (!broken.has(path)) broken.set(path, page);
     }
   }
