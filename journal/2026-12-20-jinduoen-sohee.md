@@ -1,11 +1,11 @@
 ---
-title: "金多恩 speaks the raw Sohee preset from now on"
+title: "金多恩 stays on her July voice after a Sohee preset trial"
 type: journal
 status: open
 created: 2026-12-20
 updated: 2026-12-20
 thread: "Tsumugu"
-description: "New 金多恩 lines are made with the Qwen CustomVoice preset sohee and the Taiwan accent clause. Lines already made stay as they are. Her earlier voice is kept so it can be used again. No reference voice is built for her."
+description: "金多恩 was moved to the Qwen CustomVoice preset sohee for new lines, then moved back the same day. The preset with the Taiwan accent clause sounded a little weird, the preset fed the Taiwan swaps sounded really weird, and the untouched preset garbled 垃圾. She keeps her voice of 2026-07-25."
 tags:
   - journal
   - tsumugu
@@ -19,7 +19,11 @@ tags:
 4. The Taiwan accent clause is added, chosen at 17:33. The preset is given the instruction 「台灣口音，不捲舌，沒有兒化音。」 (Taiwan accent, no retroflex, no erhua), as the accent rule of 2026-08-03 asks of every voice.
 5. The ear check passed, at 17:38: "it's fine for now. ear check passes." Five lines were made with the preset and checked by the same steps as the other voices: tail trim, a speech-to-text check of the words, and the speed limit of 4.1 hanzi a second.
 6. No reference voice is built for her, asked at 17:38: "i dont want to create reference voices like we did the other voices. i want it to be mostly preset". The other voices are cloned from a reference recording. 金多恩's new lines come from the preset itself.
+7. The accent clause is removed, asked at 17:42: "i think i want to remove the accent clause for the preset sohee. it made the voices sound a little weird" and "it's enough to just make the NEI become NA and the LAJI become LE SE". At 17:48 he chose all four swaps the applets use: 那, 哪 and 這 are fed as characters that have only the Taiwan reading, and 垃圾 is fed as 樂色.
+8. The swap test sounded wrong, at 17:52: "some of them sound really weird. maybe this wasn't such a good idea" and "idk why her voice sound perfect when we dont touch it". In two of the eight test lines, the speech-to-text check heard different words.
+9. A test with the preset untouched followed: no instruction, no swaps, no slow-down. 垃圾 came out garbled, and two lines ran at 5.9 and 6.3 hanzi a second.
+10. 金多恩 keeps her July voice, ruled at 17:57. At 17:54 he asked to go "back to the one we just did earlier today". Asked which one, he chose "Her July voice", the voice of 2026-07-25. The Sohee setup of items 1 to 6 is dropped. A Sohee preset may be tried for her again only in a setup that differs from all three tried today.
 
 Open: nothing from these rulings.
 
-Records: attempt A-46 in the voice attempt catalog, and the 2026-12-20 layer of the voice locks.
+Records: attempts A-46 and A-47 in the voice attempt catalog, and the 2026-12-20 layer of the voice locks.
