@@ -1,11 +1,11 @@
 ---
-title: "金多恩 stays on her July voice after a Sohee preset trial"
+title: "金多恩's voice: from a Sohee preset trial to the v6 Sohee clone"
 type: journal
 status: open
 created: 2026-12-20
 updated: 2026-12-20
 thread: "Tsumugu"
-description: "金多恩 was moved to the Qwen CustomVoice preset sohee for new lines, then moved back the same day. The preset with the Taiwan accent clause sounded a little weird, the preset fed the Taiwan swaps sounded really weird, and the untouched preset garbled 垃圾. She keeps her voice of 2026-07-25."
+description: "金多恩 was moved to the Qwen CustomVoice preset sohee, which swung too much in every setup tried: with the Taiwan accent clause, with the Taiwan swaps, untouched, and at a low temperature. She now speaks with the voice the applets use for her: a clone of a reference built from picked Sohee takes, fed the Taiwan swaps."
 tags:
   - journal
   - tsumugu
@@ -23,7 +23,10 @@ tags:
 8. The swap test sounded wrong, at 17:52: "some of them sound really weird. maybe this wasn't such a good idea" and "idk why her voice sound perfect when we dont touch it". In two of the eight test lines, the speech-to-text check heard different words.
 9. A test with the preset untouched followed: no instruction, no swaps, no slow-down. 垃圾 came out garbled, and two lines ran at 5.9 and 6.3 hanzi a second.
 10. 金多恩 keeps her July voice, ruled at 17:57. At 17:54 he asked to go "back to the one we just did earlier today". Asked which one, he chose "Her July voice", the voice of 2026-07-25. The Sohee setup of items 1 to 6 is dropped. A Sohee preset may be tried for her again only in a setup that differs from all three tried today.
+11. The cause of the swings, given at 18:20: "i changed my mind, it happens. after i heard the extermely high emotional variance of the sohee preset, i falsely assumed it was because of the accent clause. but they generated the variance even at it's preset". Every Sohee preset take made so far used temperature 0.9. A test at the clones' lower temperature followed. At 18:40 it was scrapped: "the lowtemp had major swings which is unreliable and not goood so i want to scrap that attempt".
+12. The voice the applets use for 金多恩 was heard on the same test lines, at 18:40. It is a clone of a reference built from picked Sohee takes. His words: "the v6clone was perfect. no problems. the voice was perfect but they still use LA JI and NEI. just nitpicking. i prefer the voice in general".
+13. That clone is 金多恩's voice from now on, chosen at 18:42 and passed by ear at 19:03. At 18:42: "Yes, with swaps" and "Keep ×0.90", the copy of the reference slowed to 0.90 that the applets use. She is fed the applets' four swaps, so 那 is said nà and 垃圾 is said lè sè. On the check: "sounds good. this is it seems like". Her July voice is kept so it can be used again.
 
-Open: new reference files for 金多恩, asked at 18:08: "make a note that i want to try to generate different JINDUOEN voice reference files in order to cut down the variance in her voice. she has a problem where her preset is way too comically dynamic but has sentences that are perfect sometimes". Not started. At 17:38 he had said he did not want reference voices made for her (item 6); the 18:08 note is the later wish.
+Open: new reference files for 金多恩, asked at 18:08: "make a note that i want to try to generate different JINDUOEN voice reference files in order to cut down the variance in her voice. she has a problem where her preset is way too comically dynamic but has sentences that are perfect sometimes". Not started. At 17:38 he had said he did not want reference voices made for her (item 6); the 18:08 note is the later wish. Asked at 18:42 whether it is still wanted: "Keep it open".
 
-Records: attempts A-46 and A-47 in the voice attempt catalog, and the 2026-12-20 layer of the voice locks.
+Records: attempts A-46, A-47 and A-48 in the voice attempt catalog, and the two 2026-12-20 layers of the voice locks.
