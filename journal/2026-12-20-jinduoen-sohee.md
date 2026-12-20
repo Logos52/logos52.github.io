@@ -24,6 +24,6 @@ tags:
 9. A test with the preset untouched followed: no instruction, no swaps, no slow-down. 垃圾 came out garbled, and two lines ran at 5.9 and 6.3 hanzi a second.
 10. 金多恩 keeps her July voice, ruled at 17:57. At 17:54 he asked to go "back to the one we just did earlier today". Asked which one, he chose "Her July voice", the voice of 2026-07-25. The Sohee setup of items 1 to 6 is dropped. A Sohee preset may be tried for her again only in a setup that differs from all three tried today.
 
-Open: nothing from these rulings.
+Open: new reference files for 金多恩, asked at 18:08: "make a note that i want to try to generate different JINDUOEN voice reference files in order to cut down the variance in her voice. she has a problem where her preset is way too comically dynamic but has sentences that are perfect sometimes". Not started. At 17:38 he had said he did not want reference voices made for her (item 6); the 18:08 note is the later wish.
 
 Records: attempts A-46 and A-47 in the voice attempt catalog, and the 2026-12-20 layer of the voice locks.
