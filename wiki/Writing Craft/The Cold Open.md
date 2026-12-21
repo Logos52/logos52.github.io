@@ -13,7 +13,7 @@ source-count: 12
 
 # The Cold Open
 
-A cold open puts the page's whole claim in its first sentence, at full strength, with no run-up. Use it when a stranger could act on that sentence alone. If the first sentence needs a definition before it makes sense, build up to the claim instead.
+A cold open puts the page's whole claim in its first sentence, at full strength, with no run-up. It works when a stranger could act on that sentence alone. If the first sentence needs a definition before it makes sense, build up to the claim instead.
 
 Pages people come to use, like how-tos and references, should open cold. The reader already knows why they came, so raising the stakes first only slows them down. Concept pages, value pages and pages built on unfamiliar terms usually need a build-up.
 
