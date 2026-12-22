@@ -105,13 +105,15 @@ Explainers (`/explainers/`, `src/pages/explainers.astro`): `span.title` is `Expl
 
 Journal (`/journal/`, `src/pages/journal.astro`): `span.title` is `Journal`. View buttons are `Months`, `Two tracks`, `Year`, `Threads`, plus `AI news`. `AI news` is visible only on Months. Threads groups by the note's `thread` tag. Only the Tsumugu section drops a leading `Tsumugu:` (or a dash after the word). The row markup is `src/components/JournalRow.astro`: a note is `a.jr-row`, a surface slot with no note is `div.jr-row`.
 
-Projects (`/projects/`, `src/pages/projects.astro`): `span.title` is `Projects`. View buttons are `Whiteboard`, `List`, `Activity`. The six cards link to on-site pages. List rows carry a thumb. Styles are `src/styles/ndc/page-projects-1.css` and `page-projects-2.css`.
+Projects (`/projects/`, `src/pages/projects.astro`): `span.title` is `Projects`. View buttons are `Whiteboard`, `List`, `Activity`. The eight cards link to on-site pages. List rows carry a thumb. Styles are `src/styles/ndc/page-projects-1.css` and `page-projects-2.css`.
 
 About (`/about/`, `public/about/index.html`): `span.title` is `How this wiki works`.
 
 Tsumugu Story (`/projects/tsumugu-story/`, `public/projects/tsumugu-story/index.html`): `span.title` is `Tsumugu Story`. The student row is `[aria-label="The six students"]`.
 
 Tsumugu Core (`/projects/tsumugu-core/`, `public/projects/tsumugu-core/index.html`): `span.title` is `Tsumugu Core`. The level switch is `button[data-level]`.
+
+Tsumugu Webapplets (`/projects/tsumugu-webapplets/`, `public/projects/tsumugu-webapplets/index.html`): `span.title` is `Tsumugu Webapplets`. The applet pills are `button[data-pick]`. `button[data-run]` puts the applet in a frame.
 
 Builders' Logs 2026 (`/projects/builders-logs-2026/`, `public/projects/builders-logs-2026/index.html`): `span.title` is `Builders' Logs 2026`. A use-case `button.uc` selects a builder in `#lg-who`.
 
@@ -121,7 +123,7 @@ WNAC (`/projects/wnac/`, `public/projects/wnac/index.html`): `span.title` is `WN
 
 WNAC dashboard (`/projects/wnac/dashboard/`, `public/projects/wnac/dashboard/index.html`): no Logos52 bar. Sidebar links are `.nav a[data-view]`. The first heading is `Dashboard`.
 
-`/about/`, `/projects/tsumugu/`, `/projects/tsumugu-story/`, `/projects/tsumugu-core/`, `/projects/tsumugu-story-board/`, `/projects/tsumugu-story/board/`, `/projects/builders-logs-2026/`, `/projects/tsumugu-ed/`, `/projects/wnac/`, and `/projects/wnac/dashboard/` are 200 on `npm run preview`. On `npm run dev` those directory URLs are Astro's 404, and the file is at the same path plus `index.html`. The feature files record that split. Do not patch the route from this skill.
+`/about/`, `/projects/tsumugu/`, `/projects/tsumugu-story/`, `/projects/tsumugu-core/`, `/projects/tsumugu-story-board/`, `/projects/tsumugu-story/board/`, `/projects/tsumugu-webapplets/`, `/projects/builders-logs-2026/`, `/projects/tsumugu-ed/`, `/projects/wnac/`, and `/projects/wnac/dashboard/` are 200 on `npm run preview`. On `npm run dev` those directory URLs are Astro's 404, and the file is at the same path plus `index.html`. The feature files record that split. Do not patch the route from this skill.
 
 The menu's Settings and Tools, including Random page (`/site/pages.json`), are `features/menu.md`. Side comments Off hides article side notes. That interaction is in `features/wiki-page.md`.
 

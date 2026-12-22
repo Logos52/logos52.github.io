@@ -2,7 +2,7 @@
 
 Tsumugu Story Board is a static landing page for the planning tool. Three maps describe Lanes, Grid, and Wall. Those maps, and a Board row, open the tool. The tool's own view buttons switch among the same three views.
 
-Source: `public/projects/tsumugu-story-board/index.html` (the landing). The tool is `public/projects/tsumugu-story/board/index.html` (view buttons are written by its inline script). The Tsumugu project page links here (`public/projects/tsumugu/index.html`, card `h3` `Tsumugu Story Board`, `href="/projects/tsumugu-story-board/"`). The story page also has a row to this URL.
+Source: `public/projects/tsumugu-story-board/index.html` (the landing). The tool is `public/projects/tsumugu-story/board/index.html` (view buttons are written by its inline script). The Tsumugu project page links here (`public/projects/tsumugu/index.html`, card `h3` `Tsumugu Story Board`, `href="/projects/tsumugu-story-board/"`), and so does the same card on the Projects whiteboard and its row in the list (`src/data/projects-views.html`). The story page also has a row to this URL.
 
 ## Sub-features
 
@@ -12,7 +12,7 @@ Source: `public/projects/tsumugu-story-board/index.html` (the landing). The tool
 
 ## How to get to it (user POV)
 
-From the Tsumugu project page, click the card `Tsumugu Story Board`. Or open http://127.0.0.1:4321/projects/tsumugu-story-board/.
+From Projects or the Tsumugu project page, click the card `Tsumugu Story Board`. Or open http://127.0.0.1:4321/projects/tsumugu-story-board/.
 
 ## Driving it with computerUse
 
