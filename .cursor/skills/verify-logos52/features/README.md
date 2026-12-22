@@ -14,7 +14,8 @@ Visitor surfaces on the published Astro wiki after the NDC rebuild (`71839401`).
 | Tsumugu Story switcher | a Projects card `Tsumugu Story` → `/projects/tsumugu-story/` | [tsumugu-story.md](tsumugu-story.md) |
 | Tsumugu Core reader | a Projects card `Tsumugu Core` → `/projects/tsumugu-core/` | [tsumugu-core.md](tsumugu-core.md) |
 | Menu | `summary[aria-label="Menu"]` on any page | [menu.md](menu.md) |
-| Tsumugu Story Board | the Tsumugu project card, or the story page's board row | [tsumugu-story-board.md](tsumugu-story-board.md) |
+| Tsumugu Story Board | a Projects card, the Tsumugu project card, or the story page's board row | [tsumugu-story-board.md](tsumugu-story-board.md) |
+| Tsumugu Webapplets | a Projects card, or the Tsumugu project card → `/projects/tsumugu-webapplets/` | [tsumugu-webapplets.md](tsumugu-webapplets.md) |
 | Builders' Logs 2026 | a Projects or Home card → `/projects/builders-logs-2026/` | [builders-logs-2026.md](builders-logs-2026.md) |
 | Tsumugu Encoding Dictionary | a Projects or Home card → `/projects/tsumugu-ed/` | [tsumugu-ed.md](tsumugu-ed.md) |
 | WNAC | a Projects or Home card → `/projects/wnac/` | [wnac.md](wnac.md) |
@@ -49,4 +50,4 @@ The home Explainers figure is `src/components/HomeMap.astro` (`svg#hmap`, the do
 - Capture the action and the resulting state.
 - Report an unreachable path with the URL you opened and the precondition that failed.
 - Cleanup removes the server. It leaves the evidence directory in place.
-- `launch.sh` starts `npm run dev`. On that server, `/about/`, `/projects/tsumugu/`, `/projects/tsumugu-story/`, `/projects/tsumugu-core/`, `/projects/tsumugu-story-board/`, `/projects/tsumugu-story/board/`, `/projects/builders-logs-2026/`, `/projects/tsumugu-ed/`, `/projects/wnac/`, and `/projects/wnac/dashboard/` are 404s. The HTML is at `index.html` on the same path. `npm run preview` returns 200 for the directory URLs. The feature files call that a product gap.
+- `launch.sh` starts `npm run dev`. On that server, `/about/`, `/projects/tsumugu/`, `/projects/tsumugu-story/`, `/projects/tsumugu-core/`, `/projects/tsumugu-story-board/`, `/projects/tsumugu-story/board/`, `/projects/tsumugu-webapplets/`, `/projects/builders-logs-2026/`, `/projects/tsumugu-ed/`, `/projects/wnac/`, and `/projects/wnac/dashboard/` are 404s. The HTML is at `index.html` on the same path. `npm run preview` returns 200 for the directory URLs. The feature files call that a product gap.

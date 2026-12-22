@@ -1,0 +1,1174 @@
+<!doctype html>
+<html lang="en" data-page="home">
+<head>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tsumugu Webapplets — Logos52</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%224%206%2040%2040%22%3E%3Cpath%20d%3D%22M24%2025%20L11%2025%20M24%2025%20L31%2038%22%20stroke%3D%22%231a1a1a%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2225%22%20r%3D%226.5%22%20fill%3D%22%231a1a1a%22/%3E%3Ccircle%20cx%3D%2211%22%20cy%3D%2225%22%20r%3D%224%22%20fill%3D%22%231a1a1a%22/%3E%3Ccircle%20cx%3D%2231%22%20cy%3D%2238%22%20r%3D%224%22%20fill%3D%22%231a1a1a%22/%3E%3Ccircle%20cx%3D%2238%22%20cy%3D%2213%22%20r%3D%223.5%22%20fill%3D%22%231a1a1a%22/%3E%3C/svg%3E">
+<script src="/site/settings.js"></script>
+<style>
+
+
+
+
+
+
+
+:root {
+  --bg: #f9f9f9;
+  --ink: #1a1a1a;
+  --surface: #ffffff;
+  --accent: #00c3ff;
+  --link: #0090cc;
+  --line: rgba(26,26,26,0.10);
+  --hair: rgba(26,26,26,0.14);
+  --mute: rgba(26,26,26,0.70);
+  --faded: rgba(26,26,26,0.46);
+  --wash: rgba(0,195,255,0.10);
+  --mark: #e3f7fe;
+  --font: "IBM Plex Sans", system-ui, sans-serif;
+  --neon: "Monaspace Neon", ui-monospace, monospace;
+  --bar-h: 49px;
+  --pad-x: 32px;
+  --page-width: 992px;
+  --inner-width: 928px;
+  --rail-width: 196px;
+  --rail-gap: 144px;
+  --col-gap: 64px;
+  --section-gap: 44px;
+  --measure: 588px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; padding: 0; }
+html {
+  background: var(--bg);
+  color: var(--ink);
+  overflow-wrap: break-word;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+  scroll-padding-top: 68px;
+}
+body {
+  font: 400 14px/20.5px var(--font);
+  color: var(--ink);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+img, svg { max-width: 100%; height: auto; vertical-align: middle; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+#work, #journal, #explainers, #mind, #intro, #note-1, #note-2, #note-3, #ref-1, #ref-2, #ref-3 {
+  scroll-margin-top: 68px;
+}
+
+/* Sticky frosted iA bar, 49px, content edges aligned to the 928px inner page */
+.ia-bar {
+  position: sticky;
+  top: 0;
+  z-index: 80;
+  height: var(--bar-h);
+  background: rgba(249,249,249,0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.ia-bar-inner {
+  max-width: var(--page-width);
+  width: 100%;
+  height: var(--bar-h);
+  margin: 0 auto;
+  padding: 0 var(--pad-x);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.crumb {
+  display: flex;
+  align-items: baseline;
+  min-width: 0;
+  font: 400 14.5px/20px var(--font);
+  color: var(--ink);
+  white-space: nowrap;
+}
+.crumb .brand { font-weight: 700; letter-spacing: -0.02em; color: inherit; }
+.crumb .slash { opacity: 0.35; margin: 0 0.35em; font-weight: 400; }
+.crumb .here { font-weight: 400; color: var(--ink); }
+.crumb a:hover { color: var(--link); }
+
+.bar-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex: none;
+}
+.meta-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font: 400 14.5px/20px var(--font);
+}
+.meta-links a { color: var(--ink); }
+.meta-links a:hover { color: var(--link); }
+
+.menu { position: relative; flex: none; }
+.menu summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin: 0 -4px 0 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: var(--ink);
+}
+.menu summary::-webkit-details-marker,
+.menu summary::marker { display: none; content: none; }
+.menu summary svg {
+  width: 22px; height: 22px;
+  fill: none; stroke: currentColor;
+  stroke-width: 2; stroke-linecap: round;
+}
+.menu[open] summary { color: var(--accent); }
+.menu nav {
+  position: absolute;
+  right: -4px;
+  top: calc(100% + 8px);
+  z-index: 90;
+  width: 291px;
+  padding: 10px 0;
+  background: var(--surface);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.16), 0 0 0 1px rgba(0,0,0,0.08);
+}
+.menu nav a {
+  display: block;
+  position: relative;
+  padding: 7px 18px 7px 20px;
+  font: 700 16px/22px var(--font);
+  color: var(--ink);
+  background: transparent;
+}
+.menu nav a:hover { background: #f2f2f2; }
+.menu nav a.current {
+  background: var(--wash);
+  box-shadow: inset 3px 0 0 var(--accent);
+  color: #0090cc;
+}
+
+.page {
+  max-width: var(--page-width);
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px var(--pad-x) 64px;
+}
+.top-block, .columns, .omit {
+  width: 100%;
+  max-width: var(--inner-width);
+}
+
+.top-block { position: relative; display: flex; flex-direction: column; }
+@media (min-width: 46rem) {
+  .top-block {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--rail-width);
+    column-gap: var(--rail-gap);
+    align-items: start;
+    width: 100%;
+    max-width: var(--inner-width);
+  }
+  .top-block > .intro-col { grid-column: 1; min-width: 0; max-width: none; }
+  .top-block > aside.org { grid-column: 2; width: var(--rail-width); max-width: var(--rail-width); }
+}
+
+.mast {
+  display: flex;
+  flex-flow: wrap;
+  align-items: baseline;
+  margin: 0 0 10px;
+  line-height: 1.05;
+}
+.mast .wordmark,
+.mast .title {
+  font: 700 31px/1.05 var(--font);
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+.mast a { color: inherit; }
+.mast a:hover { color: var(--link); }
+
+/* Home intro: 14.5px / 1.56 across the 588px lead */
+#intro {
+  max-width: var(--measure);
+  font: 400 14.5px/1.56 var(--font);
+  color: var(--ink);
+}
+#intro p { margin: 0 0 0.8em; }
+#intro p:last-child { margin-bottom: 0; }
+
+/* Home jump menu: quiet left rule, muted labels, no cyan dots */
+#page-home aside.org {
+  border-left: 1px solid rgba(26,26,26,0.10);
+  padding-left: 16px;
+  font: 400 13px/18px var(--font);
+  color: var(--ink);
+}
+aside.org h6 {
+  margin: 12px 0 3px;
+  font: 700 10.5px/14px var(--font);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(26,26,26,0.46);
+}
+aside.org h6:first-of-type { margin-top: 0; }
+aside.org ul { list-style: none; margin: 0; }
+aside.org li { margin: 0; }
+aside.org a {
+  font: 400 13px/18px var(--font);
+  color: var(--ink);
+}
+aside.org a:hover { color: var(--link); }
+aside.org p { margin: 0 0 2px; }
+
+
+
+
+
+.columns {
+  display: flex;
+  flex-flow: row wrap;
+  margin-top: 56px;
+  width: 100%;
+  max-width: var(--inner-width);
+}
+@media (min-width: 46rem) {
+  .columns {
+    display: grid;
+    grid-template-columns: 13fr 13fr 28fr;
+    column-gap: var(--col-gap);
+    row-gap: 0;
+    flex-flow: unset;
+    gap: unset;
+    column-gap: var(--col-gap);
+  }
+  .columns > .col-narrow,
+  .columns > .col-wide {
+    flex: none;
+    width: auto;
+    max-width: none;
+    min-width: 0;
+  }
+}
+
+/* Shared header bar so first rows share a baseline */
+.col-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  height: 30px;
+  margin: 0;
+  padding: 0 0 8px;
+  box-sizing: border-box;
+  border-bottom: 1px solid rgba(26,26,26,0.14);
+}
+.columns h1,
+.col-head h1 {
+  margin: 0;
+  font: 700 18px/22px var(--font);
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.col-head .kicker {
+  margin: 0;
+  font: 400 12px/22px var(--font);
+  color: var(--faded);
+  white-space: nowrap;
+  flex: none;
+}
+.col-head .kicker a { color: var(--link); }
+.col-head .kicker a:hover { text-decoration: underline; text-underline-offset: 2px; }
+#mind.col-head, .col-head#mind { margin-top: var(--section-gap); }
+
+.works > a, .pages > a, .journal > a {
+  display: block;
+  margin: 0;
+  padding: 9px 0;
+  color: inherit;
+}
+.works > a + a, .pages > a + a, .journal > a + a {
+  border-top: 1px solid rgba(26,26,26,0.08);
+}
+.works h3, .pages h3, .journal h3 {
+  margin: 0 0 2px;
+  font: 700 14.5px/20px var(--font);
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.works h3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.works h3 .title-text { min-width: 0; }
+.works a:hover h3, .pages a:hover h3, .journal a:hover h3 { color: var(--link); }
+.works p, .pages p, .journal p {
+  margin: 0;
+  font: 400 13px/18px var(--font);
+  color: var(--mute);
+}
+
+.journal time {
+  display: block;
+  font: 400 11px/14px var(--font);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--faded);
+  margin: 0 0 1px;
+}
+.mind p {
+  margin: 0;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(26,26,26,0.08);
+  font: 400 13px/18px var(--font);
+  color: var(--mute);
+}
+.more {
+  margin-top: 8px;
+  font: 400 13px/18px var(--font);
+}
+.more a { color: var(--link); }
+.more a:hover { text-decoration: underline; text-underline-offset: 2px; }
+.omit {
+  margin-top: var(--section-gap);
+  font: 400 13px/18px var(--font);
+  color: var(--faded);
+}
+
+/* --- mock additions --- */
+.mark-bar { width: 15px; height: 15px; margin-right: 6px; vertical-align: -2px; }
+.mast .wordmark { display: inline-flex; align-items: center; gap: 9px; }
+.mark-mast { width: 26px; height: 26px; flex: none; }
+.works > a { display: flex; gap: 10px; align-items: flex-start; }
+.works .thumb { flex: none; width: 40px; height: 40px; border-radius: 6px; margin-top: 1px; }
+.works .work-text { min-width: 0; }
+.weeks { flex: none; align-self: center; }
+.home-map { margin: 10px 0 2px; }
+.home-map svg { display: block; width: 100%; height: auto; border-radius: 3px; }
+#hmap text { font-family: var(--neon); }
+#hmap .t { font-size: 10.5px; fill: #1a1a1a; }
+#hmap .a { font-size: 10.5px; font-style: italic; fill: #0094d0; }
+#hmap .h { font-size: 9px; font-weight: 700; letter-spacing: .08em; fill: #999; }
+#hmap a:hover .t { fill: #0090cc; }
+#hmap a:hover circle { stroke: #0094d0; }
+i.mark { font-style: normal; padding: 0.1em 0.12em; background: var(--mark); color: var(--ink); }
+
+/* IBM Plex Sans variable (100–700), embedded so weight 450 works offline */
+
+
+/* --- iA type scale, optically matched to IBM Plex Sans.
+   Every iA size is multiplied by k = 45/43 so Plex's lowercase stands as tall as iA Sans's;
+   leading is divided by k so the distance between lines stays the same as iA's.
+   Weight 450 and the extra letter and word spacing make up for Plex's thinner strokes and narrower set. --- */
+:root {
+  --t-micro: clamp(12.558px, 12.082px + 0.149vw, 13.605px);
+  --t-small: clamp(15.698px, 15.222px + 0.149vw, 16.744px);
+  --t-body: clamp(17.791px, 16.363px + 0.446vw, 20.930px);
+  --t-section: clamp(23.023px, 21.121px + 0.594vw, 27.209px);
+  --t-title: clamp(29.302px, 26.449px + 0.892vw, 35.581px);
+  --w-text: 450;
+}
+html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+:where(body *) { letter-spacing: 0.034em; word-spacing: 0.064em; }
+#hmap, #hmap * { letter-spacing: 0; word-spacing: 0; }
+:root { --page-width: 1024px; --inner-width: 960px; --col-gap: 40px; }
+@media (min-width: 46rem) { .columns { grid-template-columns: 17fr 15fr 24fr; } }
+body { font: var(--w-text) var(--t-small)/1.4333 var(--font); font-feature-settings: "dlig"; font-variant-ligatures: normal; }
+#intro { font: var(--w-text) clamp(16.744px, 16.1px + 0.2vw, 18.2px)/1.4333 var(--font); }
+.crumb, .meta-links { font-size: var(--t-small); font-weight: var(--w-text); }
+.mast .wordmark, .mast .title { font: 700 var(--t-title)/1.051 var(--font); letter-spacing: -0.015em; word-spacing: 0; }
+#page-home aside.org, aside.org a, aside.org p { font: var(--w-text) var(--t-small)/1.386 var(--font); }
+aside.org h6 { font: 700 var(--t-micro)/1.194 var(--font); }
+.col-head { height: auto; min-height: 30px; }
+.weeks { flex: 0 1 117px; min-width: 96px; width: auto; max-width: 100%; height: auto; align-self: center; }
+#journal .col-head { align-items: center; }
+.columns h1, .col-head h1 { font: 700 var(--t-section)/1.099 var(--font); letter-spacing: 0.01em; }
+.col-head .kicker { font: var(--w-text) var(--t-small)/1.386 var(--font); }
+.works h3, .pages h3, .journal h3 { font: 700 var(--t-small)/1.194 var(--font); letter-spacing: 0.034em; }
+.works p, .pages p, .journal p, .mind p { font: var(--w-text) var(--t-small)/1.338 var(--font); }
+.journal time { font: var(--w-text) var(--t-micro)/1.386 var(--font); }
+.more { font: var(--w-text) var(--t-small)/1.386 var(--font); }
+/* Top of mind: full-width band under the three columns */
+.mind-wide { width: 100%; max-width: var(--inner-width); }
+.mind-wide .mind { display: block; padding-left: 1.2em; }
+.mind-wide .mind p { display: list-item; list-style: disc; border-bottom: 0; padding: 8px 0 0 2px; }
+.mind-wide .mind p::marker { color: var(--faded); }
+/* Menu settings */
+.menu-set { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 8px; padding: 12px 18px 4px 20px; border-top: 1px solid var(--line); font: var(--w-text) var(--t-small)/1.2 var(--font); color: var(--mute); }
+.menu-set .seg { display: flex; gap: 2px; padding: 2px; border-radius: 8px; background: var(--line); }
+.menu-set button { appearance: none; border: 0; border-radius: 6px; padding: 5px 9px; background: transparent; color: var(--ink); font: var(--w-text) var(--t-micro)/1.2 var(--font); letter-spacing: 0.034em; cursor: pointer; }
+.menu-set button[aria-pressed="true"] { background: var(--surface); font-weight: 700; box-shadow: 0 0 0 1px var(--line); }
+
+/* Dark mode */
+html[data-theme="dark"] {
+  --bg: #1f2021; --ink: #ececea; --surface: #2c2d2e; --link: #4cc9f5;
+  --line: rgba(255,255,255,0.12); --hair: rgba(255,255,255,0.18);
+  --mute: rgba(237,237,237,0.74); --faded: rgba(237,237,237,0.56);
+  --wash: rgba(0,195,255,0.16); --mark: rgba(0,195,255,0.24);
+  color-scheme: dark;
+}
+html[data-theme="dark"] .ia-bar { background: rgba(31,32,33,0.88); }
+html[data-theme="dark"] .menu nav { box-shadow: 0 8px 24px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.12); }
+html[data-theme="dark"] .menu nav a:hover { background: rgba(255,255,255,0.08); }
+html[data-theme="dark"] .menu nav a.current { color: var(--link); }
+html[data-theme="dark"] #page-home aside.org { border-left-color: var(--line); }
+html[data-theme="dark"] aside.org h6 { color: var(--faded); }
+html[data-theme="dark"] .col-head { border-bottom-color: var(--hair); }
+html[data-theme="dark"] .works > a + a, html[data-theme="dark"] .pages > a + a, html[data-theme="dark"] .journal > a + a { border-top-color: var(--line); }
+html[data-theme="dark"] .mark-bar, html[data-theme="dark"] .mark-mast { filter: invert(1); }
+html[data-theme="dark"] #hmap { filter: invert(1) hue-rotate(180deg); }
+html[data-theme="dark"] .weeks circle[fill="#d4d4d4"] { fill: #48494b; }
+/* Muted light ground */
+:root { --bg: #f6f6f5; }
+.ia-bar { background: rgba(246,246,245,0.88); }
+
+/* Search in the top bar */
+.bar-search { position: relative; display: flex; align-items: center; flex: 0 1 170px; min-width: 96px; }
+.bar-search svg { position: absolute; left: 9px; width: 14px; height: 14px; fill: none; stroke: var(--faded); stroke-width: 1.6; stroke-linecap: round; pointer-events: none; }
+.bar-search input { width: 100%; height: 30px; padding: 0 26px 0 29px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); font: var(--w-text) var(--t-small)/1 var(--font); letter-spacing: 0.034em; outline: none; -webkit-appearance: none; appearance: none; }
+.bar-search input::placeholder { color: var(--faded); }
+.bar-search input:focus { border-color: var(--link); }
+.bar-search kbd { position: absolute; right: 8px; font: 400 11px/1 var(--neon); color: var(--faded); pointer-events: none; }
+.bar-search input:focus + kbd, .bar-search input:not(:placeholder-shown) + kbd { display: none; }
+[data-search-hide] { display: none !important; }
+#hmap a.node[data-search-dim] { opacity: 0.15; }
+/* Appearance: icons only */
+.menu-set { justify-content: flex-start; }
+.menu-set button { display: flex; align-items: center; justify-content: center; width: 34px; height: 28px; padding: 0; }
+.menu-set button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.menu-set button:not([aria-pressed="true"]) { color: var(--faded); }
+/* Vertical rhythm: more air under the top bar, a little less between intro and columns */
+:root { --space-top: 40px; --space-intro: 52px; }
+.page { padding-top: var(--space-top); }
+.columns { margin-top: var(--space-intro); }
+.works > a, .pages > a, .journal > a { padding: 11px 0; }
+/* --- Index pages (Explainers, Journal, Projects) --- */
+.abstract { margin: 0; max-width: var(--measure); font: var(--w-text) calc(var(--t-small) - 1.5px)/1.5 var(--font); color: rgba(26,26,26,0.62); }
+html[data-theme="dark"] .abstract { color: rgba(236,236,234,0.62); }
+.mast { margin-bottom: 12px; }
+.index-figure { margin: 28px 0 0; }
+.index-figure svg { display: block; width: 100%; height: auto; border-radius: 3px; }
+.index-cols { columns: 3 250px; column-gap: var(--col-gap); margin-top: var(--space-intro); }
+.index-cols section { margin: 0 0 36px; }
+.index-cols .col-head { break-after: avoid; }
+.index-cols .pages > a, .index-cols .journal > a { break-inside: avoid; }
+.heat { display: block; max-width: 100%; height: auto; color: var(--ink); }
+.band-head { margin-top: var(--space-intro); }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 36px 32px; align-items: start; margin-top: 20px; }
+.cards > a { display: block; transition: opacity .15s; }
+.cards > a:hover { opacity: 0.8; }
+.cards img, .cards .tile { display: block; width: 100%; height: auto; border-radius: 3px; }
+.cards .tile { aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; padding: 16px; background: var(--surface); color: var(--ink); font: 700 var(--t-title)/1.05 var(--font); letter-spacing: -0.015em; text-align: center; }
+.cards h3 { margin: 10px 0 2px; font: 700 var(--t-small)/1.194 var(--font); }
+.cards p { margin: 0; font: var(--w-text) var(--t-small)/1.338 var(--font); color: var(--mute); }
+/* Index listings: each section has a full-width head, its rows flow in columns beneath */
+.index-cols { columns: auto; }
+.index-cols .pages, .index-cols .journal { columns: 3 250px; column-gap: var(--col-gap); }
+.index-cols .pages > a, .index-cols .journal > a { border-top: 0; border-bottom: 1px solid var(--line); }
+.index-cols .pages p { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.index-figure svg.heat { width: auto; max-width: 100%; height: 56px; }
+/* --- Index pages, list language: one list in the body (2/3), commentary in the rail (1/3) --- */
+.ix-top, .ix-sec { display: grid; grid-template-columns: minmax(0, 1fr) 260px; column-gap: 44px; align-items: start; }
+.ix-sec { margin-top: 44px; }
+.ix-figure { margin: 28px 0 0; }
+.ix-figure svg { display: block; width: 100%; height: auto; border-radius: 3px; }
+.ix-note { margin-top: 4px; padding-left: 12px; border-left: 1.5px solid var(--hair); font: var(--w-text) var(--t-small)/1.386 var(--font); color: var(--mute); }
+.ix-note b { display: block; margin-bottom: 4px; font: 700 var(--t-micro)/1.2 var(--font); letter-spacing: 0.08em; text-transform: uppercase; color: var(--faded); }
+.ix-sec .pages p { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ix-sec .journal > a { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); column-gap: 16px; align-items: baseline; padding: 7px 0; }
+.ix-sec .journal time { margin: 0; }
+.ix-sec .journal h3 { margin: 0; font-weight: var(--w-text); }
+.heat-s { display: block; width: 117px; height: auto; margin-top: 6px; color: var(--ink); }
+@media (max-width: 45.98rem) { .ix-top, .ix-sec { grid-template-columns: minmax(0, 1fr); } .ix-note { margin-top: 10px; } }
+/* Chinese text uses Traditional letterforms */
+:root { --font: "IBM Plex Sans", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif; }
+/* --- Journal: full body width. Month, synopsis wrapping a small green calendar, then the entries. --- */
+.jm { margin-top: 44px; }
+.mast + .jm { margin-top: 24px; }
+.jm-cal { float: right; width: 62px; height: auto; margin: 18px 0 0 24px; color: var(--ink); }
+.jm-syn { text-wrap: wrap; }
+.jm-syn { margin: 14px 0 0; font: var(--w-text) clamp(16.744px, 15.6px + 0.3vw, 18.8px)/1.4333 var(--font); }
+.jm .journal { clear: both; margin-top: 18px; border-top: 1px solid var(--line); }
+.jm .journal > a { display: grid; grid-template-columns: 4.5em minmax(0, 1fr); column-gap: 16px; align-items: baseline; padding: 7px 0; border-top: 0; border-bottom: 1px solid var(--line); }
+.jm .journal time { margin: 0; text-transform: none; letter-spacing: 0.034em; }
+.jm .journal h3 { margin: 0; font-weight: var(--w-text); }
+/* Journal weeks: each month in four parts (days 1–7, 8–14, 15–21, 22 to the end), each with its own line */
+.jm-weeks { clear: both; padding-top: 6px; }
+.jw { display: grid; grid-template-columns: 2.2em minmax(0, 1fr); column-gap: 8px; align-items: baseline; margin-top: 22px; }
+.jw-n { font: 700 var(--t-small)/1.4 var(--font); color: var(--faded); }
+.jw-syn { margin: 0; font: var(--w-text) var(--t-small)/1.4 var(--font); color: var(--ink); }
+.jw .journal { margin-top: 8px; border-top: 0; }
+.jw .journal > a { padding: 4px 0; border-bottom: 0; grid-template-columns: 4em minmax(0, 1fr); }
+.jw .journal h3 { color: var(--mute); }
+.jw .journal > a:hover h3 { color: var(--link); }
+/* Journal: four week columns under each month's paragraph (days 1–7, 8–14, 15–21, 22 to the end) */
+.jm-weeks { clear: both; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 28px; row-gap: 28px; align-items: start; margin-top: 26px; padding-top: 0; }
+@media (max-width: 45.98rem) { .jm-weeks { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.jm-weeks .jw { display: block; margin-top: 0; padding-top: 10px; border-top: 1px solid var(--hair); }
+.jm-weeks .jw-n { display: block; margin-bottom: 6px; font: 700 var(--t-small)/1.2 var(--font); color: var(--faded); }
+.jw-empty .jw-n { opacity: 0.5; }
+.jm-weeks .jw-syn { font: var(--w-text) var(--t-small)/1.4 var(--font); color: var(--ink); }
+.jw-list { margin-top: 12px; }
+.jw-row { display: block; padding: 6px 0; border-top: 1px solid var(--line); font: var(--w-text) calc(var(--t-small) - 1.5px)/1.35 var(--font); color: var(--mute); }
+.jw-row time { display: block; font: var(--w-text) var(--t-micro)/1.3 var(--font); color: var(--faded); }
+a.jw-row:hover span { color: var(--link); }
+</style>
+<style>
+.jr{display:grid;grid-template-columns:220px minmax(0,1fr);column-gap:44px;align-items:start;margin-top:28px}
+.jr-rail{position:sticky;top:73px;font:var(--w-text) var(--t-small)/1.39 var(--font)}
+.jr-cal{display:none}.jr-cal.on{display:block}
+.jr-cal svg.jm-cal{float:none;display:block;width:117px;height:auto;color:var(--ink);margin:0 0 20px}
+.jr-year{font:700 var(--t-micro)/1.2 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--faded);padding:0 0 8px;border-bottom:1px solid var(--hair);margin-bottom:6px}
+.jr-m{padding:3px 0}
+.jr-mn{color:var(--mute);text-decoration:none}
+.jr-mn:hover{color:var(--link)}
+.jr-m.on .jr-mn{color:var(--ink);font-weight:700}
+.jr-wks{display:none;margin:4px 0 6px;padding-left:12px;border-left:1.5px solid var(--hair)}
+.jr-m.on .jr-wks{display:block}
+.jr-wk{display:block;padding:2px 0;font:var(--w-text) var(--t-micro)/1.5 var(--font);color:var(--faded);text-decoration:none}
+.jr-wk:hover{color:var(--link)}
+.jr-month{display:none}.jr-month.on{display:block}
+.jr-h{margin:0;font:700 clamp(23px,21px + .5vw,27.2px)/1.1 var(--font);letter-spacing:-.015em;padding-bottom:10px;border-bottom:1px solid var(--hair)}
+.jr-month .jm-syn{margin-top:14px}
+.jr-week{margin-top:30px;scroll-margin-top:73px}
+.jr-wh{margin:0 0 8px;font:700 var(--t-small)/1.3 var(--font);color:var(--faded)}
+.jr-syn{margin:0 0 8px;font:var(--w-text) var(--t-small)/1.43 var(--font);color:var(--ink)}
+.jr-row{display:grid;grid-template-columns:1.8em minmax(0,1fr);column-gap:10px;padding:3px 0;font:var(--w-text) calc(var(--t-small) - 1px)/1.4 var(--font);color:var(--mute)}
+.jr-d{font:var(--w-text) var(--t-micro)/1.65 var(--font);color:var(--faded);text-align:right}
+a.jr-row{text-decoration:none}a.jr-row:hover span:last-child{color:var(--link)}.jr-news{margin-top:10px;padding-top:8px;border-top:1px dashed var(--line)}
+.jr-news .jr-row{color:var(--faded)}
+.jr-nl{font:700 var(--t-micro)/1.2 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--faded);margin-bottom:4px}
+.jr-none{margin:0;color:var(--faded)}
+.jr-wk{display:grid;grid-template-columns:2.4em auto;justify-content:start}.jr-wk .jr-wn{color:var(--mute)}.jr-wk:hover .jr-wn,.jr-wk:hover .jr-wd{color:var(--link)}.jr-wh .jr-wn{color:var(--mute)}
+@media (max-width:45.98rem){.jr{grid-template-columns:minmax(0,1fr)}.jr-rail{position:static;margin-bottom:24px}}
+</style>
+<style>
+.jr-views{display:flex;flex-wrap:wrap;column-gap:18px;row-gap:4px;align-items:baseline;margin:0 0 22px}
+.jr-views button{appearance:none;background:none;border:0;padding:2px 0;margin:0;cursor:pointer;font:var(--w-text) var(--t-small)/1.39 var(--font);letter-spacing:.034em;color:var(--mute);border-bottom:1.5px solid transparent}
+.jr-views button:hover{color:var(--link)}
+.jr-views button[aria-pressed="true"]{color:var(--ink);font-weight:700;border-bottom-color:var(--ink)}
+.jr-views .jr-newsbtn{margin-left:auto;border-bottom:0;font-weight:var(--w-text);color:var(--mute)}
+.jr-views .jr-newsbtn::before{content:"";display:inline-block;width:9px;height:9px;margin-right:7px;border:1.25px solid currentColor;border-radius:2px;vertical-align:-1px}
+.jr-views .jr-newsbtn[aria-pressed="true"]{font-weight:var(--w-text);color:var(--ink)}
+.jr-views .jr-newsbtn[aria-pressed="true"]::before{background:currentColor}
+.jr:not([data-view="months"]) .jr-newsbtn{display:none}
+.jr.nonews [data-view="months"] .jr-news{display:none}
+.jv{display:none}.jv.on{display:block}
+.jr-thnav{display:none}
+.jr[data-view="threads"] .jr-thnav{display:block}
+.jr[data-view="threads"] .jr-year,.jr[data-view="threads"] .jr-m,.jr[data-view="threads"] .jr-cals,.jr[data-view="year"] .jr-cals{display:none}
+.jr[data-view="year"] .jr-m.on .jr-wks{display:none}
+.jr[data-view="year"] .jr-m.on .jr-mn{font-weight:var(--w-text);color:var(--mute)}
+.jr-thnav .jr-mn{display:block;padding:3px 0}
+.jr-thnav .jr-mn:first-child{padding-top:0}
+.jt-month{display:none}.jt-month.on{display:block}
+.jt-heads,.jt-cols{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);column-gap:32px}
+.jt-heads{margin-top:14px;font:700 var(--t-micro)/1.2 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--faded)}
+.jt-week{margin-top:22px;padding-top:12px;border-top:1px solid var(--line);scroll-margin-top:73px}
+.jt-news .jr-row{color:var(--faded)}
+.jy-row{display:grid;grid-template-columns:95px minmax(0,1fr);column-gap:28px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.jy-cal{width:95px;height:auto;color:var(--ink)}
+.jy-t b{display:block;font:700 var(--t-small)/1.3 var(--font);margin-bottom:2px}
+.jy-t span{font:var(--w-text) var(--t-small)/1.43 var(--font);color:var(--mute)}
+.jy-row:hover b{color:var(--link)}
+.jl-month{scroll-margin-top:73px}
+.jl-month + .jl-month{margin-top:40px}
+.jl-rows{margin-top:10px}
+.jl-rows .jr-row{grid-template-columns:4.2em minmax(0,1fr)}
+@media (max-width:45.98rem){.jt-heads{display:none}.jt-cols{grid-template-columns:minmax(0,1fr)}.jt-news{margin-top:6px;padding-top:6px;border-top:1px dashed var(--line)}}
+</style>
+<style>
+.jr-src{margin-left:6px;font-size:var(--t-micro);color:var(--faded);white-space:nowrap}
+a.jr-row[target]:hover span:last-child{color:inherit}
+a.jr-row[target]:hover>span:last-child{color:var(--link)}
+@media (max-width:45.98rem){
+.jr-cals,.jr-year,.jr-m .jr-wks,.jr-m.on .jr-wks{display:none}
+.jr-rail{display:flex;flex-wrap:wrap;column-gap:16px;row-gap:2px;padding-bottom:12px;border-bottom:1px solid var(--hair)}
+.jt-news:empty{display:none}
+.jr-thnav{flex-wrap:wrap;column-gap:16px;row-gap:2px}
+.jr[data-view="threads"] .jr-thnav{display:flex}
+.jr-thnav .jr-mn,.jr-thnav .jr-mn:first-child{padding:3px 0}
+}
+</style>
+<style>@media (max-width:45.98rem){.meta-links{display:none}.bar-search{flex:1 1 auto;min-width:0}}</style>
+<style>@media (max-width:45.98rem){.meta-links{display:none}.crumb{flex:none}.bar-right{flex:1 1 0;min-width:0;justify-content:flex-end}.bar-search{flex:1 1 0;min-width:0;max-width:170px}}</style>
+<style>
+.vsw{display:flex;flex-wrap:wrap;column-gap:18px;row-gap:4px;margin:28px 0 22px}
+.vsw button{appearance:none;background:none;border:0;padding:2px 0;cursor:pointer;font:var(--w-text) var(--t-small)/1.39 var(--font);letter-spacing:.034em;color:var(--mute);border-bottom:1.5px solid transparent}
+.vsw button:hover{color:var(--link)}
+.vsw button[aria-pressed="true"]{color:var(--ink);font-weight:700;border-bottom-color:var(--ink)}
+.vw{display:none}.vw.on{display:block}
+.sec-h{margin:34px 0 0;padding-bottom:9px;font:700 clamp(19px,18px + .3vw,22px)/1.15 var(--font);letter-spacing:-.01em}
+.vw > .sec-h:first-child{margin-top:0}
+.rw{display:grid;grid-template-columns:minmax(0,1fr);row-gap:2px;padding:9px 0;border-top:1px solid var(--line);font:var(--w-text) var(--t-small)/1.43 var(--font);letter-spacing:.034em;color:var(--mute);text-decoration:none}
+.rw b{font-weight:700;color:var(--ink)}
+a.rw:hover b{color:var(--link)}
+.rw .d{font-size:var(--t-micro);color:var(--faded);white-space:nowrap}
+.sum{margin:6px 0 0;max-width:640px;font:var(--w-text) 15px/1.5 var(--font);letter-spacing:.034em;color:var(--mute)}
+@media (min-width:46rem){.rw{grid-template-columns:300px minmax(0,1fr);column-gap:28px;align-items:baseline}.rw.r3{grid-template-columns:300px minmax(0,1fr) 5.5em}}
+</style>
+<style>
+.pj-top{display:grid;grid-template-columns:minmax(0,1fr);row-gap:18px}
+.pj-facts{font:var(--w-text) var(--t-small)/1.39 var(--font);letter-spacing:.034em;border-left:1px solid var(--line);padding-left:16px;align-self:start}
+.pj-facts h6{margin:12px 0 2px;font:700 var(--t-micro)/1.2 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--faded)}
+.pj-facts h6:first-child{margin-top:0}.pj-facts p{margin:0}.pj-facts a{color:var(--link);text-decoration:none}
+.pj-lede + .pj-lede{margin-top:14px}
+.pj-lede{margin:12px 0 0;max-width:none;font:var(--w-text) clamp(17.5px,16.9px + .24vw,19.5px)/1.43 var(--font);letter-spacing:.034em}
+.rw a{color:var(--link);text-decoration:none}
+.cast{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:34px 32px}
+@media (min-width:46rem){.cast{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cc img{display:block;width:100%;height:auto;border-radius:8px}
+.cc h3{margin:12px 0 0;font:700 clamp(19px,18px + .3vw,22px)/1.15 var(--font)}.cc h3 small{font:var(--w-text) var(--t-small)/1 var(--font);color:var(--mute);letter-spacing:.034em}
+.cc p{margin:6px 0 0;font:var(--w-text) var(--t-small)/1.43 var(--font);letter-spacing:.034em;color:var(--mute)}
+.cc .role{color:var(--faded)}.cc .say{color:var(--ink);font-weight:700;margin-top:10px}.cc .tr{margin-top:2px;font-size:var(--t-micro)}
+.tlr{grid-template-columns:4.2em minmax(0,1fr) !important;column-gap:14px !important}
+@media (min-width:46rem){.pj-top{grid-template-columns:minmax(0,1fr) 196px;column-gap:48px}}
+</style><style>
+.st-intro{max-width:none}
+.pj-up{display:inline-block;margin-bottom:4px;font:700 var(--t-micro)/1.2 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--faded);text-decoration:none}
+.pj-up:hover{color:var(--link)}
+.st-intro .pj-lede{max-width:none}
+.st-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:34px}
+.st-b{appearance:none;background:none;border:0;padding:0 0 8px;margin:0;cursor:pointer;text-align:left;color:var(--mute);font:var(--w-text) var(--t-micro)/1.3 var(--font);letter-spacing:.034em;border-bottom:2px solid transparent}
+.st-b img{display:block;width:100%;height:auto;border-radius:3px;transition:opacity .15s}
+.st-b:hover img{opacity:.82}
+.st-b span{display:block;margin-top:9px;font:700 var(--t-small)/1.2 var(--font);color:var(--ink)}
+.st-b small{display:block;font-size:var(--t-micro)}
+.st-b[aria-pressed="true"]{border-bottom-color:var(--ink)}
+.vsw{margin-top:30px}
+.st-p{display:none}.st-p.on{display:block}
+.st-p h2{margin:0;font:700 clamp(21px,20px + .4vw,25px)/1.15 var(--font)}
+.st-p h2 small{font:var(--w-text) var(--t-small)/1 var(--font);letter-spacing:.034em;color:var(--mute)}
+.st-p h2 em{font:var(--w-text) var(--t-small)/1 var(--font);font-style:normal;letter-spacing:.034em;color:var(--faded);margin-left:6px}
+.st-d{margin:10px 0 0;font:var(--w-text) clamp(16.7px,15.6px + .3vw,18.8px)/1.43 var(--font);letter-spacing:.034em}
+.st-say{margin:14px 0 0;font:700 var(--t-small)/1.4 var(--font)}
+.st-tr{margin:2px 0 0;font:var(--w-text) var(--t-micro)/1.4 var(--font);letter-spacing:.034em;color:var(--mute)}
+.st-profs{min-height:8em}
+.st-sup{display:grid;grid-template-columns:minmax(0,1fr);gap:22px 32px;margin-top:6px}
+.st-s{display:grid;grid-template-columns:88px minmax(0,1fr);column-gap:16px;align-items:start;padding-top:14px;border-top:1px solid var(--line)}
+.st-s img{display:block;width:88px;height:88px;border-radius:3px}
+.st-s h3{margin:0;font:700 var(--t-small)/1.25 var(--font)}
+.st-s h3 small{font:var(--w-text) var(--t-micro)/1 var(--font);letter-spacing:.034em;color:var(--mute)}
+.st-s p{margin:4px 0 0;font:var(--w-text) var(--t-small)/1.43 var(--font);letter-spacing:.034em;color:var(--mute)}
+.st-s .role{margin-top:2px;color:var(--faded)}
+.st-say2{color:var(--ink) !important;font-weight:700 !important}
+.st-say2 span{font-weight:var(--w-text);font-size:var(--t-micro);color:var(--mute)}
+@media (min-width:46rem){.st-sup{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:45.98rem){.st-row{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<style>
+.st-voice{display:flex;align-items:center;gap:14px;margin-top:16px}
+.st-voice .st-say,.st-voice .st-tr{margin-top:0}
+.st-vt{min-width:0}
+.vp{flex:none;appearance:none;width:38px;height:38px;border-radius:50%;border:0;background:var(--ink);color:var(--bg,#f6f6f5);cursor:pointer;display:grid;place-items:center;padding:0}
+.vp svg{width:13px;height:13px;fill:currentColor}
+.vp .vp-stop{display:none}.vp.playing .vp-play{display:none}.vp.playing .vp-stop{display:block}
+.vp:hover{opacity:.82}
+.vw-bars{flex:none;width:224px;height:24px;color:var(--ink)}
+.vw-bars rect{fill:currentColor;opacity:.28}
+.vw-bars rect.on{opacity:1}
+@media (max-width:45.98rem){.st-voice{flex-wrap:wrap}.vw-bars{width:180px}}
+</style>
+<style>
+html[data-theme="dark"] .st-b,html[data-theme="dark"] .st-p{--cc:var(--ccd)}
+.st-b{border-bottom-width:3px}
+.st-b[aria-pressed="true"]{border-bottom-color:var(--cc)}
+.st-p .vp{background:var(--cc);color:#1a1a1a}
+.st-p .vw-bars rect.on{fill:var(--cc)}
+.st-p h2 em{position:relative;padding-left:14px}
+.st-p h2 em::before{content:"";position:absolute;left:0;top:.28em;width:8px;height:8px;border-radius:50%;background:var(--cc)}
+</style>
+<style>
+.vw-wave{position:relative;flex:none;width:224px;height:38px;display:flex;align-items:center;cursor:pointer;touch-action:none;user-select:none}
+.vw-wave .vw-bars{width:100%;pointer-events:none}
+.vw-region{display:none;position:absolute;top:0;bottom:0;background:var(--cc);opacity:.2;border-radius:3px;pointer-events:none}
+@media (max-width:45.98rem){.vw-wave{width:180px}}
+</style>
+<style>
+.st-profs{min-height:0;margin-top:0}
+.st-p.on{margin-top:22px}
+.st-p{padding:24px;border-radius:6px;background:color-mix(in srgb,var(--cc) 10%,transparent)}
+.st-p.on{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;align-items:start}
+.sx-img{display:block;width:100%;max-width:300px;height:auto;border-radius:3px}
+.st-p h2{font-size:clamp(25px,23px + .6vw,31px)}
+.sx-role{position:relative;margin:6px 0 0;padding-left:15px;font:var(--w-text) var(--t-small)/1.3 var(--font);letter-spacing:.034em;color:var(--mute)}
+.sx-role::before{content:"";position:absolute;left:0;top:.36em;width:9px;height:9px;border-radius:50%;background:var(--cc)}
+.st-p .st-d{margin-top:16px}
+.st-p .st-voice{margin-top:22px}
+.sx-h{margin-top:48px}
+.st-more{margin-top:40px}
+.sx-craft{display:grid;grid-template-columns:minmax(0,1fr);column-gap:32px}
+.sx-craft .rw{grid-template-columns:minmax(0,1fr)}
+@media (min-width:46rem){.st-p.on{grid-template-columns:300px minmax(0,1fr);gap:32px}.sx-craft{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<style>
+/* Tsumugu Core project page: the reader demo, the foundation figure.
+   Colours, type sizes and the wave/play-button base styles come from the site stylesheet. */
+.cr [lang="zh-Hant"],.cr-pop [lang="zh-Hant"]{font-family:"PingFang TC","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",var(--font)}
+.cr{position:relative;margin-top:34px;border-top:1px solid var(--hair)}
+.cr-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;padding:14px 0 12px}
+.cr-ttl{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;min-width:0}
+.cr-ttl b{font:700 var(--t-small)/1.3 var(--font)}
+.cr-ttl span{font:var(--w-text) var(--t-micro)/1.3 var(--font);letter-spacing:.034em;color:var(--mute)}
+.cr-lv{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.cr-lbl{font:700 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.cr-seg{display:inline-flex;border:1px solid var(--hair);border-radius:7px;overflow:hidden}
+.cr-seg button{appearance:none;border:0;border-left:1px solid var(--hair);background:none;padding:6px 10px;font:700 12px/1 var(--font);letter-spacing:.02em;color:var(--mute);cursor:pointer}
+.cr-seg button:first-child{border-left:0}
+.cr-seg button:hover{color:var(--ink)}
+.cr-seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.cr-meter{position:relative;width:168px;height:26px;flex:none}
+.cr-meter i{position:absolute;left:0;right:0;top:6px;height:4px;border-radius:2px;background:var(--line)}
+.cr-meter em{position:absolute;top:3px;height:10px;border-radius:2px;background:rgba(0,195,255,.24);left:80%;width:15%}
+.cr-meter u{position:absolute;top:1px;width:2px;height:14px;margin-left:-1px;border-radius:1px;background:var(--ink);transition:left .25s ease}
+.cr-meter s{position:absolute;top:16px;font:400 9.5px/1 var(--neon);color:var(--mute);text-decoration:none;transform:translateX(-50%)}
+.cr-out{font:var(--w-text) var(--t-micro)/1.2 var(--font);letter-spacing:.034em;color:var(--mute);white-space:nowrap;min-width:10.5em}
+.cr-out b{font-weight:700;color:var(--ink)}
+
+.cr-row{display:grid;grid-template-columns:52px minmax(0,1fr) auto;column-gap:16px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+.cr-who{display:flex;align-items:center;gap:6px;padding-top:7px;font:700 13px/1.2 var(--font)}
+.cr-who i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--cc)}
+.cr-zh{font:400 20px/1.7 var(--font);letter-spacing:.02em;color:var(--ink)}
+.cr-zh .w{appearance:none;border:0;margin:0;padding:1px 0;background:none;font:inherit;letter-spacing:inherit;color:inherit;line-height:1.3;white-space:nowrap;border-radius:4px;cursor:pointer;vertical-align:baseline}
+.cr-zh .w:hover{background:var(--line)}
+.cr-zh .w.new{background:rgba(0,195,255,.17);box-shadow:inset 0 -1.5px 0 rgba(0,144,204,.5)}
+.cr-zh .w.new:hover{background:rgba(0,195,255,.28)}
+.cr-zh .w.sel{box-shadow:0 0 0 1.5px var(--ink)}
+.cr-zh .dl{color:var(--mute);font-size:15px}
+.cr-en{margin:1px 0 3px;font:var(--w-text) var(--t-micro)/1.45 var(--font);letter-spacing:.034em;color:var(--mute)}
+.cr-en[hidden]{display:none}
+
+.cr-ctl{display:flex;align-items:center;gap:8px;padding-top:2px}
+.cr-ctl .vp{width:30px;height:30px;background:var(--cc);color:#1a1a1a}
+.cr-ctl .vp svg{width:11px;height:11px}
+.cr-ctl .vw-wave{appearance:none;border:0;padding:0;background:none;font:inherit;color:inherit;width:190px;height:30px;border-radius:4px}
+.cr-ctl .vw-bars{width:100%;height:24px}
+.cr-ctl .vw-bars rect.on{fill:var(--cc);opacity:1}
+.cr-ctl .vw-wave.dead{opacity:.45;cursor:default}
+.cr-b{appearance:none;min-width:30px;height:26px;padding:0 7px;border:1px solid var(--hair);border-radius:6px;background:none;font:700 11.5px/1 var(--font);color:var(--mute);cursor:pointer;display:inline-grid;place-items:center}
+.cr-b:hover{color:var(--ink);border-color:var(--mute)}
+.cr-b svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.cr-b[aria-pressed="true"],.cr-b[aria-expanded="true"],.cr-b.on{border-color:var(--ink);color:var(--ink);background:var(--wash)}
+.cr-b[lang]{font-weight:500;font-size:13px}
+.cr-spd{min-width:38px}
+.cr :is(button,a):focus-visible,.cr-pop :is(button,a):focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.cr-pop:focus{outline:none}
+
+.sb-cap{margin:6px 0 14px;font:var(--w-text) var(--t-micro)/1.45 var(--font);letter-spacing:.034em;color:var(--mute)}
+.cr-cap{margin:0;padding-top:10px;border-top:1px solid var(--line)}
+
+.cr-pop{position:absolute;z-index:5;width:286px;max-width:calc(100% - 4px);padding:13px 15px 12px;border:1px solid var(--hair);border-radius:10px;background:var(--surface);box-shadow:0 10px 30px rgba(20,22,28,.14);font:var(--w-text) 13px/1.55 var(--font);letter-spacing:.02em;color:var(--ink)}
+.cr-pop[hidden]{display:none}
+.cr-pop button{appearance:none;border:0;background:none;font:inherit;color:inherit;cursor:pointer;padding:0}
+.cr-pop .x{position:absolute;top:5px;right:6px;width:26px;height:26px;border-radius:6px;font-size:12px;color:var(--mute)}
+.cr-pop .x:hover,.cr-pop .back:hover{color:var(--ink);background:var(--line)}
+.cr-pop .nav{display:flex;align-items:center;gap:5px;margin:-4px 0 2px -6px;font-size:12.5px;color:var(--mute)}
+.cr-pop .back{width:24px;height:24px;border-radius:6px;font-size:17px;line-height:1;color:var(--mute)}
+.cr-pop .g{font-size:32px;line-height:1.15;font-weight:500;padding-right:22px}
+.cr-pop .rd{margin-top:2px;color:var(--mute)}
+.cr-pop .gl{margin-top:6px}
+.cr-pop .chars{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px}
+.cr-pop .ch{display:flex;flex-direction:column;align-items:center;min-width:40px;padding:4px 7px 3px;border:1px solid var(--hair);border-radius:8px}
+.cr-pop .ch:hover{border-color:var(--ink)}
+.cr-pop .ch b{font-size:19px;font-weight:400;line-height:1.15}
+.cr-pop .ch i{font-style:normal;font-size:10.5px;line-height:1.2;color:var(--mute)}
+.cr-pop .sect{margin-top:11px;padding-top:9px;border-top:1px solid var(--line);color:var(--mute);line-height:1.6}
+.cr-pop .sect b{color:var(--ink);font-weight:500}
+.cr-pop .lbl{margin-right:6px;font-size:11.5px;color:var(--mute)}
+.cr-pop .acts{margin-top:11px;padding-top:9px;border-top:1px solid var(--line);font-size:12.5px}
+.cr-pop .acts a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--faded);text-underline-offset:3px}
+.cr-pop .acts a:hover{text-decoration-color:var(--ink)}
+
+.cf{display:grid;grid-template-columns:minmax(0,620px) minmax(0,1fr);column-gap:36px;align-items:start;border-top:1px solid var(--line);padding-top:16px}
+.cf-fig{min-width:0;overflow-x:auto}
+.cf svg{display:block;width:100%;height:auto}
+.cf .sb-cap{margin:2px 0 0;padding-left:12px;border-left:1.5px solid var(--hair);font-size:var(--t-small);line-height:1.4}
+.cf .t{font-family:var(--neon);font-size:13px;fill:#1a1a1a;letter-spacing:0;word-spacing:0}
+.cf .f{font-family:var(--neon);font-size:10.5px;fill:rgba(26,26,26,.74);letter-spacing:0;word-spacing:0}
+
+html[data-theme="dark"] .cr-row{--cc:var(--ccd)}
+html[data-theme="dark"] .cr-zh .w.new{background:rgba(0,195,255,.26);box-shadow:inset 0 -1.5px 0 rgba(76,201,245,.7)}
+html[data-theme="dark"] .cr-pop{box-shadow:0 10px 30px rgba(0,0,0,.5)}
+html[data-theme="dark"] .cf svg.diagram{filter:invert(1) hue-rotate(180deg)}
+
+@media (max-width:45.98rem){
+  .cr-row{grid-template-columns:minmax(0,1fr);row-gap:4px}
+  .cr-who{padding-top:0;min-height:0}
+  .cr-who:empty{display:none}
+  .cr-ctl{flex-wrap:wrap}
+  .cr-ctl .vw-wave{flex:1 1 120px;width:auto}
+  .cr-meter{width:132px}
+  .cf{grid-template-columns:minmax(0,1fr);row-gap:12px}
+  .cf svg{min-width:540px}
+}
+@media (prefers-reduced-motion:reduce){.cr-meter u{transition:none}}
+</style>
+<style>
+/* ---- menu: About, Settings, Tools ---- */
+.menu nav{width:min(318px,calc(100vw - 20px));max-height:calc(100vh - var(--bar-h) - 20px);overflow:auto;padding:4px 0 8px}
+.mx-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.mx-nav{display:none;padding:6px 0;border-bottom:1px solid var(--line)}
+@media (max-width:45.98rem){.mx-nav{display:block}}
+.mx-g{padding:11px 20px 8px;border-top:1px solid var(--line)}
+.mx-g:first-child,.mx-nav+.mx-g{border-top:0}
+.mx-h{margin:0 0 5px;font:700 10.5px/14px var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.mx-out{margin:0;display:flex;flex-wrap:wrap;gap:2px 18px}
+.menu nav .mx a.mx-o{display:inline-flex;align-items:center;gap:4px;padding:4px 0;font:var(--w-text) 15.5px/1.4 var(--font);color:var(--ink);background:none;text-decoration:underline;text-decoration-color:var(--hair);text-underline-offset:3px}
+.mx-ext{width:10px;height:10px;flex:none;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;opacity:.75}
+.mx-row{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:36px}
+.mx-l{font:var(--w-text) 15.5px/1.2 var(--font);color:var(--ink)}
+.mx .seg{display:flex;gap:2px;padding:2px;border-radius:8px;background:var(--line)}
+.mx .seg button{appearance:none;display:flex;align-items:center;justify-content:center;min-width:34px;height:28px;padding:0 9px;border:0;border-radius:6px;background:transparent;color:var(--mute);font:var(--w-text) 13px/1 var(--font);letter-spacing:.02em;cursor:pointer}
+.mx .seg button svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.mx .seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);font-weight:700;box-shadow:0 0 0 1px var(--hair)}
+.mx-A{font-weight:700;line-height:1}.mx-A.s{font-size:11px}.mx-A.m{font-size:13.5px}.mx-A.l{font-size:16.5px}
+.menu nav .mx .mx-a,.mx-d>summary{display:flex;align-items:center;gap:5px;width:100%;margin:0;padding:6px 0;border:0;background:none;text-align:left;font:var(--w-text) 15.5px/1.35 var(--font);color:var(--ink);cursor:pointer;list-style:none}
+.menu .mx-d>summary,.menu[open] .mx-d>summary{height:auto;justify-content:flex-start;color:var(--ink)}
+.mx-d>summary::-webkit-details-marker,.mx-d>summary::marker{display:none;content:none}
+.mx-d>summary::after{content:"";margin-left:auto;width:6px;height:6px;border-right:1.4px solid currentColor;border-bottom:1.4px solid currentColor;transform:rotate(-45deg);opacity:.6}
+.mx-d[open]>summary::after{transform:rotate(45deg)}
+.menu nav .mx .mx-a:hover,.mx-d>summary:hover,.menu nav .mx a.mx-o:hover,.menu nav .mx .mx-list a:hover{background:none;text-decoration:underline;text-underline-offset:3px}
+.mx button.mx-a[aria-pressed="true"]{font-weight:700}
+.mx-n{font:var(--w-text) 12.5px/1 var(--font);color:var(--mute)}
+.mx-list{list-style:none;margin:0 0 4px;padding:0 0 0 12px;border-left:1.5px solid var(--hair)}
+.mx-list li{display:flex;align-items:baseline;gap:8px}
+.menu nav .mx .mx-list a{flex:1;min-width:0;padding:3px 0;font:var(--w-text) 14px/1.35 var(--font);color:var(--ink);background:none}
+.mx-list button{appearance:none;flex:none;border:0;background:none;padding:2px 4px;font:var(--w-text) 12.5px/1 var(--font);color:var(--mute);cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.mx-keys{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:0 0 4px;padding:0 0 0 12px;border-left:1.5px solid var(--hair);font:var(--w-text) 14px/1.35 var(--font);color:var(--ink)}
+.mx-keys dt,.mx-keys dd{margin:0}
+.mx-keys kbd{display:inline-block;min-width:22px;padding:1px 5px;border:1px solid var(--hair);border-radius:4px;font:var(--w-text) 12px/1.4 var(--neon);text-align:center}
+.mx button:focus-visible,.mx a:focus-visible,.mx summary:focus-visible{outline:2px solid var(--link);outline-offset:2px;border-radius:4px}
+/* the bar and the menu keep their own sizes whatever the text size */
+.ia-bar{--t-small:clamp(15.698px, 15.222px + 0.149vw, 16.744px);--t-micro:clamp(12.558px, 12.082px + 0.149vw, 13.605px)}
+/* ---- Text size: the text of the body only (owner, 29 Nov). On an article that is the text column and what hangs on it;
+   on other pages it is the opening paragraphs, further down. Lists, cards and rails keep their sizes. ---- */
+html[data-text="s"] #page-article{--t-article:calc(clamp(16.744px, 15.6px + 0.3vw, 18.8px)*.92);--t-body:calc(clamp(17.791px, 16.363px + 0.446vw, 20.930px)*.92);--t-small:calc(clamp(15.698px, 15.222px + 0.149vw, 16.744px)*.94);--t-micro:calc(clamp(12.558px, 12.082px + 0.149vw, 13.605px)*.96)}
+html[data-text="l"] #page-article{--t-article:calc(clamp(16.744px, 15.6px + 0.3vw, 18.8px)*1.14);--t-body:calc(clamp(17.791px, 16.363px + 0.446vw, 20.930px)*1.14);--t-small:calc(clamp(15.698px, 15.222px + 0.149vw, 16.744px)*1.1);--t-micro:calc(clamp(12.558px, 12.082px + 0.149vw, 13.605px)*1.08);--t-section:calc(clamp(23.023px, 21.121px + 0.594vw, 27.209px)*1.06)}
+html[data-text="s"] .essay-body h2{font-size:calc(clamp(21px,20px + .4vw,25px)*.95)}
+html[data-text="l"] .essay-body h2{font-size:calc(clamp(21px,20px + .4vw,25px)*1.08)}
+/* the opening paragraphs on Home, Explainers and the project pages: body text that sets its own size */
+html[data-text="s"] #intro,html[data-text="s"] .pj-lede{font-size:calc(clamp(17.5px, 16.9px + 0.24vw, 19.5px)*.92)}
+html[data-text="l"] #intro,html[data-text="l"] .pj-lede{font-size:calc(clamp(17.5px, 16.9px + 0.24vw, 19.5px)*1.14)}
+html[data-text="s"] .ex-intro{font-size:calc(clamp(16.744px, 15.6px + 0.3vw, 18.8px)*.92)}
+html[data-text="l"] .ex-intro{font-size:calc(clamp(16.744px, 15.6px + 0.3vw, 18.8px)*1.14)}
+/* ---- Side comments off: the numbered comments go, with the highlight each one hangs on; other highlights stay ---- */
+html[data-notes="off"] aside.note,html[data-notes="off"] a.sidenote-ref{display:none}
+html[data-notes="off"] i.mark:has(+ a.sidenote-ref){background:none;padding:0}
+/* ...and the page runs the full width: no side column. The page facts become one line under the summary and
+   each figure caption sits under its figure, the way both already do on a phone. Pages with a side column only. */
+@media (min-width:46rem){
+html[data-notes="off"] #page-article{--measure:var(--inner-width)}
+html[data-notes="off"] #page-article .top-block{display:flex;flex-direction:column;align-items:stretch}
+html[data-notes="off"] #page-article .top-block>.intro-col{display:contents}
+html[data-notes="off"] #page-article .intro-col>.mast{order:0}
+html[data-notes="off"] #page-article .intro-col>.abstract{order:1;margin-bottom:8px}
+html[data-notes="off"] #page-article .top-block>aside.org{order:2;width:auto;max-width:none;margin:0 0 18px}
+html[data-notes="off"] #page-article .intro-col>.essay-body{order:3}
+html[data-notes="off"] #page-article #article-facts{display:block;padding-bottom:0;border-bottom:0;font:var(--w-text) var(--t-micro)/1.4 var(--font);color:var(--mute)}
+html[data-notes="off"] #page-article #article-facts .mark-rail,html[data-notes="off"] #page-article #article-facts h6{display:none}
+html[data-notes="off"] #page-article #article-facts p{display:inline;margin:0;font:inherit;color:inherit}
+html[data-notes="off"] #page-article #article-facts p:last-of-type::before{content:" · Updated "}
+html[data-notes="off"] #page-article .essay-body figcaption{position:static;width:auto;left:auto;margin:8px 0 0}
+html[data-notes="off"] #page-article .essay-body figure.opener{padding-top:0 !important;background:none}
+html[data-notes="off"] #page-article .essay-body figure.wide{margin-right:0}
+/* a screenshot's numbered dots are placed as a share of the picture's box, so the caption under it must not count */
+html[data-notes="off"] #page-article .essay-body figure.shot{display:grid;grid-template-columns:minmax(0,1fr)}
+html[data-notes="off"] #page-article .essay-body figure.shot>img,html[data-notes="off"] #page-article .essay-body figure.shot>.callout{grid-area:1/1/2/2}
+html[data-notes="off"] #page-article .essay-body figure.shot>figcaption{grid-area:2/1/3/2}
+html[data-notes="off"] #page-article .essay-body figure.shot.dark{padding:0}
+html[data-notes="off"] #page-article .essay-body figure.shot.dark>img{margin:16px;width:calc(100% - 32px)}
+html[data-notes="off"] #page-article .essay-body figure.shot.dark>figcaption{margin:-8px 16px 16px}
+}
+/* ---- Stronger contrast ---- */
+html[data-contrast="more"]{--link:#006a9c;--mute:rgba(26,26,26,.86);--faded:rgba(26,26,26,.72);--line:rgba(26,26,26,.2);--hair:rgba(26,26,26,.34)}
+html[data-contrast="more"][data-theme="dark"]{--link:#7fd8f8;--mute:rgba(237,237,237,.9);--faded:rgba(237,237,237,.76);--line:rgba(255,255,255,.24);--hair:rgba(255,255,255,.38)}
+html[data-contrast="more"] aside.note,html[data-contrast="more"] .essay-body figcaption,html[data-contrast="more"] .abstract{color:var(--mute)}
+html[data-contrast="more"] aside.org h6{color:var(--faded)}
+html[data-contrast="more"] .essay-body a.wl{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+html[data-contrast="more"] .menu nav a.current{color:var(--link)}
+html[data-contrast="more"] svg.diagram .a{fill:#006a9c !important}
+html[data-contrast="more"] svg.diagram .e{fill:#4f4f4f !important}
+</style>
+<style>
+/* ---- Tsumugu Webapplets page: the running applets, the plan as practice cells, the build ---- */
+.sbp-sum{margin:2px 0 0;font:var(--w-text) var(--t-small)/1.43 var(--font);letter-spacing:.034em;color:var(--mute)}
+.tw-now,.tw-plan,.tw-key{--grid:#5e9c76}
+html[data-theme="dark"] .tw-now,html[data-theme="dark"] .tw-plan,html[data-theme="dark"] .tw-key{--grid:#4d8a66}
+.tw-try{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.tw-pb{appearance:none;border:1px solid var(--hair);border-radius:7px;background:var(--surface);padding:6px 11px;font:var(--w-text) var(--t-micro)/1.2 var(--font);letter-spacing:.034em;color:var(--ink);cursor:pointer}
+.tw-pb:hover{border-color:var(--mute)}
+.tw-pb[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.tw-pb:focus-visible,.tw-out a:focus-visible,.tw-code:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.tw-panel[hidden]{display:none}
+.tw-stage{position:relative;height:var(--h);border-radius:10px;overflow:hidden;background:#f4f6f8;box-shadow:0 0 0 1px var(--hair);isolation:isolate}
+.tw-poster{appearance:none;position:absolute;inset:0;display:block;width:100%;height:100%;margin:0;padding:0;border:0;background:none;color:inherit;cursor:pointer;text-decoration:none}
+.tw-poster img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0;transition:opacity .15s}
+.tw-d,html[data-theme="dark"] .tw-l{display:none}
+html[data-theme="dark"] .tw-d{display:contents}
+.tw-poster:hover img{opacity:.86}
+.tw-poster:focus-visible{outline:3px solid var(--link);outline-offset:-3px;border-radius:10px}
+.tw-run{position:absolute;top:10px;right:10px;padding:10px 16px;border-radius:999px;background:#1a1a1a;color:#fff;font:700 var(--t-small)/1.1 var(--font);letter-spacing:.034em}
+html[data-theme="dark"] .tw-run{background:#fff;color:#1a1a1a}
+.tw-poster:hover .tw-run,html[data-theme="dark"] .tw-poster:hover .tw-run{background:#006a9c;color:#fff}
+.tw-poster[aria-busy="true"]{cursor:progress}
+.tw-stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0;opacity:0;pointer-events:none}
+.tw-stage.on iframe{opacity:1;pointer-events:auto}
+.tw-out{margin:2px 0 0;padding-left:12px;border-left:1.5px solid var(--hair);font:var(--w-text) var(--t-small)/1.45 var(--font);letter-spacing:.034em;color:var(--mute)}
+.tw-out b{display:block;color:var(--ink);font-weight:700}
+.tw-out p{margin:0}
+.tw-out .k{margin-top:16px}
+.tw-out .s{margin:4px 0 16px;font-size:var(--t-micro)}
+.tw-out a{color:var(--link);text-decoration:none}
+.tw-out a:hover{text-decoration:underline;text-underline-offset:3px}
+.tw-plan{margin-top:14px;border-bottom:1px solid var(--line)}
+.tw-group{border-top:1px solid var(--line)}
+.tw-group summary{display:block;padding:10px 0 14px;cursor:pointer;list-style:none}
+.tw-group summary::-webkit-details-marker{display:none}
+.tw-group summary:focus-visible{outline:2px solid var(--link);outline-offset:2px;border-radius:3px}
+.tw-sum{display:grid;grid-template-columns:minmax(0,1fr) auto 10px;column-gap:12px;align-items:baseline}
+.tw-sum b{font:700 var(--t-small)/1.3 var(--font);letter-spacing:.034em;color:var(--ink)}
+.tw-sum i{font:var(--w-text) var(--t-micro)/1.3 var(--font);font-style:normal;letter-spacing:.034em;color:var(--mute);font-variant-numeric:tabular-nums}
+.tw-sum::after{content:"";align-self:center;width:6px;height:6px;border-right:1.5px solid var(--mute);border-bottom:1.5px solid var(--mute);transform:translateY(-2px) rotate(45deg)}
+.tw-group[open] .tw-sum::after{transform:translateY(1px) rotate(225deg)}
+.tw-group summary:hover b{color:var(--link)}
+.tw-marks{display:grid;grid-template-columns:repeat(auto-fill,32px);margin-top:9px;padding:0 1px 1px 0}
+.tw-marks span,.tw-key i,.tw-group .mk{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:33px;height:33px;border:1px solid var(--grid);background:var(--surface);color:var(--ink);font:400 19px/1 var(--font);letter-spacing:0;word-spacing:0}
+.tw-marks span{margin:0 -1px -1px 0}
+.tw-marks span:hover{background:var(--mark)}
+.tw-marks .p,.tw-key .p{color:var(--mute);background:transparent}
+.tw-marks .on,.tw-key .on,.tw-group .mk.on{background:var(--accent);color:#083044}
+.tw-key{display:flex;flex-wrap:wrap;gap:8px 24px;margin:12px 0 0;font:var(--w-text) var(--t-micro)/1.35 var(--font);letter-spacing:.034em;color:var(--mute)}
+.tw-key span{display:inline-flex;align-items:center;gap:8px}
+.tw-key i{flex:none;width:24px;height:24px;font-size:14px;font-style:normal}
+.tw-note{margin:8px 0 0}
+.tw-group ol{list-style:none;margin:0;padding:0 0 18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+.tw-group li{display:grid;grid-template-columns:33px minmax(0,1fr);column-gap:12px;align-items:start;padding:10px 0 11px;border-top:1px solid var(--line);scroll-margin:80px}
+.tw-group li b,.tw-group li a{display:block;font:700 var(--t-small)/1.3 var(--font);letter-spacing:.034em;color:var(--ink);text-decoration:none}
+.tw-group li a{color:var(--link)}
+.tw-group li p{margin:2px 0 0;font:var(--w-text) var(--t-micro)/1.45 var(--font);letter-spacing:.034em;color:var(--ink)}
+.tw-group li .y{margin-top:3px;color:var(--mute)}
+.tw-group li .y i{font-style:normal;font-weight:700}
+.tw-group li .y i::after{content:":"}
+.tw-group li.hit{background:var(--wash);box-shadow:-8px 0 0 var(--wash),8px 0 0 var(--wash)}
+.tw-fig{margin-top:14px}
+.tw-checks{margin-top:18px}
+.tw-h3{margin:30px 0 9px;font:700 var(--t-small)/1.3 var(--font);letter-spacing:.034em;color:var(--ink)}
+.tw-code{margin:14px 0 0;padding:14px 16px;overflow-x:auto;border-radius:6px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line);font:400 12.25px/1.55 var(--neon);letter-spacing:0;word-spacing:0;color:var(--ink);white-space:pre;tab-size:2}
+.tw-code code{font:inherit;letter-spacing:0}
+.tw-cap{margin-top:10px;max-width:760px}
+.mt-svg text{font-family:var(--neon)}
+.mt-svg,.mt-svg *{letter-spacing:0;word-spacing:0}
+.mt-svg .t{font-size:13px;fill:#1a1a1a}.mt-svg .s{font-size:11.5px;fill:#5c5c5c}.mt-svg .h{font-size:10.5px;fill:#5c5c5c;letter-spacing:.06em}
+.mt-svg .n{font-size:11px;fill:#006fa6}.mt-svg .m{font-size:9.5px;fill:#5c5c5c}
+html[data-theme="dark"] .mt-svg{filter:invert(1) hue-rotate(180deg)}
+@media (max-width:62rem){.cf.tw-panel,.cf.tw-fig{grid-template-columns:minmax(0,620px);row-gap:14px}}
+@media (max-width:45.98rem){
+.tw-stage{height:auto;max-width:400px}
+.tw-stage.on{height:var(--hp)}
+.tw-poster{position:relative;height:auto}
+.tw-poster img{height:auto}
+.cf.tw-panel{border-top:0;padding-top:0}
+.tw-group ol{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){.tw-poster img{transition:none}}
+</style></head>
+<body>
+
+<header class="ia-bar">
+  <div class="ia-bar-inner">
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a class="brand" href="/"><svg class="mark-bar" xmlns="http://www.w3.org/2000/svg" viewBox="4 6 40 40" aria-hidden="true"><path d="M24 25 L11 25 M24 25 L31 38" stroke="#1a1a1a" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="25" r="6.5" fill="#1a1a1a"/><circle cx="11" cy="25" r="4" fill="#1a1a1a"/><circle cx="31" cy="38" r="4" fill="#1a1a1a"/><circle cx="38" cy="13" r="3.5" fill="#1a1a1a"/></svg>Logos52</a>
+      <span class="slash">/</span>
+      <span class="here">Projects</span>
+    </nav>
+    <div class="bar-right">
+      <nav class="meta-links" aria-label="Site">
+        <a href="/explainers/">Explainers</a>
+        <a href="/projects/" class="current">Projects</a>
+        <a href="/journal/">Journal</a>
+        <a href="/about/">About</a>
+      </nav>
+      <label class="bar-search">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 L14 14"/></svg>
+        <input type="search" id="site-search" placeholder="Search" aria-label="Search this page" autocomplete="off">
+        <kbd>/</kbd>
+      </label>
+      <details class="menu">
+        <summary aria-label="Menu">
+          <svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3.5 6.5h15M3.5 11h15M3.5 15.5h15"/></svg>
+        </summary>
+        <nav aria-label="Menu">
+<div class="mx">
+<div class="mx-nav"><a href="/">Home</a><a href="/explainers/">Explainers</a><a href="/projects/" class="current">Projects</a><a href="/journal/">Journal</a><a href="/about/">About</a></div>
+<div class="mx-g" role="group" aria-labelledby="mx-h-about"><p class="mx-h" id="mx-h-about">About</p>
+<p class="mx-out"><a class="mx-o" href="https://x.com/webigis" target="_blank" rel="noopener">X<svg class="mx-ext" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5h5.5V8M9.5 2.5 2.5 9.5"/></svg><span class="mx-sr"> (opens in a new tab)</span></a><a class="mx-o" href="https://github.com/logos52" target="_blank" rel="noopener">GitHub<svg class="mx-ext" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5h5.5V8M9.5 2.5 2.5 9.5"/></svg><span class="mx-sr"> (opens in a new tab)</span></a><a class="mx-o" href="https://instagram.com/wabi.logos" target="_blank" rel="noopener">Instagram<svg class="mx-ext" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5h5.5V8M9.5 2.5 2.5 9.5"/></svg><span class="mx-sr"> (opens in a new tab)</span></a></p></div>
+<div class="mx-g" role="group" aria-labelledby="mx-h-set"><p class="mx-h" id="mx-h-set">Settings</p>
+<div class="mx-row"><span class="mx-l" id="mx-l-theme">Appearance</span><div class="seg" role="group" aria-labelledby="mx-l-theme">
+<button type="button" data-theme-set="light" aria-label="Light"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.05 3.05l1.4 1.4M11.55 11.55l1.4 1.4M3.05 12.95l1.4-1.4M11.55 4.45l1.4-1.4"/></svg></button>
+<button type="button" data-theme-set="dark" aria-label="Dark"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 9.5 A5.5 5.5 0 1 1 6.5 3 A4.3 4.3 0 0 0 13 9.5 Z"/></svg></button>
+<button type="button" data-theme-set="auto" aria-label="Follow this device">Auto</button></div></div>
+<div class="mx-row"><span class="mx-l" id="mx-l-text">Text size</span><div class="seg" role="group" aria-labelledby="mx-l-text">
+<button type="button" data-text-set="s" aria-label="Smaller"><span class="mx-A s" aria-hidden="true">A</span></button>
+<button type="button" data-text-set="m" aria-label="Standard"><span class="mx-A m" aria-hidden="true">A</span></button>
+<button type="button" data-text-set="l" aria-label="Larger"><span class="mx-A l" aria-hidden="true">A</span></button></div></div>
+<div class="mx-row"><span class="mx-l" id="mx-l-notes">Side comments</span><div class="seg" role="group" aria-labelledby="mx-l-notes">
+<button type="button" data-notes-set="on">On</button><button type="button" data-notes-set="off">Off</button></div></div>
+<div class="mx-row"><span class="mx-l" id="mx-l-con">Contrast</span><div class="seg" role="group" aria-labelledby="mx-l-con">
+<button type="button" data-contrast-set="std">Standard</button><button type="button" data-contrast-set="more">Stronger</button></div></div></div>
+<div class="mx-g" role="group" aria-labelledby="mx-h-tools"><p class="mx-h" id="mx-h-tools">Tools</p>
+<a class="mx-a" href="#" data-act="random">Random page</a><button class="mx-a" type="button" data-act="save" aria-pressed="false">Save this page</button><details class="mx-d" data-box="saved" hidden><summary>Saved pages <span class="mx-n" data-count="saved"></span></summary><ul class="mx-list" data-list="saved"></ul></details><details class="mx-d" data-box="recent" hidden><summary>Recently read</summary><ul class="mx-list" data-list="recent"></ul></details><a class="mx-a" href="https://github.com/Logos52/logos52.github.io/issues/new?title=Tsumugu%20Webapplets%3A%20&amp;body=Page%3A%20Tsumugu%20Webapplets%0A%0AWhat%20is%20wrong%3A%0A" target="_blank" rel="noopener">Report an error<svg class="mx-ext" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5h5.5V8M9.5 2.5 2.5 9.5"/></svg><span class="mx-sr"> (opens in a new tab)</span></a><a class="mx-a" href="/rss.xml" target="_blank" rel="noopener">RSS<svg class="mx-ext" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5h5.5V8M9.5 2.5 2.5 9.5"/></svg><span class="mx-sr"> (opens in a new tab)</span></a><details class="mx-d"><summary>Keyboard shortcuts</summary><dl class="mx-keys"><dt><kbd>/</kbd></dt><dd>Search</dd><dt><kbd>Esc</kbd></dt><dd>Close the menu, or clear the search</dd></dl></details></div>
+</div>
+</nav>
+      </details>
+    </div>
+  </div>
+</header>
+  <div class="page" id="page-project" data-pagefind-body data-pagefind-meta="title:Tsumugu Webapplets">
+<a class="pj-up" href="/projects/tsumugu/">Tsumugu</a>
+<header class="mast"><span class="title">Tsumugu Webapplets</span></header>
+<div class="st-intro"><p class="pj-lede">Short exercises for learning Traditional Chinese: vocabulary, reading, listening, grammar and handwriting. The plan has 114 applets. Each one is a small program written in Rust that runs in the browser.</p></div>
+
+<h2 class="sec-h sx-h">Ready now</h2>
+<p class="sbp-sum">Two of the 114 applets can be used now. Pick one and run it.</p>
+<section class="tw-now" id="tw-now" aria-label="The applets that are ready"><div class="tw-try" role="group" aria-label="Applet"><button type="button" class="tw-pb" data-pick="listen-and-pick" aria-pressed="true">Listen and pick</button><button type="button" class="tw-pb" data-pick="write-from-memory" aria-pressed="false">Write from memory</button></div><div class="cf tw-panel" data-panel="listen-and-pick"><div class="tw-stage" data-src="https://logos52.github.io/tsumugu-webapplets/listen-and-pick/" data-title="Listen and pick" style="--h:698px;--hp:650px"><button type="button" class="tw-poster" data-run aria-label="Run Listen and pick here"><picture class="tw-l"><source media="(max-width:45.98rem)" srcset="/media/tsumugu-webapplets/listen-and-pick-phone.webp" width="342" height="650"><img src="/media/tsumugu-webapplets/listen-and-pick.webp" width="620" height="698" loading="lazy" alt="Listen and pick after a wrong answer. The word 你 is marked Your answer, the word 筆 is marked Right answer, and a note says: Listen for the part that sounds different."></picture><picture class="tw-d"><source media="(max-width:45.98rem)" srcset="/media/tsumugu-webapplets/listen-and-pick-phone-dark.webp" width="342" height="650"><img src="/media/tsumugu-webapplets/listen-and-pick-dark.webp" width="620" height="698" loading="lazy" alt="Listen and pick after a wrong answer. The word 你 is marked Your answer, the word 筆 is marked Right answer, and a note says: Listen for the part that sounds different."></picture><span class="tw-run">Run it here</span></button></div><div class="tw-out"><b>Listen and pick</b><p>Hear a word and pick it from four that are easy to mix up.</p><b class="k">Why it is in the plan</b><p>Multiple choice helps memory when feedback follows. The feedback also keeps you from learning the wrong options.</p><p class="s">Butler &amp; Roediger 2008; Pashler et al. 2005</p><p><a href="https://logos52.github.io/tsumugu-webapplets/listen-and-pick/" target="_blank" rel="noopener">Open it on its own</a></p></div></div><div class="cf tw-panel" data-panel="write-from-memory" hidden><div class="tw-stage" data-src="https://logos52.github.io/tsumugu-webapplets/write-from-memory/" data-title="Write from memory" style="--h:698px;--hp:784px"><button type="button" class="tw-poster" data-run aria-label="Run Write from memory here"><picture class="tw-l"><source media="(max-width:45.98rem)" srcset="/media/tsumugu-webapplets/write-from-memory-phone.webp" width="342" height="784"><img src="/media/tsumugu-webapplets/write-from-memory.webp" width="620" height="698" loading="lazy" alt="Write from memory after the character 作 was written in its square. A note says: Every stroke right."></picture><picture class="tw-d"><source media="(max-width:45.98rem)" srcset="/media/tsumugu-webapplets/write-from-memory-phone-dark.webp" width="342" height="784"><img src="/media/tsumugu-webapplets/write-from-memory-dark.webp" width="620" height="698" loading="lazy" alt="Write from memory after the character 作 was written in its square. A note says: Every stroke right."></picture><span class="tw-run">Run it here</span></button></div><div class="tw-out"><b>Write from memory</b><p>See the meaning and the reading, and write the character without a model.</p><b class="k">Why it is in the plan</b><p>Writing from memory is stronger practice than tracing.</p><p class="s">Tan et al. 2005; Roediger &amp; Karpicke 2006</p><p><a href="https://logos52.github.io/tsumugu-webapplets/write-from-memory/" target="_blank" rel="noopener">Open it on its own</a></p></div></div></section>
+
+<h2 class="sec-h sx-h">What the applets do</h2>
+<div class="sx-list"><div class="rw"><b>Traditional characters</b><span>With zhuyin, pinyin or neither.</span></div><div class="rw"><b>An answer to every action</b><span>A wrong answer gets a reason, for example a different tone or a stroke in the wrong place.</span></div><div class="rw"><b>Right and wrong in words</b><span>The color of a result always comes with a word or a mark.</span></div><div class="rw"><b>Words that went badly come back</b><span>In the same applet and in others.</span></div><div class="rw"><b>Short rounds</b><span>5 to 12 items, about two minutes. A row of squares at the top shows how far the round is.</span></div><div class="rw"><b>The look of an exercise book</b><span>White paper cells with green grid lines, characters in regular script, and a teacher’s red seal for results.</span></div><div class="rw"><b>Mouse, finger or keyboard alone</b><span>In light and in dark.</span></div><div class="rw"><b>Free, with no account</b><span>Progress stays in the browser and can be saved as a file.</span></div><div class="rw"><b>Works without a connection</b><span>Once an applet is open.</span></div><div class="rw"><b>Voices</b><span>Six voices, made with the Qwen3-TTS speech model and saved as recordings. They are not recordings of people. A word is heard only when there is a recording of it.</span></div></div>
+
+<h2 class="sec-h sx-h">The plan</h2>
+<p class="sbp-sum">114 applets in four groups: 27 for vocabulary, 29 for exercises, 20 for grammar, 38 for handwriting. Open a group to see what the learner does in each, and why it is in the plan.</p>
+<div class="tw-plan"><details class="tw-group"><summary><span class="tw-sum"><b>Vocabulary</b><i>27 applets, one ready</i></span><span class="tw-marks" lang="zh-Hant" aria-hidden="true"><span data-no="1" class="s" title="Spaced recall card">憶</span><span data-no="2" class="s" title="Typed-answer recall">打</span><span data-no="3" class="s" title="Successive relearning">再</span><span data-no="4" class="s" title="Pre-test, then reveal">猜</span><span data-no="5" class="s" title="Confidence-rated recall">信</span><span data-no="6" class="s" title="Mastery ladder">梯</span><span data-no="7" class="p" title="Four-way match board">配</span><span data-no="8" class="on" title="Listen and pick">聽</span><span data-no="9" class="s" title="Picture-word card">圖</span><span data-no="10" class="s" title="Keyword mnemonic builder">想</span><span data-no="11" class="s" title="Snap an object">拍</span><span data-no="12" class="s" title="Tone ID drill">調</span><span data-no="13" class="s" title="Tone-pair drill">雙</span><span data-no="14" class="s" title="Pitch-contour mirror">鏡</span><span data-no="15" class="s" title="Minimal-pair listen">辨</span><span data-no="16" class="p" title="Zhuyin and pinyin keyboard trainer">鍵</span><span data-no="17" class="s" title="Shadow a word">跟</span><span data-no="18" class="s" title="Cloze card">空</span><span data-no="19" class="s" title="Tap-to-gloss reader">讀</span><span data-no="20" class="p" title="Collocation builder">搭</span><span data-no="21" class="p" title="One word, many sentences">義</span><span data-no="22" class="p" title="Sentence-mining capture">採</span><span data-no="23" class="p" title="Measure-word picker">量</span><span data-no="24" class="s" title="Classifier sort by shape">形</span><span data-no="25" class="p" title="Speed round">快</span><span data-no="26" class="s" title="Boss review">關</span><span data-no="27" class="s" title="Word search and anagram">找</span></span></summary><ol><li id="applet-1"><span class="mk" lang="zh-Hant" aria-hidden="true">憶</span><div><b>Spaced recall card</b><p>Remember a word before you turn the card. A schedule picks the next day to see it.</p><p class="y"><i>Studies</i> Recalling a word strengthens memory more than reading it again, and reviews spread over days work better than reviews on one day.</p></div></li><li id="applet-2"><span class="mk" lang="zh-Hant" aria-hidden="true">打</span><div><b>Typed-answer recall</b><p>Type the reading or the meaning of a word and see which part was different.</p><p class="y"><i>Studies</i> An answer you produce yourself is remembered better than one you recognize. Short-answer tests with feedback did better than multiple choice.</p></div></li><li id="applet-3"><span class="mk" lang="zh-Hant" aria-hidden="true">再</span><div><b>Successive relearning</b><p>Missed words come back in the same session until you know them, then again on later days.</p><p class="y"><i>Studies</i> Recalling a word until you get it right, and again in later sessions, gives lasting memory. More repeats within one session add less and less.</p></div></li><li id="applet-4"><span class="mk" lang="zh-Hant" aria-hidden="true">猜</span><div><b>Pre-test, then reveal</b><p>Guess the meaning of new words before you are told.</p><p class="y"><i>Studies</i> A guess before you see the answer helps you remember it, even when the guess is wrong.</p></div></li><li id="applet-5"><span class="mk" lang="zh-Hant" aria-hidden="true">信</span><div><b>Confidence-rated recall</b><p>Answer, say how sure you are, and see over time how well the two agree.</p><p class="y"><i>Studies</i> Learners often misjudge what they know. Saying how sure you are shows what to study again.</p></div></li><li id="applet-6"><span class="mk" lang="zh-Hant" aria-hidden="true">梯</span><div><b>Mastery ladder</b><p>See how far each of your words has come, from seen to used in a sentence.</p><p class="y"><i>Studies</i> Programs that let learners move on only after they reach a set level show positive effects across many studies.</p></div></li><li id="applet-7"><span class="mk" lang="zh-Hant" aria-hidden="true">配</span><div><b>Four-way match board</b><p>Match characters, readings, sounds and meanings on one board.</p><p class="y"><i>Practice</i> Matching asks for little recall. It suits a warm-up and is weaker than recalling a word by yourself.</p></div></li><li id="applet-8"><span class="mk on" lang="zh-Hant" aria-hidden="true">聽</span><div><a href="https://logos52.github.io/tsumugu-webapplets/listen-and-pick/" target="_blank" rel="noopener">Listen and pick</a><p>Hear a word and pick it from four that are easy to mix up.</p><p class="y"><i>Studies</i> Multiple choice helps memory when feedback follows. The feedback also keeps you from learning the wrong options.</p></div></li><li id="applet-9"><span class="mk" lang="zh-Hant" aria-hidden="true">圖</span><div><b>Picture-word card</b><p>Learn words for things you can see with a drawing and the sound.</p><p class="y"><i>Studies</i> Pictures can help with words for things you can see. In one study they did not beat words, and they made learners too confident.</p></div></li><li id="applet-10"><span class="mk" lang="zh-Hant" aria-hidden="true">想</span><div><b>Keyword mnemonic builder</b><p>Write a sound-alike word and a picture idea that help you remember a word.</p><p class="y"><i>Studies</i> In the classic study, learners who tied Russian words to similar-sounding English words remembered more of them.</p></div></li><li id="applet-11"><span class="mk" lang="zh-Hant" aria-hidden="true">拍</span><div><b>Snap an object</b><p>Take a photo of a thing and get its Chinese name, measure word and sound.</p><p class="y"><i>Studies</i> Words are kept better when the learner needs them, looks for them and weighs them up. Words you choose yourself ask for this.</p></div></li><li id="applet-12"><span class="mk" lang="zh-Hant" aria-hidden="true">調</span><div><b>Tone ID drill</b><p>Hear a syllable in changing voices and say which tone it has.</p><p class="y"><i>Studies</i> Listening training improved how well American listeners named Mandarin tones, also with new words and new voices. Training with varied voices helps.</p></div></li><li id="applet-13"><span class="mk" lang="zh-Hant" aria-hidden="true">雙</span><div><b>Tone-pair drill</b><p>Hear a two-syllable word and pick its pair of tones.</p><p class="y"><i>Studies</i> The same listening studies apply here. Pairs show the tones as they occur in real words.</p></div></li><li id="applet-14"><span class="mk" lang="zh-Hant" aria-hidden="true">鏡</span><div><b>Pitch-contour mirror</b><p>Record a word and see the line of your voice over the line of the model.</p><p class="y"><i>Studies</i> In a classroom study, learners who looked at pictures of tones improved how they said them.</p></div></li><li id="applet-15"><span class="mk" lang="zh-Hant" aria-hidden="true">辨</span><div><b>Minimal-pair listen</b><p>Two words differ in one sound or tone. Say which one you heard.</p><p class="y"><i>Studies</i> Two words that differ in one sound draw attention to that sound. The same listening studies support this.</p></div></li><li id="applet-16"><span class="mk" lang="zh-Hant" aria-hidden="true">鍵</span><div><b>Zhuyin and pinyin keyboard trainer</b><p>Type words in zhuyin or pinyin and watch your speed and accuracy.</p><p class="y"><i>Practice</i> When typing takes no thought, more attention is left for the words. This is a view of teachers.</p></div></li><li id="applet-17"><span class="mk" lang="zh-Hant" aria-hidden="true">跟</span><div><b>Shadow a word</b><p>Repeat a word right after you hear it, then compare your recording.</p><p class="y"><i>Studies</i> In one study, repeating speech right after hearing it improved the listening of learners with a lower level of English.</p></div></li><li id="applet-18"><span class="mk" lang="zh-Hant" aria-hidden="true">空</span><div><b>Cloze card</b><p>Find the word that is missing from a sentence.</p><p class="y"><i>Studies</i> Filling a gap is recall in context. One study found that words learned on purpose are later recognized without effort.</p></div></li><li id="applet-19"><span class="mk" lang="zh-Hant" aria-hidden="true">讀</span><div><b>Tap-to-gloss reader</b><p>Read a story, tap words for their meaning and mark the ones you know.</p><p class="y"><i>Studies</i> Readers need to know about 98% of the words of a text to understand it well. Keeping track of known words helps to choose a text.</p></div></li><li id="applet-20"><span class="mk" lang="zh-Hant" aria-hidden="true">搭</span><div><b>Collocation builder</b><p>Put verbs with the nouns they go with. Wrong pairs tell you why.</p><p class="y"><i>Practice</i> Teachers hold that words are best learned together with the words they go with. The evidence from experiments is mixed.</p></div></li><li id="applet-21"><span class="mk" lang="zh-Hant" aria-hidden="true">義</span><div><b>One word, many sentences</b><p>Read one word in several sentences and pick what it means in each.</p><p class="y"><i>Practice</i> Teachers hold that meeting a word in different sentences builds a fuller knowledge of it.</p></div></li><li id="applet-22"><span class="mk" lang="zh-Hant" aria-hidden="true">採</span><div><b>Sentence-mining capture</b><p>Turn a sentence you met while reading or listening into a card.</p><p class="y"><i>Practice</i> Words that learners choose themselves involve them more. Collecting sentences is a method from practice.</p></div></li><li id="applet-23"><span class="mk" lang="zh-Hant" aria-hidden="true">量</span><div><b>Measure-word picker</b><p>Pick the measure word for a thing.</p><p class="y"><i>Practice</i> Recall with feedback helps memory, and measure words are a known difficulty for learners.</p></div></li><li id="applet-24"><span class="mk" lang="zh-Hant" aria-hidden="true">形</span><div><b>Classifier sort by shape</b><p>Sort things by the measure word that fits their shape.</p><p class="y"><i>Studies</i> Learners find what a group has in common more easily when examples of several groups are mixed.</p></div></li><li id="applet-25"><span class="mk" lang="zh-Hant" aria-hidden="true">快</span><div><b>Speed round</b><p>Sixty seconds of words. The score counts how many were right.</p><p class="y"><i>Practice</i> Practice against the clock trains fluency. It is useful only with words you already know.</p></div></li><li id="applet-26"><span class="mk" lang="zh-Hant" aria-hidden="true">關</span><div><b>Boss review</b><p>One mixed round of everything that is due, played as a level.</p><p class="y"><i>Studies</i> A mixed review of older items combines two effects that studies have shown: spacing and mixing.</p></div></li><li id="applet-27"><span class="mk" lang="zh-Hant" aria-hidden="true">找</span><div><b>Word search and anagram</b><p>Find words in a grid, or put the characters of a word in order.</p><p class="y"><i>Studies</i> This asks for little recall, so use it as a break. The effects of game elements on learning are small.</p></div></li></ol></details><details class="tw-group"><summary><span class="tw-sum"><b>Exercises</b><i>29 applets</i></span><span class="tw-marks" lang="zh-Hant" aria-hidden="true"><span data-no="28" class="p" title="Sentence dictation">寫</span><span data-no="29" class="p" title="Dictogloss">述</span><span data-no="30" class="s" title="Slow-down and loop player">慢</span><span data-no="31" class="p" title="Listen and sequence">序</span><span data-no="32" class="s" title="True or false on audio">對</span><span data-no="33" class="s" title="Graded mini-story">文</span><span data-no="34" class="p" title="Mark the words">標</span><span data-no="35" class="p" title="Sentence-ordering paragraph">排</span><span data-no="36" class="s" title="Coverage meter">識</span><span data-no="37" class="p" title="Read-aloud check">唸</span><span data-no="38" class="p" title="Picture description">說</span><span data-no="39" class="p" title="Role-play dialogue">演</span><span data-no="40" class="s" title="Conversation partner">談</span><span data-no="41" class="p" title="Word-bank sentence build">造</span><span data-no="42" class="s" title="Free translation with checklist">譯</span><span data-no="43" class="p" title="Back-translation loop">回</span><span data-no="44" class="p" title="Substitution drill">換</span><span data-no="45" class="p" title="Expansion drill">加</span><span data-no="46" class="p" title="Question-answer drill">答</span><span data-no="47" class="s" title="Fill in the blank">填</span><span data-no="48" class="p" title="Matching columns">連</span><span data-no="49" class="p" title="Sentence slot machine">轉</span><span data-no="50" class="s" title="Open card sort">分</span><span data-no="51" class="p" title="Explorable explainer">變</span><span data-no="52" class="s" title="Skill check with hint ladder">助</span><span data-no="53" class="s" title="Unit mastery map">課</span><span data-no="54" class="s" title="Adaptive difficulty selector">適</span><span data-no="55" class="s" title="Study-session planner">計</span><span data-no="56" class="s" title="Error notebook">錯</span></span></summary><ol><li id="applet-28"><span class="mk" lang="zh-Hant" aria-hidden="true">寫</span><div><b>Sentence dictation</b><p>Write down a sentence you hear and see each character checked.</p><p class="y"><i>Practice</i> Writing down what you hear is production with feedback. Dictation has been used in teaching for a long time.</p></div></li><li id="applet-29"><span class="mk" lang="zh-Hant" aria-hidden="true">述</span><div><b>Dictogloss</b><p>Hear a short text twice, take notes, write it again and compare.</p><p class="y"><i>Practice</i> Rebuilding a text joins understanding with attention to form. It comes from task-based teaching.</p></div></li><li id="applet-30"><span class="mk" lang="zh-Hant" aria-hidden="true">慢</span><div><b>Slow-down and loop player</b><p>Repeat one line as often as you like, at the speed you like.</p><p class="y"><i>Studies</i> Short pieces at your own speed leave more attention for the content.</p></div></li><li id="applet-31"><span class="mk" lang="zh-Hant" aria-hidden="true">序</span><div><b>Listen and sequence</b><p>Hear a story and put its events in order.</p><p class="y"><i>Practice</i> Putting the events of a story in order shows whether you followed it. This is a method from practice.</p></div></li><li id="applet-32"><span class="mk" lang="zh-Hant" aria-hidden="true">對</span><div><b>True or false on audio</b><p>Hear a short text and judge statements about it.</p><p class="y"><i>Studies</i> A question after listening is a small test, and tests with feedback help memory.</p></div></li><li id="applet-33"><span class="mk" lang="zh-Hant" aria-hidden="true">文</span><div><b>Graded mini-story</b><p>Read a short story at your level and answer questions about it.</p><p class="y"><i>Studies</i> Reading a lot has a positive effect across many studies. The share of words you know decides how hard a text is.</p></div></li><li id="applet-34"><span class="mk" lang="zh-Hant" aria-hidden="true">標</span><div><b>Mark the words</b><p>Mark every word of one kind in a text.</p><p class="y"><i>Practice</i> Looking for a form in a text makes you notice it. This is a method from practice.</p></div></li><li id="applet-35"><span class="mk" lang="zh-Hant" aria-hidden="true">排</span><div><b>Sentence-ordering paragraph</b><p>Put the sentences of a paragraph back in order.</p><p class="y"><i>Practice</i> Rebuilding the order of a text makes you work with its structure. This is a method from practice.</p></div></li><li id="applet-36"><span class="mk" lang="zh-Hant" aria-hidden="true">識</span><div><b>Coverage meter</b><p>See how many words of a text you already know before you read it.</p><p class="y"><i>Studies</i> Readers need to know about 98% of the words of a text to understand it well. The number helps you choose a text.</p></div></li><li id="applet-37"><span class="mk" lang="zh-Hant" aria-hidden="true">唸</span><div><b>Read-aloud check</b><p>Read a sentence aloud and see which characters were recognized.</p><p class="y"><i>Practice</i> Feedback right after speaking helps. Speech recognition is weak with tones, so take its result as a hint.</p></div></li><li id="applet-38"><span class="mk" lang="zh-Hant" aria-hidden="true">說</span><div><b>Picture description</b><p>Describe a picture with the words you are given, then see a model answer.</p><p class="y"><i>Practice</i> Comparing your answer with a model shows you what is missing. This is a method from practice.</p></div></li><li id="applet-39"><span class="mk" lang="zh-Hant" aria-hidden="true">演</span><div><b>Role-play dialogue</b><p>Choose what to say in a scene. The other person answers what you chose.</p><p class="y"><i>Practice</i> Acting out a situation uses language for a purpose. It comes from task-based teaching.</p></div></li><li id="applet-40"><span class="mk" lang="zh-Hant" aria-hidden="true">談</span><div><b>Conversation partner</b><p>Talk with a partner who asks questions and says your sentences back correctly.</p><p class="y"><i>Studies</i> Correcting learners&#x27; mistakes has a moderate positive effect across many studies.</p></div></li><li id="applet-41"><span class="mk" lang="zh-Hant" aria-hidden="true">造</span><div><b>Word-bank sentence build</b><p>Build a Chinese sentence from tiles to match an English one.</p><p class="y"><i>Practice</i> Building a sentence from given words is easier than writing it freely. This is a method from practice.</p></div></li><li id="applet-42"><span class="mk" lang="zh-Hant" aria-hidden="true">譯</span><div><b>Free translation with checklist</b><p>Translate a sentence freely, then mark your answer beside a model.</p><p class="y"><i>Studies</i> Producing a translation helps memory, and comparing it with a model gives you feedback.</p></div></li><li id="applet-43"><span class="mk" lang="zh-Hant" aria-hidden="true">回</span><div><b>Back-translation loop</b><p>Translate into English today and back into Chinese later, then compare.</p><p class="y"><i>Practice</i> You produce the same content again after some time, which is spaced practice. This is a method from practice.</p></div></li><li id="applet-44"><span class="mk" lang="zh-Hant" aria-hidden="true">換</span><div><b>Substitution drill</b><p>Put a new word into a model sentence.</p><p class="y"><i>Practice</i> Drills of this kind train fluency. Research gives little support beyond that, so keep them short.</p></div></li><li id="applet-45"><span class="mk" lang="zh-Hant" aria-hidden="true">加</span><div><b>Expansion drill</b><p>Make a sentence longer by one part at a time.</p><p class="y"><i>Practice</i> Adding one word at a time makes you aware of word order. This is a method from practice.</p></div></li><li id="applet-46"><span class="mk" lang="zh-Hant" aria-hidden="true">答</span><div><b>Question-answer drill</b><p>Answer a short question with the word you are given.</p><p class="y"><i>Practice</i> Answering a question is recall in a small conversation. This is a method from practice.</p></div></li><li id="applet-47"><span class="mk" lang="zh-Hant" aria-hidden="true">填</span><div><b>Fill in the blank</b><p>Fill the blanks of a text from one shared list of words.</p><p class="y"><i>Studies</i> The gaps make you recall a word. The word bank makes it easier.</p></div></li><li id="applet-48"><span class="mk" lang="zh-Hant" aria-hidden="true">連</span><div><b>Matching columns</b><p>Join each item on the left with its partner on the right.</p><p class="y"><i>Practice</i> Matching asks for little recall and serves as a warm-up.</p></div></li><li id="applet-49"><span class="mk" lang="zh-Hant" aria-hidden="true">轉</span><div><b>Sentence slot machine</b><p>Spin the parts of a sentence, judge the result and repair it.</p><p class="y"><i>Practice</i> Trying things out lets learners find a rule with little guidance. The idea comes from the design of simulations.</p></div></li><li id="applet-50"><span class="mk" lang="zh-Hant" aria-hidden="true">分</span><div><b>Open card sort</b><p>Sort cards into groups and write down your rule.</p><p class="y"><i>Studies</i> Learners who explain examples to themselves learn more from them.</p></div></li><li id="applet-51"><span class="mk" lang="zh-Hant" aria-hidden="true">變</span><div><b>Explorable explainer</b><p>Switch one part of a sentence and watch what changes in its meaning.</p><p class="y"><i>Practice</i> You change something and see the effect at once. This is a tradition of design more than a tested effect.</p></div></li><li id="applet-52"><span class="mk" lang="zh-Hant" aria-hidden="true">助</span><div><b>Skill check with hint ladder</b><p>Solve a task with up to three hints. Each hint costs some credit.</p><p class="y"><i>Studies</i> Help that is given in steps and later taken away supports learners.</p></div></li><li id="applet-53"><span class="mk" lang="zh-Hant" aria-hidden="true">課</span><div><b>Unit mastery map</b><p>See which skills of a lesson you have tried, know well or have mastered.</p><p class="y"><i>Studies</i> Programs that let learners move on only after they reach a set level show positive effects across many studies.</p></div></li><li id="applet-54"><span class="mk" lang="zh-Hant" aria-hidden="true">適</span><div><b>Adaptive difficulty selector</b><p>Each task is chosen so that you get about four of five right.</p><p class="y"><i>Studies</i> Programs can predict how likely you are to recall a word. Items that are too easy teach little.</p></div></li><li id="applet-55"><span class="mk" lang="zh-Hant" aria-hidden="true">計</span><div><b>Study-session planner</b><p>Set a goal, study, then note what you know and what needs another look.</p><p class="y"><i>Studies</i> Learners misjudge their own learning. Planning a session and looking back on it can correct that.</p></div></li><li id="applet-56"><span class="mk" lang="zh-Hant" aria-hidden="true">錯</span><div><b>Error notebook</b><p>Every mistake is kept by its kind and comes back for review.</p><p class="y"><i>Studies</i> In word learning, feedback after a mistake is what brings the gain.</p></div></li></ol></details><details class="tw-group"><summary><span class="tw-sum"><b>Grammar</b><i>20 applets</i></span><span class="tw-marks" lang="zh-Hant" aria-hidden="true"><span data-no="57" class="s" title="Spot the pattern">察</span><span data-no="58" class="s" title="Input-processing choice">誰</span><span data-no="59" class="s" title="Pattern card with slots">型</span><span data-no="60" class="p" title="Sentence unjumble">理</span><span data-no="61" class="s" title="Insert the particle">了</span><span data-no="62" class="p" title="Complement builder">補</span><span data-no="63" class="s" title="Transformation drill">改</span><span data-no="64" class="p" title="Combine the sentences">合</span><span data-no="65" class="s" title="Aspect timeline">時</span><span data-no="66" class="s" title="Minimal-pair grammar judge">比</span><span data-no="67" class="s" title="Interleaved pattern quiz">混</span><span data-no="68" class="s" title="Grammaticality judgment">判</span><span data-no="69" class="s" title="Find and fix">修</span><span data-no="70" class="s" title="Recast feedback">潤</span><span data-no="71" class="s" title="Worked example, then faded practice">例</span><span data-no="72" class="s" title="Annotated sentence X-ray">析</span><span data-no="73" class="s" title="Word-order rail">軌</span><span data-no="74" class="p" title="Grammar pattern map">網</span><span data-no="75" class="s" title="Tone-sandhi visualizer">音</span><span data-no="76" class="p" title="Grammar sandbox">玩</span></span></summary><ol><li id="applet-57"><span class="mk" lang="zh-Hant" aria-hidden="true">察</span><div><b>Spot the pattern</b><p>Look at example sentences and find the rule before you are told.</p><p class="y"><i>Studies</i> Looking for a rule before it is explained can improve later learning.</p></div></li><li id="applet-58"><span class="mk" lang="zh-Hant" aria-hidden="true">誰</span><div><b>Input-processing choice</b><p>Use the grammar of a sentence to tell who did what.</p><p class="y"><i>Studies</i> In the classic study, learners who had to use a form to understand a sentence did better at understanding than learners with the usual drills.</p></div></li><li id="applet-59"><span class="mk" lang="zh-Hant" aria-hidden="true">型</span><div><b>Pattern card with slots</b><p>See a sentence pattern as colored slots with examples.</p><p class="y"><i>Studies</i> Marking the important parts of an example leaves more attention for understanding it.</p></div></li><li id="applet-60"><span class="mk" lang="zh-Hant" aria-hidden="true">理</span><div><b>Sentence unjumble</b><p>Put the words of a sentence in order.</p><p class="y"><i>Practice</i> Putting the words of a sentence in order makes you produce it. This is a method from practice.</p></div></li><li id="applet-61"><span class="mk" lang="zh-Hant" aria-hidden="true">了</span><div><b>Insert the particle</b><p>Put 了, 過, 著, 的, 地 or 得 where the sentence needs it.</p><p class="y"><i>Studies</i> Similar forms are easier to tell apart when practice mixes them.</p></div></li><li id="applet-62"><span class="mk" lang="zh-Hant" aria-hidden="true">補</span><div><b>Complement builder</b><p>Build verbs with a result, a direction or a possibility.</p><p class="y"><i>Practice</i> Producing a form helps you remember it. This way of teaching complements comes from practice.</p></div></li><li id="applet-63"><span class="mk" lang="zh-Hant" aria-hidden="true">改</span><div><b>Transformation drill</b><p>Change a statement into a question, a negative, a 把 or a 被 sentence.</p><p class="y"><i>Studies</i> Changing sentences is a classic exercise. Mixing the kinds of change adds recall.</p></div></li><li id="applet-64"><span class="mk" lang="zh-Hant" aria-hidden="true">合</span><div><b>Combine the sentences</b><p>Make one sentence of two with a pair of connecting words.</p><p class="y"><i>Practice</i> Joining short sentences is an exercise from practice.</p></div></li><li id="applet-65"><span class="mk" lang="zh-Hant" aria-hidden="true">時</span><div><b>Aspect timeline</b><p>Place an event on a line of time and pick the marker that fits.</p><p class="y"><i>Studies</i> A picture of an abstract relation can help you understand it.</p></div></li><li id="applet-66"><span class="mk" lang="zh-Hant" aria-hidden="true">比</span><div><b>Minimal-pair grammar judge</b><p>Explain the difference between two sentences that look almost the same.</p><p class="y"><i>Studies</i> Comparing two cases and explaining the difference to yourself helps understanding.</p></div></li><li id="applet-67"><span class="mk" lang="zh-Hant" aria-hidden="true">混</span><div><b>Interleaved pattern quiz</b><p>First pick the pattern that fits, then use it.</p><p class="y"><i>Studies</i> Mixed practice improved the learning of Spanish verb forms and of mathematics.</p></div></li><li id="applet-68"><span class="mk" lang="zh-Hant" aria-hidden="true">判</span><div><b>Grammaticality judgment</b><p>Say whether a sentence is right, and repair it when it is not.</p><p class="y"><i>Studies</i> Feedback on mistakes helps learners across many studies.</p></div></li><li id="applet-69"><span class="mk" lang="zh-Hant" aria-hidden="true">修</span><div><b>Find and fix</b><p>Find the mistakes in a short text and correct them.</p><p class="y"><i>Studies</i> Feedback on mistakes helps learners. Here you also produce the correction yourself.</p></div></li><li id="applet-70"><span class="mk" lang="zh-Hant" aria-hidden="true">潤</span><div><b>Recast feedback</b><p>Write a few sentences and see them again in natural Chinese.</p><p class="y"><i>Studies</i> Studies show an effect both for giving learners their sentence in a better form and for asking them to correct it.</p></div></li><li id="applet-71"><span class="mk" lang="zh-Hant" aria-hidden="true">例</span><div><b>Worked example, then faded practice</b><p>Follow a solved example, fill in some steps, then solve one alone.</p><p class="y"><i>Studies</i> Worked examples help beginners. The help should fade, because it holds back learners who know more.</p></div></li><li id="applet-72"><span class="mk" lang="zh-Hant" aria-hidden="true">析</span><div><b>Annotated sentence X-ray</b><p>Press a word to see which part it plays in the sentence.</p><p class="y"><i>Studies</i> Marking the parts of a sentence leaves more attention for understanding it.</p></div></li><li id="applet-73"><span class="mk" lang="zh-Hant" aria-hidden="true">軌</span><div><b>Word-order rail</b><p>Drop words into lanes for subject, time, place, manner, verb and object.</p><p class="y"><i>Studies</i> An arrangement in space makes the structure of a sentence visible.</p></div></li><li id="applet-74"><span class="mk" lang="zh-Hant" aria-hidden="true">網</span><div><b>Grammar pattern map</b><p>See which patterns build on each other and which are easy to mix up.</p><p class="y"><i>Practice</i> An overview helps to keep many rules in order. The use of maps like this one comes from practice.</p></div></li><li id="applet-75"><span class="mk" lang="zh-Hant" aria-hidden="true">音</span><div><b>Tone-sandhi visualizer</b><p>Type a phrase and see which tones change when it is spoken.</p><p class="y"><i>Studies</i> Seeing tones helped learners in a classroom study. Here you see how a rule changes them.</p></div></li><li id="applet-76"><span class="mk" lang="zh-Hant" aria-hidden="true">玩</span><div><b>Grammar sandbox</b><p>Choose a pattern and words, then judge the sentences they make.</p><p class="y"><i>Practice</i> You get many tries, each with an answer at once. This is a method from practice.</p></div></li></ol></details><details class="tw-group"><summary><span class="tw-sum"><b>Handwriting</b><i>38 applets, one ready</i></span><span class="tw-marks" lang="zh-Hant" aria-hidden="true"><span data-no="77" class="s" title="Stroke order, animate and trace">筆</span><span data-no="78" class="p" title="Stroke stepper">步</span><span data-no="79" class="p" title="Stroke-order rule cards">則</span><span data-no="80" class="s" title="Next-stroke prediction">下</span><span data-no="81" class="s" title="Stroke-order error replay">重</span><span data-no="82" class="p" title="Traditional stroke-order note">異</span><span data-no="83" class="p" title="Stroke-type drill">畫</span><span data-no="84" class="s" title="Guided tracing">描</span><span data-no="85" class="s" title="Fading trace">紅</span><span data-no="86" class="s" title="Copy beside the model">臨</span><span data-no="87" class="p" title="Grid placement trainer">格</span><span data-no="88" class="p" title="Practice-grid worksheet">印</span><span data-no="89" class="p" title="Copybook builder">帖</span><span data-no="90" class="p" title="Stroke-order copybook rows">行</span><span data-no="91" class="p" title="Photo check of paper writing">紙</span><span data-no="92" class="p" title="Pressure-and-speed brush">墨</span><span data-no="93" class="p" title="Ink on paper">暈</span><span data-no="94" class="p" title="The eight strokes of 永">永</span><span data-no="95" class="p" title="Script comparison">體</span><span data-no="96" class="s" title="Brush-stroke replay">運</span><span data-no="97" class="on" title="Write from memory">默</span><span data-no="98" class="s" title="Listen and write">字</span><span data-no="99" class="s" title="Delayed recall writing">隔</span><span data-no="100" class="s" title="Write the missing character">缺</span><span data-no="101" class="p" title="Finger-tracing recall">指</span><span data-no="102" class="s" title="Component explode view">拆</span><span data-no="103" class="s" title="Sound-series explorer">青</span><span data-no="104" class="s" title="Semantic family sort">族</span><span data-no="105" class="s" title="Build a character">組</span><span data-no="106" class="s" title="Look-alike discriminator">似</span><span data-no="107" class="p" title="Component-first path">路</span><span data-no="108" class="s" title="Radical lookup">部</span><span data-no="109" class="p" title="Component stroke-order carry-over">同</span><span data-no="110" class="s" title="Structure layout sorter">構</span><span data-no="111" class="s" title="Stroke-level handwriting grader">評</span><span data-no="112" class="p" title="Shape overlay score">疊</span><span data-no="113" class="s" title="Handwriting and typing compared">手</span><span data-no="114" class="s" title="Writing progress map">進</span></span></summary><ol><li id="applet-77"><span class="mk" lang="zh-Hant" aria-hidden="true">筆</span><div><b>Stroke order, animate and trace</b><p>Watch a character being written, then trace it.</p><p class="y"><i>Studies</i> Reading ability in Chinese is linked to writing skill.</p></div></li><li id="applet-78"><span class="mk" lang="zh-Hant" aria-hidden="true">步</span><div><b>Stroke stepper</b><p>Go through a character one stroke at a time.</p><p class="y"><i>Practice</i> In one study, learning stroke order together with writing exercises helped learners recognize and write characters.</p></div></li><li id="applet-79"><span class="mk" lang="zh-Hant" aria-hidden="true">則</span><div><b>Stroke-order rule cards</b><p>Learn the rules of stroke order and say which one decides.</p><p class="y"><i>Practice</i> Rules with examples help learners to work out new characters. This is a common way of teaching.</p></div></li><li id="applet-80"><span class="mk" lang="zh-Hant" aria-hidden="true">下</span><div><b>Next-stroke prediction</b><p>Show where the next stroke of a half-written character goes.</p><p class="y"><i>Studies</i> A prediction is a small test. Trying first and then seeing the answer helps memory.</p></div></li><li id="applet-81"><span class="mk" lang="zh-Hant" aria-hidden="true">重</span><div><b>Stroke-order error replay</b><p>Write a character. After a wrong stroke you see the right one and try again.</p><p class="y"><i>Studies</i> In one study, showing the exact mistake during handwriting practice improved how learners wrote characters.</p></div></li><li id="applet-82"><span class="mk" lang="zh-Hant" aria-hidden="true">異</span><div><b>Traditional stroke-order note</b><p>See where the stroke order taught for Traditional characters differs from the one taught for Simplified.</p><p class="y"><i>Practice</i> Keeping to one order matters more than which standard you follow. This is advice from teachers.</p></div></li><li id="applet-83"><span class="mk" lang="zh-Hant" aria-hidden="true">畫</span><div><b>Stroke-type drill</b><p>Name and draw the basic strokes.</p><p class="y"><i>Practice</i> Practicing the parts first makes the whole easier. This is a method from practice.</p></div></li><li id="applet-84"><span class="mk" lang="zh-Hant" aria-hidden="true">描</span><div><b>Guided tracing</b><p>Trace over a faint character. A wrong stroke shows you the right one.</p><p class="y"><i>Studies</i> Tracing and copying improved the handwriting of young children in Japan. Tracing is help that should fade.</p></div></li><li id="applet-85"><span class="mk" lang="zh-Hant" aria-hidden="true">紅</span><div><b>Fading trace</b><p>The character under your pen fades until only the grid is left.</p><p class="y"><i>Studies</i> Help should fade as your skill grows.</p></div></li><li id="applet-86"><span class="mk" lang="zh-Hant" aria-hidden="true">臨</span><div><b>Copy beside the model</b><p>Copy a character into the cell beside it, then lay one over the other.</p><p class="y"><i>Studies</i> Copying practice improved handwriting, and writing by hand strengthens the memory for the shape of Chinese characters.</p></div></li><li id="applet-87"><span class="mk" lang="zh-Hant" aria-hidden="true">格</span><div><b>Grid placement trainer</b><p>See whether your strokes meet the lines of the practice grid.</p><p class="y"><i>Practice</i> A grid helps beginners to place strokes and to judge proportions. This is a common way of teaching.</p></div></li><li id="applet-88"><span class="mk" lang="zh-Hant" aria-hidden="true">印</span><div><b>Practice-grid worksheet</b><p>Make practice sheets for your characters and print them.</p><p class="y"><i>Practice</i> Writing by hand is linked to reading. The worksheet is a format from practice.</p></div></li><li id="applet-89"><span class="mk" lang="zh-Hant" aria-hidden="true">帖</span><div><b>Copybook builder</b><p>Put together your own copybook and print or save it.</p><p class="y"><i>Practice</i> Writing characters by hand builds the memory of their shape. The copybook is a format from practice.</p></div></li><li id="applet-90"><span class="mk" lang="zh-Hant" aria-hidden="true">行</span><div><b>Stroke-order copybook rows</b><p>Print rows that build up a character stroke by stroke.</p><p class="y"><i>Practice</i> Models that show one step at a time support beginners. The format comes from practice.</p></div></li><li id="applet-91"><span class="mk" lang="zh-Hant" aria-hidden="true">紙</span><div><b>Photo check of paper writing</b><p>Photograph your handwriting and lay the model over it.</p><p class="y"><i>Practice</i> Feedback on your own writing helps. Whether this comparison improves learning has not been tested.</p></div></li><li id="applet-92"><span class="mk" lang="zh-Hant" aria-hidden="true">墨</span><div><b>Pressure-and-speed brush</b><p>Write with a brush whose width follows your pressure or speed.</p><p class="y"><i>Practice</i> The brush is here because it is pleasant to use. It has no tested effect on learning.</p></div></li><li id="applet-93"><span class="mk" lang="zh-Hant" aria-hidden="true">暈</span><div><b>Ink on paper</b><p>Write on paper that soaks up the ink and dries.</p><p class="y"><i>Practice</i> This one is for pleasure. It has no tested effect on learning.</p></div></li><li id="applet-94"><span class="mk" lang="zh-Hant" aria-hidden="true">永</span><div><b>The eight strokes of 永</b><p>Practice the eight basic brush strokes found in 永.</p><p class="y"><i>Practice</i> Learning the parts before the whole is a common way of teaching calligraphy.</p></div></li><li id="applet-95"><span class="mk" lang="zh-Hant" aria-hidden="true">體</span><div><b>Script comparison</b><p>See a character in regular, running, cursive, clerical and seal script.</p><p class="y"><i>Practice</i> Seeing a character in several styles may help you recognize it in all of them. This has not been tested.</p></div></li><li id="applet-96"><span class="mk" lang="zh-Hant" aria-hidden="true">運</span><div><b>Brush-stroke replay</b><p>Watch how the brush presses and lifts, then imitate it.</p><p class="y"><i>Studies</i> Watching a model before you try helps beginners.</p></div></li><li id="applet-97"><span class="mk on" lang="zh-Hant" aria-hidden="true">默</span><div><a href="https://logos52.github.io/tsumugu-webapplets/write-from-memory/" target="_blank" rel="noopener">Write from memory</a><p>See the meaning and the reading, and write the character without a model.</p><p class="y"><i>Studies</i> Writing from memory is stronger practice than tracing.</p></div></li><li id="applet-98"><span class="mk" lang="zh-Hant" aria-hidden="true">字</span><div><b>Listen and write</b><p>Hear a word and write its characters by hand.</p><p class="y"><i>Studies</i> Recall strengthens memory, and writing by hand strengthens the memory for the shape of Chinese characters.</p></div></li><li id="applet-99"><span class="mk" lang="zh-Hant" aria-hidden="true">隔</span><div><b>Delayed recall writing</b><p>Write a character again later today and on later days.</p><p class="y"><i>Studies</i> Recall after a pause gives lasting memory.</p></div></li><li id="applet-100"><span class="mk" lang="zh-Hant" aria-hidden="true">缺</span><div><b>Write the missing character</b><p>Write the character that is missing from a word or sentence.</p><p class="y"><i>Studies</i> You remember a character better when you produce it than when you read it.</p></div></li><li id="applet-101"><span class="mk" lang="zh-Hant" aria-hidden="true">指</span><div><b>Finger-tracing recall</b><p>Write with your finger and see the ink only at the end.</p><p class="y"><i>Practice</i> The movement of the hand supports memory for new shapes. The evidence is indirect.</p></div></li><li id="applet-102"><span class="mk" lang="zh-Hant" aria-hidden="true">拆</span><div><b>Component explode view</b><p>Take a character apart and see what each part does.</p><p class="y"><i>Studies</i> Most characters that children learn combine a part for meaning and a part for sound, so the parts tell you something.</p></div></li><li id="applet-103"><span class="mk" lang="zh-Hant" aria-hidden="true">青</span><div><b>Sound-series explorer</b><p>See characters that share a sound part, and how far they can be trusted.</p><p class="y"><i>Studies</i> Characters that share a sound part show regular patterns. Seeing them together makes the patterns visible.</p></div></li><li id="applet-104"><span class="mk" lang="zh-Hant" aria-hidden="true">族</span><div><b>Semantic family sort</b><p>Sort characters by the part that hints at their meaning.</p><p class="y"><i>Studies</i> Sorting makes you compare. Mixed examples help to learn categories.</p></div></li><li id="applet-105"><span class="mk" lang="zh-Hant" aria-hidden="true">組</span><div><b>Build a character</b><p>Put parts together to make the character that is asked for.</p><p class="y"><i>Studies</i> You remember a form better when you produce it from clues than when you read it.</p></div></li><li id="applet-106"><span class="mk" lang="zh-Hant" aria-hidden="true">似</span><div><b>Look-alike discriminator</b><p>Two characters look nearly the same. Pick the one that fits the meaning.</p><p class="y"><i>Studies</i> Mixing similar characters makes you look for the difference, and you tell them apart better later.</p></div></li><li id="applet-107"><span class="mk" lang="zh-Hant" aria-hidden="true">路</span><div><b>Component-first path</b><p>Characters open up once you know the parts they are made of.</p><p class="y"><i>Practice</i> Known parts make a new character easier to learn. The best order of the parts has not been tested.</p></div></li><li id="applet-108"><span class="mk" lang="zh-Hant" aria-hidden="true">部</span><div><b>Radical lookup</b><p>Find the radical of a character and count the other strokes, as in a paper dictionary.</p><p class="y"><i>Studies</i> Most characters are built from parts, and knowing radicals supports learning to read.</p></div></li><li id="applet-109"><span class="mk" lang="zh-Hant" aria-hidden="true">同</span><div><b>Component stroke-order carry-over</b><p>Write a part alone, then inside whole characters, in the same order.</p><p class="y"><i>Practice</i> Skill with a part should carry over to whole characters. This is a belief from practice.</p></div></li><li id="applet-110"><span class="mk" lang="zh-Hant" aria-hidden="true">構</span><div><b>Structure layout sorter</b><p>Sort characters by how their parts are arranged.</p><p class="y"><i>Studies</i> Mixed examples help to learn categories.</p></div></li><li id="applet-111"><span class="mk" lang="zh-Hant" aria-hidden="true">評</span><div><b>Stroke-level handwriting grader</b><p>Write a character and get a remark on every stroke.</p><p class="y"><i>Studies</i> In one study, showing the exact mistake during handwriting practice improved how learners wrote characters.</p></div></li><li id="applet-112"><span class="mk" lang="zh-Hant" aria-hidden="true">疊</span><div><b>Shape overlay score</b><p>Lay your character over the model and see how well the shapes agree.</p><p class="y"><i>Practice</i> Feedback helps when it tells you what to change.</p></div></li><li id="applet-113"><span class="mk" lang="zh-Hant" aria-hidden="true">手</span><div><b>Handwriting and typing compared</b><p>Practice some characters by hand and some by typing, then test both.</p><p class="y"><i>Studies</i> In one study, writing by hand beat typing for recognizing new shapes. In a 2026 study, using both improved learners&#x27; Chinese. A review found mixed results.</p></div></li><li id="applet-114"><span class="mk" lang="zh-Hant" aria-hidden="true">進</span><div><b>Writing progress map</b><p>See for each character whether you can trace it, copy it and write it from memory.</p><p class="y"><i>Studies</i> Programs that let learners move on only after they reach a set level show positive effects across many studies.</p></div></li></ol></details></div>
+<p class="tw-key"><span><i class="on" lang="zh-Hant" aria-hidden="true">聽</i>Ready now (2)</span><span><i class="s" lang="zh-Hant" aria-hidden="true">憶</i>The reason comes from studies (69)</span><span><i class="p" lang="zh-Hant" aria-hidden="true">配</i>The reason comes from teaching practice (45)</span></p>
+<p class="sb-cap tw-note">The studies looked at exercises of the same kind. They did not test these programs.</p>
+
+<h2 class="sec-h sx-h">How an applet is built</h2>
+<p class="sbp-sum">Each applet is one Rust crate and one .wasm file.</p>
+<div class="cf tw-fig"><div class="cf-fig"><svg class="diagram mt-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 196" width="640" height="196" role="img" aria-label="How an applet runs. init reads the data and the saved state. view describes the screen. What the learner does becomes a message. update takes the message and changes the applet. The runtime compares the old screen with the new one and changes the page where they differ. Then view runs again."><defs><pattern id="twloop-dp" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="0.9" fill="#cfcfcf"/></pattern><marker id="twloop-b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0.8 L7 4 L0 7.2 Z" fill="#0094d0"/></marker><marker id="twloop-k" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0.8 L7 4 L0 7.2 Z" fill="#1a1a1a"/></marker></defs><rect width="640" height="196" rx="3" fill="rgba(26,26,26,0.035)"/><rect width="640" height="196" rx="3" fill="url(#twloop-dp)"/><rect x="16" y="40" width="140" height="64" rx="3" fill="#fff" stroke="#9a9a9a" stroke-width="1"/><text class="t" x="28" y="62">init</text><text class="m" x="28" y="80">reads the data</text><text class="m" x="28" y="93">and saved state</text><rect x="172" y="40" width="140" height="64" rx="3" fill="#fff" stroke="#1a1a1a" stroke-width="1.5"/><text class="t" x="184" y="62">view</text><text class="m" x="184" y="80">describes</text><text class="m" x="184" y="93">the screen</text><rect x="328" y="40" width="140" height="64" rx="3" fill="#fff" stroke="#1a1a1a" stroke-width="1.5"/><text class="t" x="340" y="62">message</text><text class="m" x="340" y="80">what the</text><text class="m" x="340" y="93">learner did</text><rect x="484" y="40" width="140" height="64" rx="3" fill="#fff" stroke="#1a1a1a" stroke-width="1.5"/><text class="t" x="496" y="62">update</text><text class="m" x="496" y="80">changes</text><text class="m" x="496" y="93">the applet</text><path d="M158 72H170" stroke="#0094d0" stroke-width="2" fill="none" marker-end="url(#twloop-b)"/><path d="M314 72H326" stroke="#0094d0" stroke-width="2" fill="none" marker-end="url(#twloop-b)"/><path d="M470 72H482" stroke="#0094d0" stroke-width="2" fill="none" marker-end="url(#twloop-b)"/><path d="M554 106V150H242V108" stroke="#1a1a1a" stroke-width="1" fill="none" stroke-dasharray="3 3" marker-end="url(#twloop-k)"/><text class="n" x="398" y="168" text-anchor="middle">the runtime changes the page where the screens differ</text><text class="h" x="16" y="26">ONE APPLET, ONE .WASM FILE</text></svg></div><p class="sb-cap">An applet is a value with a few functions. After every message the runtime asks for the new screen, compares it with the old one and changes the page where they differ.</p></div>
+<div class="tw-checks"><div class="sx-list"><div class="rw"><b>No hand-written JavaScript</b><span>The only JavaScript is the loader that wasm-bindgen generates.</span></div><div class="rw"><b>Tests</b><span>A test plays every applet through its own interface, without a browser.</span></div><div class="rw"><b>Proofs and model checks</b><span>Kani, a proof tool for Rust, and TLC, a model checker, cover the review dates, the rounds and the screen update, among others. GitHub runs them with the tests on every push, and publishes when all of them pass.</span></div></div></div>
+<h3 class="tw-h3">What the applets share</h3>
+<div class="sx-list"><div class="rw"><b>ts-packs</b><span>The types of the data packs.</span></div><div class="rw"><b>ts-lang</b><span>Zhuyin and pinyin, tone changes, the dictionary, comparing answers.</span></div><div class="rw"><b>ts-sched</b><span>Dates of reviews, rounds, levels, choice of the next item.</span></div><div class="rw"><b>ts-ink</b><span>Comparing a drawn stroke with its model, brush outlines, grids, printable pages.</span></div><div class="rw"><b>ts-audio</b><span>The pitch of a recording, tone shapes, game sounds.</span></div><div class="rw"><b>ts-core</b><span>The runtime: the screen as data, events, storage, and the frame around every applet.</span></div><div class="rw"><b>ts-kit</b><span>Parts for many applets: options, tiles, a writing square, a round with its score.</span></div></div>
+
+<h2 class="sec-h sx-h">On another page</h2>
+<p class="sbp-sum">Each applet is a custom element with its own styles. A frame works too.</p>
+<pre class="tw-code" tabindex="0" role="region" aria-label="Example code"><code>&lt;script type=&quot;module&quot; src=&quot;https://logos52.github.io/tsumugu-webapplets/write-from-memory/write-from-memory.js&quot;&gt;&lt;/script&gt;
+
+&lt;tsumugu-applet-write-from-memory&gt;
+  &lt;script type=&quot;application/json&quot;&gt;
+    { &quot;ruby&quot;: &quot;zhuyin&quot;, &quot;learnerId&quot;: &quot;mei&quot; }
+  &lt;/script&gt;
+&lt;/tsumugu-applet-write-from-memory&gt;</code></pre>
+<p class="sb-cap tw-cap">Settings are JSON, and all of them are optional: a word list, the learner, zhuyin or pinyin, light or dark. The element sends an event when it is ready, after every answer and when the round is over.</p>
+
+<h2 class="sec-h sx-h">Links</h2>
+<div class="sx-list"><a class="rw" href="https://logos52.github.io/tsumugu-webapplets/" target="_blank" rel="noopener"><b>Open the applets</b><span>The gallery, with the two that can be used now.</span></a><a class="rw" href="https://logos52.github.io/tsumugu-webapplets/why.html" target="_blank" rel="noopener"><b>Why these exercises</b><span>The reason for each one, with sources.</span></a><a class="rw" href="https://github.com/Logos52/tsumugu-webapplets" target="_blank" rel="noopener"><b>Code</b><span>The code is public, with a guide to writing an applet.</span></a><a class="rw" href="/projects/tsumugu/"><b>Tsumugu</b><span>The family of language-learning projects these applets belong to.</span></a></div>
+<script>
+/* The applets run here. A press puts the applet's own page in a frame in place of its picture, follows the
+   light or dark setting of this page, and takes the frame away when another applet is picked. */
+(function(){
+var root=document.getElementById('tw-now'),doc=document.documentElement;
+if(root){
+var pills=[].slice.call(root.querySelectorAll('[data-pick]')),panels=[].slice.call(root.querySelectorAll('[data-panel]')),live=null;
+var dark=function(){return doc.getAttribute('data-theme')==='dark';};
+var device=function(){return !!(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);};
+var say=function(b,t){b.querySelector('.tw-run').textContent=t;};
+var follow=function(){if(live)live.frame.contentWindow.postMessage({type:'tsumugu:config',config:{theme:dark()?'dark':'light'}},live.home);};
+var stop=function(t){
+  if(!live)return;
+  var l=live;live=null;clearTimeout(l.late);l.frame.remove();l.stage.classList.remove('on');
+  l.button.removeAttribute('aria-busy');l.button.hidden=false;say(l.button,t||'Run it here');
+};
+var run=function(button){
+  var stage=button.parentNode,src=stage.getAttribute('data-src'),frame=document.createElement('iframe');
+  stop();
+  frame.title=stage.getAttribute('data-title')+', the applet';frame.src=src;
+  live={stage:stage,button:button,frame:frame,home:new URL(src,location.href).origin,told:false,late:setTimeout(function(){stop('It did not load. Try again');},30000)};
+  button.setAttribute('aria-busy','true');say(button,'Loading');
+  stage.appendChild(frame);
+};
+window.addEventListener('message',function(e){
+  if(!live||e.source!==live.frame.contentWindow||!e.data)return;
+  if(e.data.type==='applet:error'&&!live.stage.classList.contains('on')){stop('It did not load. Try again');return;}
+  if(e.data.type!=='applet:ready')return;
+  if(!live.told){live.told=true;if(dark()!==device()){follow();return;}}
+  if(live.stage.classList.contains('on'))return;
+  clearTimeout(live.late);live.stage.classList.add('on');live.button.hidden=true;live.frame.focus();
+});
+root.addEventListener('click',function(e){
+  var pill=e.target.closest('[data-pick]'),button=e.target.closest('[data-run]');
+  if(button&&button.getAttribute('aria-busy')!=='true')run(button);
+  if(!pill)return;
+  var name=pill.getAttribute('data-pick');
+  if(live&&live.stage.parentNode.getAttribute('data-panel')!==name)stop();
+  pills.forEach(function(p){p.setAttribute('aria-pressed',String(p===pill));});
+  panels.forEach(function(p){p.hidden=p.getAttribute('data-panel')!==name;});
+});
+if(window.MutationObserver)new MutationObserver(follow).observe(doc,{attributes:true,attributeFilter:['data-theme']});
+}
+/* The plan: a mark opens its group at its own line. So does an address that ends in #applet-97. */
+var show=function(no){
+  var li=document.getElementById('applet-'+no);
+  if(!li)return;
+  li.closest('details').open=true;
+  [].forEach.call(document.querySelectorAll('.tw-group li.hit'),function(x){x.classList.remove('hit');});
+  li.classList.add('hit');li.scrollIntoView({block:'center'});
+};
+var plan=document.querySelector('.tw-plan');
+if(plan)plan.addEventListener('click',function(e){
+  var mark=e.target.closest('.tw-marks [data-no]');
+  if(mark){e.preventDefault();show(mark.getAttribute('data-no'));}
+});
+var at=/^#applet-(\d+)$/.exec(location.hash);
+if(at)show(at[1]);
+})();
+</script>
+</div>
+<script>
+
+(function () {
+  const menu = document.querySelector(".menu");
+  if (menu) {
+    document.addEventListener("click", (e) => {
+      if (menu.open && !menu.contains(e.target)) menu.removeAttribute("open");
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && menu.open) menu.removeAttribute("open");
+    });
+  }
+})();
+</script>
+<script>
+(function(){var input=document.getElementById('site-search');if(!input)return;
+var rows=[].slice.call(document.querySelectorAll('.works > a, .journal > a, .pages > a, .cards > a, .jw-row'));
+var nodes=[].slice.call(document.querySelectorAll('#hmap a.node'));
+function run(){var q=input.value.trim().toLowerCase();
+rows.forEach(function(r){var hit=!q||r.textContent.toLowerCase().indexOf(q)>-1;if(hit)r.removeAttribute('data-search-hide');else r.setAttribute('data-search-hide','');});
+nodes.forEach(function(n){var hit=!q||(n.getAttribute('data-title')||'').toLowerCase().indexOf(q)>-1;if(hit)n.removeAttribute('data-search-dim');else n.setAttribute('data-search-dim','');});}
+input.addEventListener('input',run);
+if(rows.length){try{var q0=new URLSearchParams(location.search).get('q');if(q0){input.value=q0;run();}}catch(e){}}
+document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement!==input&&!/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)){e.preventDefault();input.focus();}
+else if(e.key==='Enter'&&document.activeElement===input&&!rows.length&&input.value.trim()){location.href='/?q='+encodeURIComponent(input.value.trim());}
+else if(e.key==='Escape'&&document.activeElement===input){input.value='';run();input.blur();}});})();
+</script>
+
+<script defer src="/site/menu.js"></script>
+</body>
+</html>

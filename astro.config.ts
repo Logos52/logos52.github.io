@@ -33,6 +33,6 @@ export default defineConfig({
 });
 
 function designedProjectPages(): string[] {
-  const names = ['builders-logs-2026', 'tsumugu-ed', 'wnac'];
+  const names = ['builders-logs-2026', 'tsumugu-ed', 'tsumugu-webapplets', 'wnac'];
   return names.map((name) => 'https://logos52.github.io/projects/' + name + '/');
 }
